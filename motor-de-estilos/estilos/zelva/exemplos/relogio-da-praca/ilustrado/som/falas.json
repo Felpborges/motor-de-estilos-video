@@ -1,0 +1,458 @@
+[
+ {
+  "fala": "N01",
+  "cartelas": [
+   0,
+   4
+  ],
+  "texto": [
+   "O relojoeiro",
+   "sobe a torre",
+   "com as ferramentas",
+   "e não conserta",
+   "nada"
+  ],
+  "ini": 0.0,
+  "fim": 4.118,
+  "slot": [
+   0.0,
+   4.833
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N02",
+  "cartelas": [
+   5,
+   7
+  ],
+  "texto": [
+   "Há três dias",
+   "o relógio da praça",
+   "marca quatro e dezessete"
+  ],
+  "ini": 4.833,
+  "fim": 8.002,
+  "slot": [
+   4.833,
+   8.083
+  ],
+  "andamento": 1.18,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N03",
+  "cartelas": [
+   8,
+   9
+  ],
+  "texto": [
+   "A cidade inteira",
+   "chega atrasada"
+  ],
+  "ini": 8.182,
+  "fim": 10.097,
+  "slot": [
+   8.083,
+   10.458
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.099,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N04",
+  "cartelas": [
+   10,
+   12
+  ],
+  "texto": [
+   "Ele cuida",
+   "desse relógio",
+   "há quarenta anos"
+  ],
+  "ini": 10.458,
+  "fim": 12.931,
+  "slot": [
+   10.458,
+   13.333
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "P1",
+  "cartelas": [
+   13,
+   14
+  ],
+  "texto": [
+   "Conserta",
+   "isso hoje"
+  ],
+  "ini": 13.333,
+  "fim": 14.966,
+  "slot": [
+   13.333,
+   15.125
+  ],
+  "andamento": 1.0,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N05",
+  "cartelas": [
+   15,
+   16
+  ],
+  "texto": [
+   "Ele sobe de novo",
+   "agora com a neta"
+  ],
+  "ini": 15.146,
+  "fim": 17.5,
+  "slot": [
+   15.125,
+   17.625
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.021,
+  "estouro_s": 0
+ },
+ {
+  "fala": "P2",
+  "cartelas": [
+   17,
+   17
+  ],
+  "texto": [
+   "Sem barulho"
+  ],
+  "ini": 17.68,
+  "fim": 18.694,
+  "slot": [
+   17.625,
+   18.792
+  ],
+  "andamento": 1.109,
+  "atraso_s": 0.055,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N06",
+  "cartelas": [
+   18,
+   19
+  ],
+  "texto": [
+   "Ele abre o armário",
+   "bem devagar"
+  ],
+  "ini": 18.874,
+  "fim": 20.889,
+  "slot": [
+   18.792,
+   21.125
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.083,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N07",
+  "cartelas": [
+   20,
+   21
+  ],
+  "texto": [
+   "Entre as engrenagens",
+   "um ninho"
+  ],
+  "ini": 21.125,
+  "fim": 23.031,
+  "slot": [
+   21.125,
+   23.333
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N08",
+  "cartelas": [
+   22,
+   22
+  ],
+  "texto": [
+   "Três filhotes"
+  ],
+  "ini": 23.333,
+  "fim": 24.289,
+  "slot": [
+   23.333,
+   24.583
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N09",
+  "cartelas": [
+   23,
+   25
+  ],
+  "texto": [
+   "Todo dia",
+   "os dois sobem",
+   "para contar"
+  ],
+  "ini": 24.583,
+  "fim": 26.726,
+  "slot": [
+   24.583,
+   27.5
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N10",
+  "cartelas": [
+   26,
+   26
+  ],
+  "texto": [
+   "Dia cinco"
+  ],
+  "ini": 27.5,
+  "fim": 28.342,
+  "slot": [
+   27.5,
+   28.583
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N11",
+  "cartelas": [
+   27,
+   27
+  ],
+  "texto": [
+   "Dia doze"
+  ],
+  "ini": 28.583,
+  "fim": 29.422,
+  "slot": [
+   28.583,
+   29.5
+  ],
+  "andamento": 1.159,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N12",
+  "cartelas": [
+   28,
+   28
+  ],
+  "texto": [
+   "Dia dezenove"
+  ],
+  "ini": 29.602,
+  "fim": 30.559,
+  "slot": [
+   29.5,
+   30.417
+  ],
+  "andamento": 1.22,
+  "atraso_s": 0.102,
+  "estouro_s": 0.142
+ },
+ {
+  "fala": "N13",
+  "cartelas": [
+   29,
+   31
+  ],
+  "texto": [
+   "No dia vinte e um",
+   "o menor",
+   "vai até a beirada"
+  ],
+  "ini": 30.739,
+  "fim": 33.28,
+  "slot": [
+   30.417,
+   33.333
+  ],
+  "andamento": 1.202,
+  "atraso_s": 0.322,
+  "estouro_s": 0
+ },
+ {
+  "fala": "P3",
+  "cartelas": [
+   32,
+   32
+  ],
+  "texto": [
+   "Vai"
+  ],
+  "ini": 33.46,
+  "fim": 34.137,
+  "slot": [
+   33.333,
+   34.125
+  ],
+  "andamento": 1.22,
+  "atraso_s": 0.127,
+  "estouro_s": 0.012
+ },
+ {
+  "fala": "N14",
+  "cartelas": [
+   33,
+   33
+  ],
+  "texto": [
+   "Ele cai"
+  ],
+  "ini": 34.317,
+  "fim": 34.939,
+  "slot": [
+   34.125,
+   35.125
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.192,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N15",
+  "cartelas": [
+   34,
+   34
+  ],
+  "texto": [
+   "Bate as asas"
+  ],
+  "ini": 35.125,
+  "fim": 36.15,
+  "slot": [
+   35.125,
+   36.333
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N16",
+  "cartelas": [
+   35,
+   35
+  ],
+  "texto": [
+   "E voa"
+  ],
+  "ini": 36.333,
+  "fim": 36.88,
+  "slot": [
+   36.333,
+   37.208
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N17",
+  "cartelas": [
+   36,
+   37
+  ],
+  "texto": [
+   "Só então o velho",
+   "dá corda no relógio"
+  ],
+  "ini": 37.208,
+  "fim": 39.489,
+  "slot": [
+   37.208,
+   39.75
+  ],
+  "andamento": 1.08,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N18",
+  "cartelas": [
+   38,
+   38
+  ],
+  "texto": [
+   "Quarenta anos de ofício"
+  ],
+  "ini": 39.75,
+  "fim": 41.082,
+  "slot": [
+   39.75,
+   41.167
+  ],
+  "andamento": 1.108,
+  "atraso_s": 0.0,
+  "estouro_s": 0
+ },
+ {
+  "fala": "N19",
+  "cartelas": [
+   39,
+   39
+  ],
+  "texto": [
+   "Vinte e um dias parado"
+  ],
+  "ini": 41.262,
+  "fim": 42.802,
+  "slot": [
+   41.167,
+   42.458
+  ],
+  "andamento": 1.22,
+  "atraso_s": 0.095,
+  "estouro_s": 0.343
+ },
+ {
+  "fala": "N20",
+  "cartelas": [
+   40,
+   41
+  ],
+  "texto": [
+   "Nenhum filhote",
+   "perdido"
+  ],
+  "ini": 42.982,
+  "fim": 44.311,
+  "slot": [
+   42.458,
+   44.167
+  ],
+  "andamento": 1.22,
+  "atraso_s": 0.523,
+  "estouro_s": 0.144
+ }
+]

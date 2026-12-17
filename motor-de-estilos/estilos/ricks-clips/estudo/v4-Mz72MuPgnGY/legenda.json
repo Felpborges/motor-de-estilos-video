@@ -1,0 +1,137 @@
+{
+ "cartelas": 283,
+ "quadros_com_legenda_pct": 100.0,
+ "dur_quadros_media": 6.1,
+ "dur_quadros_mediana": 4.0,
+ "dur_min": 2,
+ "dur_max": 22,
+ "palavras_por_cartela_media": 0.87,
+ "dist_palavras_por_cartela": {
+  "0": 81,
+  "1": 131,
+  "2": 56,
+  "3": 14,
+  "4": 1
+ },
+ "centro_y_px_mediana": 1348.5,
+ "centro_y_pct_da_altura": 70.2,
+ "centro_x_px_mediana": 539.5,
+ "altura_bloco_px_mediana": 157.0,
+ "largura_px_mediana": 299.79999999999654,
+ "largura_px_max": 840.0,
+ "largura_max_pct_do_quadro": 77.8,
+ "primeiras_cartelas": [
+  {
+   "f": [
+    2,
+    3
+   ],
+   "txt": "He",
+   "w": 479
+  },
+  {
+   "f": [
+    4,
+    11
+   ],
+   "txt": "He poured",
+   "w": 327
+  },
+  {
+   "f": [
+    12,
+    17
+   ],
+   "txt": "poured",
+   "w": 355
+  },
+  {
+   "f": [
+    18,
+    19
+   ],
+   "txt": "",
+   "w": 511
+  },
+  {
+   "f": [
+    21,
+    22
+   ],
+   "txt": "cooking",
+   "w": 380
+  },
+  {
+   "f": [
+    28,
+    31
+   ],
+   "txt": "oil",
+   "w": 86
+  },
+  {
+   "f": [
+    32,
+    36
+   ],
+   "txt": "",
+   "w": 139
+  },
+  {
+   "f": [
+    37,
+    39
+   ],
+   "txt": "into",
+   "w": 268
+  },
+  {
+   "f": [
+    40,
+    41
+   ],
+   "txt": "",
+   "w": 268
+  },
+  {
+   "f": [
+    43,
+    45
+   ],
+   "txt": "the",
+   "w": 269
+  },
+  {
+   "f": [
+    46,
+    52
+   ],
+   "txt": "the sea,",
+   "w": 268
+  },
+  {
+   "f": [
+    55,
+    56
+   ],
+   "txt": "",
+   "w": 150
+  },
+  {
+   "f": [
+    66,
+    67
+   ],
+   "txt": "a",
+   "w": 463
+  },
+  {
+   "f": [
+    80,
+    81
+   ],
+   "txt": "ship",
+   "w": 90
+  }
+ ]
+}

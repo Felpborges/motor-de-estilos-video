@@ -1,0 +1,216 @@
+{
+ "correlacao_E_D": 0.9964,
+ "lateral_menos_centro_db": -27.5,
+ "cama_continua_pct_quadros": 97.4,
+ "cama_andamento_bpm": 172.3,
+ "cama_tom_estimado": "D menor",
+ "cama_tom_confianca": 0.78,
+ "cama_centroide_hz": 933,
+ "cama_nivel_em_8_fatias_db": [
+  -49.0,
+  -47.1,
+  -46.3,
+  -43.8,
+  -42.9,
+  -43.0,
+  -44.9,
+  -42.1
+ ],
+ "subgrave_em_8_fatias_db": [
+  27.2,
+  26.8,
+  26.2,
+  29.4,
+  29.8,
+  27.8,
+  23.0,
+  32.4
+ ],
+ "voz": {
+  "f0_mediana_hz": 205.3,
+  "f0_p10": 136.3,
+  "f0_p90": 285.4,
+  "variacao_semitons_p10_p90": 12.8
+ },
+ "transicoes": 27,
+ "transicoes_com_efeito(+6dB no lateral)": 7,
+ "eventos_lateral": [
+  {
+   "frame": 205,
+   "t": 6.83,
+   "excesso_db": 9.4,
+   "dur_quadros": 7,
+   "centroide_hz": 1278,
+   "sub_grave_db_sobre_mediana": 8.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 227,
+   "t": 7.57,
+   "excesso_db": 9.8,
+   "dur_quadros": 6,
+   "centroide_hz": 1093,
+   "sub_grave_db_sobre_mediana": 3.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 316,
+   "t": 10.53,
+   "excesso_db": 8.7,
+   "dur_quadros": 8,
+   "centroide_hz": 803,
+   "sub_grave_db_sobre_mediana": 6.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 524,
+   "t": 17.47,
+   "excesso_db": 13.9,
+   "dur_quadros": 1,
+   "centroide_hz": 7864,
+   "sub_grave_db_sobre_mediana": -10.5,
+   "na_transicao": "",
+   "palavras_perto": "back is,"
+  },
+  {
+   "frame": 580,
+   "t": 19.33,
+   "excesso_db": 8.2,
+   "dur_quadros": 3,
+   "centroide_hz": 3241,
+   "sub_grave_db_sobre_mediana": 0.4,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1354,
+   "t": 45.13,
+   "excesso_db": 12.1,
+   "dur_quadros": 2,
+   "centroide_hz": 6342,
+   "sub_grave_db_sobre_mediana": 3.1,
+   "na_transicao": "",
+   "palavras_perto": "just for"
+  },
+  {
+   "frame": 1391,
+   "t": 46.37,
+   "excesso_db": 9.8,
+   "dur_quadros": 2,
+   "centroide_hz": 2881,
+   "sub_grave_db_sobre_mediana": -1.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  }
+ ],
+ "eventos_subgrave": [
+  {
+   "frame": 8,
+   "t": 0.27,
+   "excesso_db": 18.7,
+   "na_transicao": "",
+   "palavras_perto": "He poured"
+  },
+  {
+   "frame": 18,
+   "t": 0.6,
+   "excesso_db": 19.0,
+   "na_transicao": "",
+   "palavras_perto": "poured cooking"
+  },
+  {
+   "frame": 46,
+   "t": 1.53,
+   "excesso_db": 13.8,
+   "na_transicao": "",
+   "palavras_perto": "[fala original],"
+  },
+  {
+   "frame": 64,
+   "t": 2.13,
+   "excesso_db": 13.6,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 94,
+   "t": 3.13,
+   "excesso_db": 13.5,
+   "na_transicao": "",
+   "palavras_perto": "so close"
+  },
+  {
+   "frame": 137,
+   "t": 4.57,
+   "excesso_db": 21.8,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 236,
+   "t": 7.87,
+   "excesso_db": 14.5,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 532,
+   "t": 17.73,
+   "excesso_db": 15.1,
+   "na_transicao": "",
+   "palavras_perto": "is, Trust"
+  },
+  {
+   "frame": 674,
+   "t": 22.47,
+   "excesso_db": 12.8,
+   "na_transicao": "fusao",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 992,
+   "t": 33.07,
+   "excesso_db": 16.3,
+   "na_transicao": "",
+   "palavras_perto": "still pouring,"
+  },
+  {
+   "frame": 1032,
+   "t": 34.4,
+   "excesso_db": 15.9,
+   "na_transicao": "",
+   "palavras_perto": "a time, always"
+  },
+  {
+   "frame": 1421,
+   "t": 47.37,
+   "excesso_db": 12.9,
+   "na_transicao": "",
+   "palavras_perto": "oil. Ever blown"
+  },
+  {
+   "frame": 1534,
+   "t": 51.13,
+   "excesso_db": 18.5,
+   "na_transicao": "",
+   "palavras_perto": "stay perfectly"
+  },
+  {
+   "frame": 1727,
+   "t": 57.57,
+   "excesso_db": 18.8,
+   "na_transicao": "",
+   "palavras_perto": "oily patch"
+  },
+  {
+   "frame": 1900,
+   "t": 63.33,
+   "excesso_db": 12.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "straight onto"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tomadas": 33,
+ "tomada_mediana_s": 1.835,
+ "tomada_p90_s": 6.613800000000001,
+ "tomadas_acima_4s_frac_tempo": 0.617,
+ "fases": {
+  "segura": {
+   "n": 33,
+   "quadros_mediana": 5.0,
+   "p25": 4.0,
+   "p75": 7.0,
+   "frac_tempo": 0.125
+  },
+  "deriva": {
+   "n": 60,
+   "quadros_mediana": 8.0,
+   "p25": 4.75,
+   "p75": 15.75,
+   "frac_tempo": 0.329
+  },
+  "move": {
+   "n": 68,
+   "quadros_mediana": 10.0,
+   "p25": 5.0,
+   "p75": 18.25,
+   "frac_tempo": 0.485
+  }
+ },
+ "move_pico_em_mediana": 0.435,
+ "move_pico_vel_mediana": 76.75,
+ "cortes_na_frase_frac": 0.25,
+ "corte_menos_frase_mediana_s": -0.4305,
+ "corte_menos_palavra_mediana_s": -0.0085
+}
+eventos: [(5.713, 'montagem'), (5.88, 'montagem'), (8.048, 'montagem'), (8.215, 'montagem'), (15.054, 'corte'), (19.516, 'montagem'), (19.682, 'montagem'), (19.849, 'montagem'), (20.266, 'montagem'), (23.477, 'montagem'), (23.727, 'montagem'), (24.019, 'montagem'), (24.269, 'montagem'), (24.978, 'corte'), (26.813, 'corte'), (27.856, 'corte'), (30.9, 'montagem'), (31.067, 'montagem'), (31.483, 'montagem'), (34.486, 'corte'), (37.155, 'corte'), (41.408, 'corte'), (51.083, 'corte'), (60.715, 'corte'), (61.966, 'corte'), (63.968, 'montagem'), (64.135, 'montagem'), (67.512, 'corte'), (69.139, 'corte'), (73.434, 'corte'), (74.935, 'corte'), (78.229, 'corte')]
+fusões (s): [6.34, 11.47, 37.4, 59.59]
+ataque x corte: [{'ataque_s': 4.01, 'corte_mais_perto_s': 1.703}, {'ataque_s': 10.47, 'corte_mais_perto_s': -2.255}, {'ataque_s': 11.4, 'corte_mais_perto_s': -3.185}, {'ataque_s': 14.44, 'corte_mais_perto_s': 0.614}, {'ataque_s': 18.37, 'corte_mais_perto_s': 1.146}, {'ataque_s': 32.02, 'corte_mais_perto_s': -0.537}, {'ataque_s': 33.81, 'corte_mais_perto_s': 0.676}, {'ataque_s': 38.52, 'corte_mais_perto_s': -1.365}, {'ataque_s': 45.54, 'corte_mais_perto_s': -4.132}, {'ataque_s': 46.79, 'corte_mais_perto_s': 4.293}, {'ataque_s': 78.14, 'corte_mais_perto_s': 0.089}]

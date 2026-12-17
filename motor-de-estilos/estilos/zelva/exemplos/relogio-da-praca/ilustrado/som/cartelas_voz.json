@@ -1,0 +1,251 @@
+{
+ "fps": 24,
+ "cartelas": [
+  [
+   0,
+   17,
+   "O relojoeiro",
+   false
+  ],
+  [
+   18,
+   35,
+   "sobe a torre",
+   false
+  ],
+  [
+   36,
+   67,
+   "com as ferramentas",
+   false
+  ],
+  [
+   68,
+   85,
+   "e não conserta",
+   false
+  ],
+  [
+   86,
+   107,
+   "nada.",
+   true
+  ],
+  [
+   116,
+   141,
+   "Há três dias,",
+   false
+  ],
+  [
+   142,
+   159,
+   "o relógio da praça",
+   false
+  ],
+  [
+   160,
+   195,
+   "marca 4h17.",
+   true
+  ],
+  [
+   196,
+   219,
+   "A cidade inteira",
+   false
+  ],
+  [
+   220,
+   250,
+   "chega atrasada.",
+   true
+  ],
+  [
+   251,
+   263,
+   "Ele cuida",
+   false
+  ],
+  [
+   264,
+   281,
+   "desse relógio",
+   false
+  ],
+  [
+   282,
+   318,
+   "há 40 anos.",
+   true
+  ],
+  [
+   320,
+   335,
+   "Conserta",
+   false
+  ],
+  [
+   336,
+   363,
+   "isso hoje!",
+   true
+  ],
+  [
+   364,
+   395,
+   "Ele sobe de novo,",
+   false
+  ],
+  [
+   396,
+   423,
+   "agora com a neta.",
+   true
+  ],
+  [
+   424,
+   452,
+   "Sem barulho.",
+   true
+  ],
+  [
+   453,
+   478,
+   "Ele abre o armário",
+   false
+  ],
+  [
+   479,
+   506,
+   "bem devagar.",
+   true
+  ],
+  [
+   507,
+   539,
+   "Entre as engrenagens,",
+   false
+  ],
+  [
+   540,
+   559,
+   "um ninho.",
+   true
+  ],
+  [
+   560,
+   589,
+   "Três filhotes.",
+   true
+  ],
+  [
+   590,
+   609,
+   "Todo dia,",
+   false
+  ],
+  [
+   610,
+   624,
+   "os dois sobem",
+   false
+  ],
+  [
+   625,
+   649,
+   "para contar.",
+   true
+  ],
+  [
+   660,
+   685,
+   "Dia cinco.",
+   true
+  ],
+  [
+   686,
+   709,
+   "Dia 12.",
+   true
+  ],
+  [
+   710,
+   737,
+   "Dia 19.",
+   true
+  ],
+  [
+   738,
+   774,
+   "No dia 21, o menor",
+   false
+  ],
+  [
+   775,
+   802,
+   "vai até a beirada.",
+   true
+  ],
+  [
+   803,
+   823,
+   "Vai!",
+   true
+  ],
+  [
+   824,
+   842,
+   "Ele cai.",
+   true
+  ],
+  [
+   843,
+   871,
+   "Bate as asas.",
+   true
+  ],
+  [
+   872,
+   892,
+   "E voa.",
+   true
+  ],
+  [
+   893,
+   919,
+   "Só então o velho",
+   false
+  ],
+  [
+   920,
+   953,
+   "dá corda no relógio.",
+   true
+  ],
+  [
+   954,
+   989,
+   "40 anos de ofício.",
+   true
+  ],
+  [
+   990,
+   1031,
+   "21 dias parado.",
+   true
+  ],
+  [
+   1032,
+   1050,
+   "Nenhum filhote",
+   false
+  ],
+  [
+   1051,
+   1071,
+   "perdido.",
+   true
+  ]
+ ]
+}

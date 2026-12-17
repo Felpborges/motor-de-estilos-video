@@ -1,0 +1,543 @@
+{
+ "z0-TeyquR714aM": {
+  "voz_db": -21.5,
+  "cama_db": -31.8,
+  "voz_menos_cama_db": 10.4,
+  "cama_centroide_hz": 1653.0,
+  "cama_planura": 0.006,
+  "cama_grave_frac": 0.141,
+  "croma_dominante": "G",
+  "croma_estabilidade": 0.1,
+  "pulso_bpm": 34.0,
+  "pulso_forca": 0.039,
+  "efeitos_nos_buracos": [
+   {
+    "t": 3.69,
+    "db": -23.7,
+    "dur_s": 0.42,
+    "acima_da_voz_db": -2.2
+   },
+   {
+    "t": 19.55,
+    "db": -19.9,
+    "dur_s": 0.19,
+    "acima_da_voz_db": 1.6
+   },
+   {
+    "t": 31.07,
+    "db": -15.8,
+    "dur_s": 1.28,
+    "acima_da_voz_db": 5.7
+   },
+   {
+    "t": 48.74,
+    "db": -13.9,
+    "dur_s": 1.37,
+    "acima_da_voz_db": 7.6
+   },
+   {
+    "t": 69.8,
+    "db": -10.4,
+    "dur_s": 0.33,
+    "acima_da_voz_db": 11.0
+   },
+   {
+    "t": 71.22,
+    "db": -23.5,
+    "dur_s": 0.44,
+    "acima_da_voz_db": -2.1
+   },
+   {
+    "t": 72.56,
+    "db": -13.8,
+    "dur_s": 0.0,
+    "acima_da_voz_db": 7.6
+   },
+   {
+    "t": 86.49,
+    "db": -20.2,
+    "dur_s": 0.63,
+    "acima_da_voz_db": 1.2
+   },
+   {
+    "t": 91.07,
+    "db": -22.4,
+    "dur_s": 0.0,
+    "acima_da_voz_db": -1.0
+   },
+   {
+    "t": 93.9,
+    "db": -19.0,
+    "dur_s": 0.07,
+    "acima_da_voz_db": 2.4
+   },
+   {
+    "t": 96.76,
+    "db": -13.3,
+    "dur_s": 0.33,
+    "acima_da_voz_db": 8.2
+   },
+   {
+    "t": 96.83,
+    "db": -12.1,
+    "dur_s": 0.26,
+    "acima_da_voz_db": 9.4
+   },
+   {
+    "t": 96.99,
+    "db": -16.2,
+    "dur_s": 0.09,
+    "acima_da_voz_db": 5.3
+   },
+   {
+    "t": 97.57,
+    "db": -12.6,
+    "dur_s": 2.74,
+    "acima_da_voz_db": 8.8
+   },
+   {
+    "t": 101.1,
+    "db": -18.5,
+    "dur_s": 0.79,
+    "acima_da_voz_db": 3.0
+   }
+  ],
+  "fim_2s_db": -25.1,
+  "curva_cama_4s_db": [
+   -24.4,
+   -39.6,
+   -30.1,
+   -35.8,
+   -37.2,
+   -40.4,
+   null,
+   -31.2,
+   -26.0,
+   -34.6,
+   -33.6,
+   -29.6,
+   -35.1,
+   -35.4,
+   null,
+   -31.6,
+   -24.1,
+   -29.0,
+   -33.6,
+   -26.0,
+   null,
+   -37.2,
+   -38.9,
+   -34.9,
+   -16.6,
+   -34.0,
+   -28.5
+  ]
+ },
+ "z1-J7AQB3W_VWY": {
+  "voz_db": -19.2,
+  "cama_db": -29.9,
+  "voz_menos_cama_db": 10.6,
+  "cama_centroide_hz": 1336.0,
+  "cama_planura": 0.003,
+  "cama_grave_frac": 0.2,
+  "croma_dominante": "C#",
+  "croma_estabilidade": 0.107,
+  "pulso_bpm": 64.6,
+  "pulso_forca": 0.055,
+  "efeitos_nos_buracos": [
+   {
+    "t": 8.99,
+    "db": -12.3,
+    "dur_s": 0.39,
+    "acima_da_voz_db": 6.9
+   },
+   {
+    "t": 15.63,
+    "db": -13.1,
+    "dur_s": 1.11,
+    "acima_da_voz_db": 6.1
+   },
+   {
+    "t": 38.71,
+    "db": -19.7,
+    "dur_s": 0.3,
+    "acima_da_voz_db": -0.4
+   },
+   {
+    "t": 50.06,
+    "db": -11.0,
+    "dur_s": 0.28,
+    "acima_da_voz_db": 8.3
+   },
+   {
+    "t": 57.98,
+    "db": -11.7,
+    "dur_s": 2.86,
+    "acima_da_voz_db": 7.6
+   },
+   {
+    "t": 71.89,
+    "db": -15.5,
+    "dur_s": 0.16,
+    "acima_da_voz_db": 3.7
+   },
+   {
+    "t": 76.35,
+    "db": -14.0,
+    "dur_s": 1.23,
+    "acima_da_voz_db": 5.2
+   },
+   {
+    "t": 82.99,
+    "db": -18.8,
+    "dur_s": 0.09,
+    "acima_da_voz_db": 0.5
+   },
+   {
+    "t": 86.68,
+    "db": -19.8,
+    "dur_s": 0.0,
+    "acima_da_voz_db": -0.6
+   }
+  ],
+  "fim_2s_db": -22.8,
+  "curva_cama_4s_db": [
+   null,
+   -23.8,
+   -22.0,
+   -15.8,
+   -37.5,
+   -23.6,
+   -23.7,
+   -30.9,
+   -31.0,
+   -28.9,
+   -32.0,
+   -32.0,
+   -32.3,
+   -30.6,
+   -21.4,
+   null,
+   -29.9,
+   -28.1,
+   null,
+   -15.4,
+   -26.3,
+   -31.6,
+   -35.0
+  ]
+ },
+ "z2-RJj3416ss34": {
+  "voz_db": -19.3,
+  "cama_db": -27.4,
+  "voz_menos_cama_db": 8.1,
+  "cama_centroide_hz": 1512.0,
+  "cama_planura": 0.004,
+  "cama_grave_frac": 0.186,
+  "croma_dominante": "A",
+  "croma_estabilidade": 0.095,
+  "pulso_bpm": 41.0,
+  "pulso_forca": 0.053,
+  "efeitos_nos_buracos": [
+   {
+    "t": 8.99,
+    "db": -15.7,
+    "dur_s": 0.6,
+    "acima_da_voz_db": 3.6
+   },
+   {
+    "t": 19.44,
+    "db": -15.9,
+    "dur_s": 0.95,
+    "acima_da_voz_db": 3.4
+   },
+   {
+    "t": 19.57,
+    "db": -17.2,
+    "dur_s": 0.81,
+    "acima_da_voz_db": 2.1
+   },
+   {
+    "t": 25.54,
+    "db": -15.7,
+    "dur_s": 0.0,
+    "acima_da_voz_db": 3.5
+   },
+   {
+    "t": 29.56,
+    "db": -13.6,
+    "dur_s": 0.44,
+    "acima_da_voz_db": 5.6
+   },
+   {
+    "t": 44.26,
+    "db": -18.3,
+    "dur_s": 0.19,
+    "acima_da_voz_db": 0.9
+   },
+   {
+    "t": 75.65,
+    "db": -15.5,
+    "dur_s": 1.49,
+    "acima_da_voz_db": 3.8
+   },
+   {
+    "t": 77.04,
+    "db": -13.9,
+    "dur_s": 0.09,
+    "acima_da_voz_db": 5.3
+   },
+   {
+    "t": 77.25,
+    "db": -17.7,
+    "dur_s": 0.46,
+    "acima_da_voz_db": 1.5
+   },
+   {
+    "t": 84.61,
+    "db": -15.9,
+    "dur_s": 0.0,
+    "acima_da_voz_db": 3.4
+   },
+   {
+    "t": 88.89,
+    "db": -18.3,
+    "dur_s": 0.09,
+    "acima_da_voz_db": 1.0
+   },
+   {
+    "t": 89.05,
+    "db": -17.0,
+    "dur_s": 0.35,
+    "acima_da_voz_db": 2.2
+   }
+  ],
+  "fim_2s_db": -37.3,
+  "curva_cama_4s_db": [
+   -27.5,
+   -21.5,
+   -27.2,
+   -30.0,
+   -30.6,
+   null,
+   -27.5,
+   -20.9,
+   -30.8,
+   -27.1,
+   -27.3,
+   -24.2,
+   -32.9,
+   null,
+   -22.6,
+   -29.8,
+   -19.4,
+   -26.8,
+   -20.7,
+   -23.8,
+   null,
+   -28.8,
+   -31.2,
+   -26.7,
+   -49.0,
+   -58.6
+  ]
+ },
+ "z3-4dQZZ1sYVwY": {
+  "voz_db": -21.2,
+  "cama_db": -29.7,
+  "voz_menos_cama_db": 8.5,
+  "cama_centroide_hz": 1290.0,
+  "cama_planura": 0.003,
+  "cama_grave_frac": 0.183,
+  "croma_dominante": "D",
+  "croma_estabilidade": 0.12,
+  "pulso_bpm": 39.2,
+  "pulso_forca": 0.076,
+  "efeitos_nos_buracos": [
+   {
+    "t": 4.53,
+    "db": -12.5,
+    "dur_s": 1.09,
+    "acima_da_voz_db": 8.7
+   },
+   {
+    "t": 5.78,
+    "db": -17.6,
+    "dur_s": 1.6,
+    "acima_da_voz_db": 3.5
+   },
+   {
+    "t": 12.17,
+    "db": -15.0,
+    "dur_s": 1.32,
+    "acima_da_voz_db": 6.1
+   },
+   {
+    "t": 12.38,
+    "db": -18.1,
+    "dur_s": 1.11,
+    "acima_da_voz_db": 3.1
+   },
+   {
+    "t": 36.29,
+    "db": -19.5,
+    "dur_s": 0.12,
+    "acima_da_voz_db": 1.7
+   },
+   {
+    "t": 54.22,
+    "db": -19.7,
+    "dur_s": 0.79,
+    "acima_da_voz_db": 1.5
+   },
+   {
+    "t": 56.54,
+    "db": -19.3,
+    "dur_s": 0.86,
+    "acima_da_voz_db": 1.9
+   },
+   {
+    "t": 67.87,
+    "db": -19.1,
+    "dur_s": 0.95,
+    "acima_da_voz_db": 2.1
+   },
+   {
+    "t": 72.05,
+    "db": -18.7,
+    "dur_s": 0.0,
+    "acima_da_voz_db": 2.5
+   }
+  ],
+  "fim_2s_db": -27.8,
+  "curva_cama_4s_db": [
+   null,
+   -23.2,
+   -35.0,
+   -21.6,
+   -32.4,
+   -34.1,
+   -26.5,
+   null,
+   -28.4,
+   -27.8,
+   -30.6,
+   -24.8,
+   -31.8,
+   -31.1,
+   -24.9,
+   -27.1,
+   -22.8,
+   -37.3,
+   -28.1,
+   -29.7,
+   -32.2,
+   -48.6
+  ]
+ },
+ "z4-4pz5ogZprEo": {
+  "voz_db": -20.5,
+  "cama_db": -31.0,
+  "voz_menos_cama_db": 10.5,
+  "cama_centroide_hz": 1912.0,
+  "cama_planura": 0.01,
+  "cama_grave_frac": 0.135,
+  "croma_dominante": "A",
+  "croma_estabilidade": 0.11,
+  "pulso_bpm": 30.4,
+  "pulso_forca": 0.063,
+  "efeitos_nos_buracos": [
+   {
+    "t": 3.97,
+    "db": -17.5,
+    "dur_s": 0.35,
+    "acima_da_voz_db": 2.9
+   },
+   {
+    "t": 6.48,
+    "db": -18.2,
+    "dur_s": 0.51,
+    "acima_da_voz_db": 2.3
+   },
+   {
+    "t": 6.69,
+    "db": -13.9,
+    "dur_s": 0.3,
+    "acima_da_voz_db": 6.5
+   },
+   {
+    "t": 11.61,
+    "db": -16.7,
+    "dur_s": 0.95,
+    "acima_da_voz_db": 3.7
+   },
+   {
+    "t": 14.47,
+    "db": -16.3,
+    "dur_s": 0.14,
+    "acima_da_voz_db": 4.1
+   },
+   {
+    "t": 16.02,
+    "db": -18.4,
+    "dur_s": 0.37,
+    "acima_da_voz_db": 2.0
+   },
+   {
+    "t": 23.55,
+    "db": -17.6,
+    "dur_s": 1.18,
+    "acima_da_voz_db": 2.9
+   },
+   {
+    "t": 33.83,
+    "db": -17.3,
+    "dur_s": 0.07,
+    "acima_da_voz_db": 3.2
+   },
+   {
+    "t": 46.74,
+    "db": -13.4,
+    "dur_s": 0.23,
+    "acima_da_voz_db": 7.1
+   },
+   {
+    "t": 51.13,
+    "db": -19.5,
+    "dur_s": 0.74,
+    "acima_da_voz_db": 1.0
+   },
+   {
+    "t": 52.34,
+    "db": -13.2,
+    "dur_s": 0.6,
+    "acima_da_voz_db": 7.2
+   }
+  ],
+  "fim_2s_db": -27.6,
+  "curva_cama_4s_db": [
+   -38.2,
+   -25.1,
+   -33.2,
+   -35.0,
+   -41.9,
+   -26.5,
+   -39.4,
+   -32.5,
+   -38.2,
+   -33.5,
+   -35.9,
+   -35.5,
+   -27.1,
+   -30.4,
+   null,
+   -31.2,
+   -32.9,
+   -35.7,
+   null,
+   -25.5,
+   -37.6,
+   -29.0
+  ]
+ }
+}

@@ -1,0 +1,2349 @@
+{
+ "resumo": {
+  "corpo_futura_bold_px1080": 63.5,
+  "quadros_com_legenda_frac": 0.902,
+  "cartelas": 89,
+  "dur_mediana_s": 0.876,
+  "palavras_por_cartela": {
+   "1": 6,
+   "2": 37,
+   "3": 33,
+   "4": 10,
+   "5": 3
+  },
+  "chars_mediana": 13.0,
+  "chars_max": 20,
+  "entra_menos_palavra_mediana_s": -0.054,
+  "buraco_entre_cartelas_mediana_s": 0.083,
+  "buracos_zero_frac": 0.0,
+  "altura_px_mediana": 56.0,
+  "centro_y_mediana": 0.8029,
+  "centro_x_mediana": 0.4991,
+  "cor_mediana": [
+   222.0,
+   179.0,
+   1.0
+  ],
+  "contorno_mediana": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "cartelas": [
+  {
+   "largura_prevista_px": 319,
+   "de_s": 0.083,
+   "ate_s": 0.584,
+   "dur_s": 0.5,
+   "palavras": 2,
+   "texto_provavel": "He walks",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": 0.083,
+   "fade_comeca_menos_1a_palavra_s": 0.0,
+   "sai_menos_fim_ultima_s": 0.024,
+   "largura_px": 314,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.5,
+   "cor": [
+    221,
+    178,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 535,
+   "de_s": 0.667,
+   "ate_s": 1.293,
+   "dur_s": 0.626,
+   "palavras": 2,
+   "texto_provavel": "straight toward",
+   "chars": 15,
+   "entra_menos_1a_palavra_s": 0.107,
+   "fade_comeca_menos_1a_palavra_s": 0.024,
+   "sai_menos_fim_ultima_s": -0.047,
+   "largura_px": 548,
+   "altura_px": 70,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 344,
+   "de_s": 1.376,
+   "ate_s": 1.919,
+   "dur_s": 0.542,
+   "palavras": 2,
+   "texto_provavel": "a gunman",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": 0.036,
+   "fade_comeca_menos_1a_palavra_s": -0.047,
+   "sai_menos_fim_ultima_s": -0.041,
+   "largura_px": 349,
+   "altura_px": 49,
+   "centro_y_frac": 0.8107,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 531,
+   "de_s": 2.002,
+   "ate_s": 2.669,
+   "dur_s": 0.667,
+   "palavras": 2,
+   "texto_provavel": "while everyone",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": 0.042,
+   "fade_comeca_menos_1a_palavra_s": -0.041,
+   "sai_menos_fim_ultima_s": -0.131,
+   "largura_px": 536,
+   "altura_px": 68,
+   "centro_y_frac": 0.8047,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    180,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 300,
+   "de_s": 2.753,
+   "ate_s": 3.212,
+   "dur_s": 0.459,
+   "palavras": 2,
+   "texto_provavel": "else runs",
+   "chars": 9,
+   "entra_menos_1a_palavra_s": -0.047,
+   "fade_comeca_menos_1a_palavra_s": -0.131,
+   "sai_menos_fim_ultima_s": -0.148,
+   "largura_px": 303,
+   "altura_px": 53,
+   "centro_y_frac": 0.8013,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    223,
+    180,
+    2
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 505,
+   "de_s": 3.42,
+   "ate_s": 4.296,
+   "dur_s": 0.876,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": 0.06,
+   "fade_comeca_menos_1a_palavra_s": -0.023,
+   "sai_menos_fim_ultima_s": 0.016,
+   "largura_px": 495,
+   "altura_px": 68,
+   "centro_y_frac": 0.8047,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 651,
+   "de_s": 4.379,
+   "ate_s": 5.714,
+   "dur_s": 1.335,
+   "palavras": 3,
+   "texto_provavel": "Inside a classroom,",
+   "chars": 19,
+   "entra_menos_1a_palavra_s": -0.261,
+   "fade_comeca_menos_1a_palavra_s": -0.344,
+   "sai_menos_fim_ultima_s": 0.154,
+   "largura_px": 656,
+   "altura_px": 56,
+   "centro_y_frac": 0.8021,
+   "centro_x_frac": 0.4972,
+   "cor": [
+    223,
+    180,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 350,
+   "de_s": 5.797,
+   "ate_s": 6.59,
+   "dur_s": 0.792,
+   "palavras": 3,
+   "texto_provavel": "a 16 -year",
+   "chars": 10,
+   "entra_menos_1a_palavra_s": -0.123,
+   "fade_comeca_menos_1a_palavra_s": -0.206,
+   "sai_menos_fim_ultima_s": -0.17,
+   "largura_px": 308,
+   "altura_px": 66,
+   "centro_y_frac": 0.8063,
+   "centro_x_frac": 0.5,
+   "cor": [
+    221,
+    178,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 364,
+   "de_s": 6.673,
+   "ate_s": 7.132,
+   "dur_s": 0.459,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 11,
+   "entra_menos_1a_palavra_s": -0.087,
+   "fade_comeca_menos_1a_palavra_s": -0.17,
+   "sai_menos_fim_ultima_s": -0.128,
+   "largura_px": 341,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    221,
+    178,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 484,
+   "de_s": 7.216,
+   "ate_s": 8.091,
+   "dur_s": 0.876,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 16,
+   "entra_menos_1a_palavra_s": -0.044,
+   "fade_comeca_menos_1a_palavra_s": -0.128,
+   "sai_menos_fim_ultima_s": -0.029,
+   "largura_px": 497,
+   "altura_px": 71,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 268,
+   "de_s": 8.175,
+   "ate_s": 9.468,
+   "dur_s": 1.293,
+   "palavras": 2,
+   "texto_provavel": "15 kids.",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": 0.055,
+   "fade_comeca_menos_1a_palavra_s": -0.029,
+   "sai_menos_fim_ultima_s": 0.148,
+   "largura_px": 248,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    180,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 412,
+   "de_s": 9.551,
+   "ate_s": 10.219,
+   "dur_s": 0.667,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 11,
+   "entra_menos_1a_palavra_s": -0.129,
+   "fade_comeca_menos_1a_palavra_s": -0.212,
+   "sai_menos_fim_ultima_s": -0.241,
+   "largura_px": 406,
+   "altura_px": 70,
+   "centro_y_frac": 0.8047,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 432,
+   "de_s": 10.302,
+   "ate_s": 11.178,
+   "dur_s": 0.876,
+   "palavras": 2,
+   "texto_provavel": "already shot",
+   "chars": 12,
+   "entra_menos_1a_palavra_s": -0.158,
+   "fade_comeca_menos_1a_palavra_s": -0.241,
+   "sai_menos_fim_ultima_s": -0.062,
+   "largura_px": 437,
+   "altura_px": 70,
+   "centro_y_frac": 0.8047,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 458,
+   "de_s": 11.261,
+   "ate_s": 12.304,
+   "dur_s": 1.043,
+   "palavras": 2,
+   "texto_provavel": "two students.",
+   "chars": 13,
+   "entra_menos_1a_palavra_s": 0.021,
+   "fade_comeca_menos_1a_palavra_s": -0.062,
+   "sai_menos_fim_ultima_s": 0.224,
+   "largura_px": 462,
+   "altura_px": 52,
+   "centro_y_frac": 0.8016,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 670,
+   "de_s": 12.387,
+   "ate_s": 13.43,
+   "dur_s": 1.043,
+   "palavras": 4,
+   "texto_provavel": "[fala original]",
+   "chars": 18,
+   "entra_menos_1a_palavra_s": -0.193,
+   "fade_comeca_menos_1a_palavra_s": -0.276,
+   "sai_menos_fim_ultima_s": -0.13,
+   "largura_px": 680,
+   "altura_px": 70,
+   "centro_y_frac": 0.8047,
+   "centro_x_frac": 0.5009,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 516,
+   "de_s": 13.513,
+   "ate_s": 14.598,
+   "dur_s": 1.084,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 17,
+   "entra_menos_1a_palavra_s": -0.047,
+   "fade_comeca_menos_1a_palavra_s": -0.13,
+   "sai_menos_fim_ultima_s": 0.278,
+   "largura_px": 527,
+   "altura_px": 70,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 274,
+   "de_s": 14.681,
+   "ate_s": 15.682,
+   "dur_s": 1.001,
+   "palavras": 2,
+   "texto_provavel": "No plan",
+   "chars": 7,
+   "entra_menos_1a_palavra_s": -0.159,
+   "fade_comeca_menos_1a_palavra_s": -0.242,
+   "sai_menos_fim_ultima_s": 0.122,
+   "largura_px": 270,
+   "altura_px": 69,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 565,
+   "de_s": 15.766,
+   "ate_s": 17.1,
+   "dur_s": 1.335,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": 0.206,
+   "fade_comeca_menos_1a_palavra_s": 0.122,
+   "sai_menos_fim_ultima_s": 0.26,
+   "largura_px": 560,
+   "altura_px": 66,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 274,
+   "de_s": 17.226,
+   "ate_s": 17.851,
+   "dur_s": 0.626,
+   "palavras": 2,
+   "texto_provavel": "The rifle",
+   "chars": 9,
+   "entra_menos_1a_palavra_s": -0.134,
+   "fade_comeca_menos_1a_palavra_s": -0.218,
+   "sai_menos_fim_ultima_s": -0.089,
+   "largura_px": 278,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4999,
+   "cor": [
+    222,
+    180,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 207,
+   "de_s": 17.935,
+   "ate_s": 18.227,
+   "dur_s": 0.292,
+   "palavras": 1,
+   "texto_provavel": "points",
+   "chars": 6,
+   "entra_menos_1a_palavra_s": -0.005,
+   "fade_comeca_menos_1a_palavra_s": -0.089,
+   "sai_menos_fim_ultima_s": -0.033,
+   "largura_px": 211,
+   "altura_px": 67,
+   "centro_y_frac": 0.8065,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 578,
+   "de_s": 18.31,
+   "ate_s": 19.353,
+   "dur_s": 1.043,
+   "palavras": 4,
+   "texto_provavel": "[fala original]",
+   "chars": 18,
+   "entra_menos_1a_palavra_s": 0.05,
+   "fade_comeca_menos_1a_palavra_s": -0.033,
+   "sai_menos_fim_ultima_s": 0.073,
+   "largura_px": 585,
+   "altura_px": 70,
+   "centro_y_frac": 0.8047,
+   "centro_x_frac": 0.4977,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 389,
+   "de_s": 19.436,
+   "ate_s": 19.853,
+   "dur_s": 0.417,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 11,
+   "entra_menos_1a_palavra_s": -0.104,
+   "fade_comeca_menos_1a_palavra_s": -0.187,
+   "sai_menos_fim_ultima_s": -0.107,
+   "largura_px": 379,
+   "altura_px": 69,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    221,
+    179,
+    1
+   ],
+   "contorno": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 360,
+   "de_s": 19.937,
+   "ate_s": 20.812,
+   "dur_s": 0.876,
+   "palavras": 2,
+   "texto_provavel": "a hostage,",
+   "chars": 10,
+   "entra_menos_1a_palavra_s": -0.023,
+   "fade_comeca_menos_1a_palavra_s": -0.107,
+   "sai_menos_fim_ultima_s": 0.292,
+   "largura_px": 359,
+   "altura_px": 68,
+   "centro_y_frac": 0.8057,
+   "centro_x_frac": 0.4968,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 448,
+   "de_s": 20.896,
+   "ate_s": 21.271,
+   "dur_s": 0.375,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 12,
+   "entra_menos_1a_palavra_s": -0.084,
+   "fade_comeca_menos_1a_palavra_s": -0.168,
+   "sai_menos_fim_ultima_s": -0.269,
+   "largura_px": 445,
+   "altura_px": 69,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.5005,
+   "cor": [
+    221,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 489,
+   "de_s": 21.355,
+   "ate_s": 22.522,
+   "dur_s": 1.168,
+   "palavras": 2,
+   "texto_provavel": "principal now.",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": -0.185,
+   "fade_comeca_menos_1a_palavra_s": -0.269,
+   "sai_menos_fim_ultima_s": 0.222,
+   "largura_px": 492,
+   "altura_px": 69,
+   "centro_y_frac": 0.8055,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 242,
+   "de_s": 22.606,
+   "ate_s": 23.273,
+   "dur_s": 0.667,
+   "palavras": 1,
+   "texto_provavel": "Please,",
+   "chars": 7,
+   "entra_menos_1a_palavra_s": -0.114,
+   "fade_comeca_menos_1a_palavra_s": -0.198,
+   "sai_menos_fim_ultima_s": 0.113,
+   "largura_px": 224,
+   "altura_px": 53,
+   "centro_y_frac": 0.8013,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 504,
+   "de_s": 23.357,
+   "ate_s": 24.691,
+   "dur_s": 1.335,
+   "palavras": 4,
+   "texto_provavel": "[fala original]",
+   "chars": 16,
+   "entra_menos_1a_palavra_s": -0.203,
+   "fade_comeca_menos_1a_palavra_s": -0.287,
+   "sai_menos_fim_ultima_s": 0.331,
+   "largura_px": 498,
+   "altura_px": 71,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 288,
+   "de_s": 24.858,
+   "ate_s": 25.943,
+   "dur_s": 1.084,
+   "palavras": 2,
+   "texto_provavel": "Fine, go,",
+   "chars": 9,
+   "entra_menos_1a_palavra_s": -0.162,
+   "fade_comeca_menos_1a_palavra_s": -0.245,
+   "sai_menos_fim_ultima_s": 0.063,
+   "largura_px": 294,
+   "altura_px": 51,
+   "centro_y_frac": 0.8018,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 302,
+   "de_s": 26.026,
+   "ate_s": 27.277,
+   "dur_s": 1.251,
+   "palavras": 2,
+   "texto_provavel": "go! Now",
+   "chars": 7,
+   "entra_menos_1a_palavra_s": -0.054,
+   "fade_comeca_menos_1a_palavra_s": -0.137,
+   "sai_menos_fim_ultima_s": -0.063,
+   "largura_px": 279,
+   "altura_px": 50,
+   "centro_y_frac": 0.8021,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 374,
+   "de_s": 27.361,
+   "ate_s": 28.153,
+   "dur_s": 0.792,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 13,
+   "entra_menos_1a_palavra_s": 0.021,
+   "fade_comeca_menos_1a_palavra_s": -0.063,
+   "sai_menos_fim_ultima_s": -0.087,
+   "largura_px": 380,
+   "altura_px": 68,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.5,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 580,
+   "de_s": 28.237,
+   "ate_s": 29.529,
+   "dur_s": 1.293,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 15,
+   "entra_menos_1a_palavra_s": -0.003,
+   "fade_comeca_menos_1a_palavra_s": -0.087,
+   "sai_menos_fim_ultima_s": 0.429,
+   "largura_px": 590,
+   "altura_px": 70,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    223,
+    180,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 521,
+   "de_s": 29.613,
+   "ate_s": 30.739,
+   "dur_s": 1.126,
+   "palavras": 3,
+   "texto_provavel": "[fala original],",
+   "chars": 15,
+   "entra_menos_1a_palavra_s": 0.513,
+   "fade_comeca_menos_1a_palavra_s": 0.429,
+   "sai_menos_fim_ultima_s": -0.021,
+   "largura_px": 536,
+   "altura_px": 55,
+   "centro_y_frac": 0.8029,
+   "centro_x_frac": 0.4972,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 423,
+   "de_s": 30.822,
+   "ate_s": 31.365,
+   "dur_s": 0.542,
+   "palavras": 2,
+   "texto_provavel": "the principal",
+   "chars": 13,
+   "entra_menos_1a_palavra_s": -0.138,
+   "fade_comeca_menos_1a_palavra_s": -0.221,
+   "sai_menos_fim_ultima_s": -0.055,
+   "largura_px": 438,
+   "altura_px": 70,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.5,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 164,
+   "de_s": 31.448,
+   "ate_s": 31.907,
+   "dur_s": 0.459,
+   "palavras": 1,
+   "texto_provavel": "talks",
+   "chars": 5,
+   "entra_menos_1a_palavra_s": 0.028,
+   "fade_comeca_menos_1a_palavra_s": -0.055,
+   "sai_menos_fim_ultima_s": 0.007,
+   "largura_px": 168,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 434,
+   "de_s": 31.99,
+   "ate_s": 32.783,
+   "dur_s": 0.792,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": 0.09,
+   "fade_comeca_menos_1a_palavra_s": 0.007,
+   "sai_menos_fim_ultima_s": -0.037,
+   "largura_px": 440,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    178,
+    2
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 469,
+   "de_s": 32.866,
+   "ate_s": 33.909,
+   "dur_s": 1.043,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 13,
+   "entra_menos_1a_palavra_s": 0.046,
+   "fade_comeca_menos_1a_palavra_s": -0.037,
+   "sai_menos_fim_ultima_s": 0.269,
+   "largura_px": 472,
+   "altura_px": 54,
+   "centro_y_frac": 0.801,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    222,
+    180,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 641,
+   "de_s": 33.992,
+   "ate_s": 35.16,
+   "dur_s": 1.168,
+   "palavras": 4,
+   "texto_provavel": "I want a boombox",
+   "chars": 16,
+   "entra_menos_1a_palavra_s": -0.128,
+   "fade_comeca_menos_1a_palavra_s": -0.211,
+   "sai_menos_fim_ultima_s": 0.06,
+   "largura_px": 649,
+   "altura_px": 53,
+   "centro_y_frac": 0.8013,
+   "centro_x_frac": 0.4975,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 508,
+   "de_s": 35.244,
+   "ate_s": 36.578,
+   "dur_s": 1.335,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": 0.144,
+   "fade_comeca_menos_1a_palavra_s": 0.06,
+   "sai_menos_fim_ultima_s": 0.418,
+   "largura_px": 512,
+   "altura_px": 69,
+   "centro_y_frac": 0.8044,
+   "centro_x_frac": 0.4988,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 200,
+   "de_s": 36.787,
+   "ate_s": 37.162,
+   "dur_s": 0.375,
+   "palavras": 2,
+   "texto_provavel": "I'll tell",
+   "chars": 9,
+   "entra_menos_1a_palavra_s": -0.073,
+   "fade_comeca_menos_1a_palavra_s": -0.157,
+   "sai_menos_fim_ultima_s": -0.138,
+   "largura_px": 225,
+   "altura_px": 56,
+   "centro_y_frac": 0.8005,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    223,
+    179,
+    2
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 191,
+   "de_s": 37.246,
+   "ate_s": 38.455,
+   "dur_s": 1.21,
+   "palavras": 1,
+   "texto_provavel": "them.",
+   "chars": 5,
+   "entra_menos_1a_palavra_s": -0.054,
+   "fade_comeca_menos_1a_palavra_s": -0.138,
+   "sai_menos_fim_ultima_s": 0.875,
+   "largura_px": 205,
+   "altura_px": 54,
+   "centro_y_frac": 0.801,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 322,
+   "de_s": 38.538,
+   "ate_s": 39.039,
+   "dur_s": 0.5,
+   "palavras": 2,
+   "texto_provavel": "He wants",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": -0.081,
+   "fade_comeca_menos_1a_palavra_s": -0.165,
+   "sai_menos_fim_ultima_s": -0.041,
+   "largura_px": 319,
+   "altura_px": 50,
+   "centro_y_frac": 0.8021,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 401,
+   "de_s": 39.122,
+   "ate_s": 40.04,
+   "dur_s": 0.918,
+   "palavras": 2,
+   "texto_provavel": "a boombox",
+   "chars": 9,
+   "entra_menos_1a_palavra_s": 0.042,
+   "fade_comeca_menos_1a_palavra_s": -0.041,
+   "sai_menos_fim_ultima_s": 0.06,
+   "largura_px": 430,
+   "altura_px": 54,
+   "centro_y_frac": 0.801,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 495,
+   "de_s": 40.123,
+   "ate_s": 41.208,
+   "dur_s": 1.084,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 15,
+   "entra_menos_1a_palavra_s": 0.143,
+   "fade_comeca_menos_1a_palavra_s": 0.06,
+   "sai_menos_fim_ultima_s": 0.148,
+   "largura_px": 506,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 463,
+   "de_s": 41.291,
+   "ate_s": 42.084,
+   "dur_s": 0.792,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 13,
+   "entra_menos_1a_palavra_s": 0.011,
+   "fade_comeca_menos_1a_palavra_s": -0.072,
+   "sai_menos_fim_ultima_s": -0.056,
+   "largura_px": 464,
+   "altura_px": 69,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 318,
+   "de_s": 42.167,
+   "ate_s": 42.793,
+   "dur_s": 0.626,
+   "palavras": 2,
+   "texto_provavel": "to watch,",
+   "chars": 9,
+   "entra_menos_1a_palavra_s": 0.027,
+   "fade_comeca_menos_1a_palavra_s": -0.056,
+   "sai_menos_fim_ultima_s": 0.053,
+   "largura_px": 293,
+   "altura_px": 53,
+   "centro_y_frac": 0.8013,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 481,
+   "de_s": 42.876,
+   "ate_s": 43.585,
+   "dur_s": 0.709,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": -0.184,
+   "fade_comeca_menos_1a_palavra_s": -0.267,
+   "sai_menos_fim_ultima_s": -0.155,
+   "largura_px": 486,
+   "altura_px": 68,
+   "centro_y_frac": 0.8047,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 385,
+   "de_s": 43.669,
+   "ate_s": 44.461,
+   "dur_s": 0.792,
+   "palavras": 2,
+   "texto_provavel": "chief bursts",
+   "chars": 12,
+   "entra_menos_1a_palavra_s": -0.071,
+   "fade_comeca_menos_1a_palavra_s": -0.155,
+   "sai_menos_fim_ultima_s": 0.021,
+   "largura_px": 395,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 482,
+   "de_s": 44.544,
+   "ate_s": 45.295,
+   "dur_s": 0.751,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": 0.105,
+   "fade_comeca_menos_1a_palavra_s": 0.021,
+   "sai_menos_fim_ultima_s": -0.005,
+   "largura_px": 491,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 332,
+   "de_s": 45.379,
+   "ate_s": 46.088,
+   "dur_s": 0.709,
+   "palavras": 2,
+   "texto_provavel": "An officer",
+   "chars": 10,
+   "entra_menos_1a_palavra_s": -0.161,
+   "fade_comeca_menos_1a_palavra_s": -0.245,
+   "sai_menos_fim_ultima_s": -0.092,
+   "largura_px": 330,
+   "altura_px": 56,
+   "centro_y_frac": 0.8005,
+   "centro_x_frac": 0.5009,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 403,
+   "de_s": 46.171,
+   "ate_s": 46.63,
+   "dur_s": 0.459,
+   "palavras": 2,
+   "texto_provavel": "crawling on",
+   "chars": 11,
+   "entra_menos_1a_palavra_s": -0.009,
+   "fade_comeca_menos_1a_palavra_s": -0.092,
+   "sai_menos_fim_ultima_s": -0.17,
+   "largura_px": 410,
+   "altura_px": 69,
+   "centro_y_frac": 0.8055,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 293,
+   "de_s": 46.713,
+   "ate_s": 47.13,
+   "dur_s": 0.417,
+   "palavras": 2,
+   "texto_provavel": "the floor",
+   "chars": 9,
+   "entra_menos_1a_palavra_s": -0.087,
+   "fade_comeca_menos_1a_palavra_s": -0.17,
+   "sai_menos_fim_ultima_s": -0.07,
+   "largura_px": 291,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.5005,
+   "cor": [
+    221,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 410,
+   "de_s": 47.214,
+   "ate_s": 48.006,
+   "dur_s": 0.792,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": 0.014,
+   "fade_comeca_menos_1a_palavra_s": -0.07,
+   "sai_menos_fim_ultima_s": -0.054,
+   "largura_px": 416,
+   "altura_px": 70,
+   "centro_y_frac": 0.8047,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 219,
+   "de_s": 48.09,
+   "ate_s": 48.632,
+   "dur_s": 0.542,
+   "palavras": 1,
+   "texto_provavel": "away.",
+   "chars": 5,
+   "entra_menos_1a_palavra_s": 0.03,
+   "fade_comeca_menos_1a_palavra_s": -0.054,
+   "sai_menos_fim_ultima_s": 0.212,
+   "largura_px": 209,
+   "altura_px": 50,
+   "centro_y_frac": 0.8109,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    221,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 196,
+   "de_s": 48.715,
+   "ate_s": 49.633,
+   "dur_s": 0.918,
+   "palavras": 2,
+   "texto_provavel": "All 15",
+   "chars": 6,
+   "entra_menos_1a_palavra_s": -0.065,
+   "fade_comeca_menos_1a_palavra_s": -0.148,
+   "sai_menos_fim_ultima_s": -0.047,
+   "largura_px": 176,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    221,
+    178,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 463,
+   "de_s": 49.716,
+   "ate_s": 51.009,
+   "dur_s": 1.293,
+   "palavras": 3,
+   "texto_provavel": "kids are safe.",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": 0.036,
+   "fade_comeca_menos_1a_palavra_s": -0.047,
+   "sai_menos_fim_ultima_s": 0.109,
+   "largura_px": 461,
+   "altura_px": 60,
+   "centro_y_frac": 0.8021,
+   "centro_x_frac": 0.4968,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 221,
+   "de_s": 51.093,
+   "ate_s": 51.76,
+   "dur_s": 0.667,
+   "palavras": 2,
+   "texto_provavel": "But it's",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": -0.107,
+   "fade_comeca_menos_1a_palavra_s": -0.191,
+   "sai_menos_fim_ultima_s": -0.14,
+   "largura_px": 224,
+   "altura_px": 53,
+   "centro_y_frac": 0.8013,
+   "centro_x_frac": 0.5,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 559,
+   "de_s": 51.843,
+   "ate_s": 52.678,
+   "dur_s": 0.834,
+   "palavras": 4,
+   "texto_provavel": "[fala original]",
+   "chars": 18,
+   "entra_menos_1a_palavra_s": -0.057,
+   "fade_comeca_menos_1a_palavra_s": -0.14,
+   "sai_menos_fim_ultima_s": -0.142,
+   "largura_px": 564,
+   "altura_px": 54,
+   "centro_y_frac": 0.801,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 522,
+   "de_s": 52.761,
+   "ate_s": 54.096,
+   "dur_s": 1.335,
+   "palavras": 4,
+   "texto_provavel": "[fala original]",
+   "chars": 18,
+   "entra_menos_1a_palavra_s": -0.059,
+   "fade_comeca_menos_1a_palavra_s": -0.142,
+   "sai_menos_fim_ultima_s": 0.176,
+   "largura_px": 578,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    223,
+    180,
+    2
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 298,
+   "de_s": 54.179,
+   "ate_s": 54.93,
+   "dur_s": 0.751,
+   "palavras": 2,
+   "texto_provavel": "28 years",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": -0.101,
+   "fade_comeca_menos_1a_palavra_s": -0.184,
+   "sai_menos_fim_ultima_s": -0.15,
+   "largura_px": 293,
+   "altura_px": 66,
+   "centro_y_frac": 0.8063,
+   "centro_x_frac": 0.5005,
+   "cor": [
+    221,
+    178,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 610,
+   "de_s": 55.013,
+   "ate_s": 56.306,
+   "dur_s": 1.293,
+   "palavras": 3,
+   "texto_provavel": "earlier, in college,",
+   "chars": 20,
+   "entra_menos_1a_palavra_s": -0.067,
+   "fade_comeca_menos_1a_palavra_s": -0.15,
+   "sai_menos_fim_ultima_s": -0.034,
+   "largura_px": 598,
+   "altura_px": 70,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.4963,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 714,
+   "de_s": 56.431,
+   "ate_s": 57.849,
+   "dur_s": 1.418,
+   "palavras": 5,
+   "texto_provavel": "[fala original]",
+   "chars": 19,
+   "entra_menos_1a_palavra_s": -0.189,
+   "fade_comeca_menos_1a_palavra_s": -0.272,
+   "sai_menos_fim_ultima_s": -0.111,
+   "largura_px": 705,
+   "altura_px": 68,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 598,
+   "de_s": 57.933,
+   "ate_s": 59.142,
+   "dur_s": 1.21,
+   "palavras": 5,
+   "texto_provavel": "[fala original]",
+   "chars": 17,
+   "entra_menos_1a_palavra_s": -0.027,
+   "fade_comeca_menos_1a_palavra_s": -0.111,
+   "sai_menos_fim_ultima_s": 0.182,
+   "largura_px": 585,
+   "altura_px": 41,
+   "centro_y_frac": 0.8044,
+   "centro_x_frac": 0.4977,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 546,
+   "de_s": 59.226,
+   "ate_s": 59.935,
+   "dur_s": 0.709,
+   "palavras": 2,
+   "texto_provavel": "Another student",
+   "chars": 15,
+   "entra_menos_1a_palavra_s": 0.126,
+   "fade_comeca_menos_1a_palavra_s": 0.042,
+   "sai_menos_fim_ultima_s": -0.085,
+   "largura_px": 562,
+   "altura_px": 54,
+   "centro_y_frac": 0.8012,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 561,
+   "de_s": 60.018,
+   "ate_s": 60.936,
+   "dur_s": 0.918,
+   "palavras": 4,
+   "texto_provavel": "[fala original]",
+   "chars": 17,
+   "entra_menos_1a_palavra_s": -0.002,
+   "fade_comeca_menos_1a_palavra_s": -0.085,
+   "sai_menos_fim_ultima_s": -0.144,
+   "largura_px": 564,
+   "altura_px": 52,
+   "centro_y_frac": 0.8016,
+   "centro_x_frac": 0.5,
+   "cor": [
+    222,
+    180,
+    2
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 294,
+   "de_s": 61.019,
+   "ate_s": 61.353,
+   "dur_s": 0.334,
+   "palavras": 2,
+   "texto_provavel": "and gets",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": -0.061,
+   "fade_comeca_menos_1a_palavra_s": -0.144,
+   "sai_menos_fim_ultima_s": -0.127,
+   "largura_px": 262,
+   "altura_px": 70,
+   "centro_y_frac": 0.8057,
+   "centro_x_frac": 0.5001,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 582,
+   "de_s": 61.436,
+   "ate_s": 62.604,
+   "dur_s": 1.168,
+   "palavras": 3,
+   "texto_provavel": "swept away too.",
+   "chars": 15,
+   "entra_menos_1a_palavra_s": -0.044,
+   "fade_comeca_menos_1a_palavra_s": -0.127,
+   "sai_menos_fim_ultima_s": 0.064,
+   "largura_px": 507,
+   "altura_px": 57,
+   "centro_y_frac": 0.8086,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    221,
+    178,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 439,
+   "de_s": 62.688,
+   "ate_s": 63.563,
+   "dur_s": 0.876,
+   "palavras": 2,
+   "texto_provavel": "His girlfriend",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": -0.192,
+   "fade_comeca_menos_1a_palavra_s": -0.276,
+   "sai_menos_fim_ultima_s": 0.063,
+   "largura_px": 470,
+   "altura_px": 71,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.4964,
+   "cor": [
+    222,
+    180,
+    1
+   ],
+   "contorno": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 660,
+   "de_s": 63.647,
+   "ate_s": 64.982,
+   "dur_s": 1.335,
+   "palavras": 5,
+   "texto_provavel": "[fala original]",
+   "chars": 19,
+   "entra_menos_1a_palavra_s": 0.147,
+   "fade_comeca_menos_1a_palavra_s": 0.063,
+   "sai_menos_fim_ultima_s": 0.022,
+   "largura_px": 650,
+   "altura_px": 70,
+   "centro_y_frac": 0.8057,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 230,
+   "de_s": 65.065,
+   "ate_s": 65.524,
+   "dur_s": 0.459,
+   "palavras": 2,
+   "texto_provavel": "He ties",
+   "chars": 7,
+   "entra_menos_1a_palavra_s": -0.115,
+   "fade_comeca_menos_1a_palavra_s": -0.198,
+   "sai_menos_fim_ultima_s": -0.076,
+   "largura_px": 227,
+   "altura_px": 51,
+   "centro_y_frac": 0.8018,
+   "centro_x_frac": 0.5004,
+   "cor": [
+    222,
+    179,
+    2
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 227,
+   "de_s": 65.607,
+   "ate_s": 65.816,
+   "dur_s": 0.209,
+   "palavras": 2,
+   "texto_provavel": "a rope",
+   "chars": 6,
+   "entra_menos_1a_palavra_s": 0.007,
+   "fade_comeca_menos_1a_palavra_s": -0.076,
+   "sai_menos_fim_ultima_s": -0.124,
+   "largura_px": 220,
+   "altura_px": 49,
+   "centro_y_frac": 0.8107,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    221,
+    179,
+    1
+   ],
+   "contorno": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 363,
+   "de_s": 65.899,
+   "ate_s": 66.316,
+   "dur_s": 0.417,
+   "palavras": 2,
+   "texto_provavel": "around his",
+   "chars": 10,
+   "entra_menos_1a_palavra_s": -0.041,
+   "fade_comeca_menos_1a_palavra_s": -0.124,
+   "sai_menos_fim_ultima_s": -0.184,
+   "largura_px": 369,
+   "altura_px": 54,
+   "centro_y_frac": 0.801,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 542,
+   "de_s": 66.4,
+   "ate_s": 67.818,
+   "dur_s": 1.418,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 15,
+   "entra_menos_1a_palavra_s": -0.1,
+   "fade_comeca_menos_1a_palavra_s": -0.184,
+   "sai_menos_fim_ultima_s": 0.118,
+   "largura_px": 537,
+   "altura_px": 68,
+   "centro_y_frac": 0.8057,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 609,
+   "de_s": 67.985,
+   "ate_s": 68.944,
+   "dur_s": 0.959,
+   "palavras": 4,
+   "texto_provavel": "[fala original]",
+   "chars": 16,
+   "entra_menos_1a_palavra_s": -0.115,
+   "fade_comeca_menos_1a_palavra_s": -0.199,
+   "sai_menos_fim_ultima_s": -0.056,
+   "largura_px": 612,
+   "altura_px": 68,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    180,
+    2
+   ],
+   "contorno": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 502,
+   "de_s": 69.027,
+   "ate_s": 69.695,
+   "dur_s": 0.667,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 15,
+   "entra_menos_1a_palavra_s": 0.027,
+   "fade_comeca_menos_1a_palavra_s": -0.056,
+   "sai_menos_fim_ultima_s": -0.065,
+   "largura_px": 514,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 719,
+   "de_s": 69.778,
+   "ate_s": 70.821,
+   "dur_s": 1.043,
+   "palavras": 4,
+   "texto_provavel": "drag them back over",
+   "chars": 19,
+   "entra_menos_1a_palavra_s": 0.018,
+   "fade_comeca_menos_1a_palavra_s": -0.065,
+   "sai_menos_fim_ultima_s": -0.219,
+   "largura_px": 722,
+   "altura_px": 69,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.499,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 418,
+   "de_s": 70.904,
+   "ate_s": 71.863,
+   "dur_s": 0.959,
+   "palavras": 2,
+   "texto_provavel": "sharp rocks.",
+   "chars": 12,
+   "entra_menos_1a_palavra_s": -0.136,
+   "fade_comeca_menos_1a_palavra_s": -0.219,
+   "sai_menos_fim_ultima_s": 0.123,
+   "largura_px": 420,
+   "altura_px": 69,
+   "centro_y_frac": 0.8049,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 483,
+   "de_s": 71.947,
+   "ate_s": 73.156,
+   "dur_s": 1.21,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 14,
+   "entra_menos_1a_palavra_s": -0.173,
+   "fade_comeca_menos_1a_palavra_s": -0.257,
+   "sai_menos_fim_ultima_s": 0.216,
+   "largura_px": 485,
+   "altura_px": 54,
+   "centro_y_frac": 0.801,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 592,
+   "de_s": 73.24,
+   "ate_s": 74.157,
+   "dur_s": 0.918,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 17,
+   "entra_menos_1a_palavra_s": -0.04,
+   "fade_comeca_menos_1a_palavra_s": -0.124,
+   "sai_menos_fim_ultima_s": 0.077,
+   "largura_px": 604,
+   "altura_px": 54,
+   "centro_y_frac": 0.801,
+   "centro_x_frac": 0.5,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 266,
+   "de_s": 74.241,
+   "ate_s": 74.825,
+   "dur_s": 0.584,
+   "palavras": 1,
+   "texto_provavel": "doesn't.",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": 0.161,
+   "fade_comeca_menos_1a_palavra_s": 0.077,
+   "sai_menos_fim_ultima_s": -0.055,
+   "largura_px": 267,
+   "altura_px": 53,
+   "centro_y_frac": 0.8013,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 286,
+   "de_s": 74.908,
+   "ate_s": 75.575,
+   "dur_s": 0.667,
+   "palavras": 2,
+   "texto_provavel": "For that,",
+   "chars": 9,
+   "entra_menos_1a_palavra_s": -0.152,
+   "fade_comeca_menos_1a_palavra_s": -0.235,
+   "sai_menos_fim_ultima_s": 0.035,
+   "largura_px": 280,
+   "altura_px": 61,
+   "centro_y_frac": 0.8029,
+   "centro_x_frac": 0.4972,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 245,
+   "de_s": 75.659,
+   "ate_s": 76.034,
+   "dur_s": 0.375,
+   "palavras": 2,
+   "texto_provavel": "he gets",
+   "chars": 7,
+   "entra_menos_1a_palavra_s": -0.121,
+   "fade_comeca_menos_1a_palavra_s": -0.205,
+   "sai_menos_fim_ultima_s": -0.106,
+   "largura_px": 243,
+   "altura_px": 71,
+   "centro_y_frac": 0.8055,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 674,
+   "de_s": 76.118,
+   "ate_s": 77.452,
+   "dur_s": 1.335,
+   "palavras": 4,
+   "texto_provavel": "[fala original]",
+   "chars": 19,
+   "entra_menos_1a_palavra_s": -0.022,
+   "fade_comeca_menos_1a_palavra_s": -0.106,
+   "sai_menos_fim_ultima_s": 0.092,
+   "largura_px": 653,
+   "altura_px": 55,
+   "centro_y_frac": 0.8008,
+   "centro_x_frac": 0.4995,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 621,
+   "de_s": 77.578,
+   "ate_s": 78.62,
+   "dur_s": 1.043,
+   "palavras": 3,
+   "texto_provavel": "[fala original],",
+   "chars": 18,
+   "entra_menos_1a_palavra_s": -0.103,
+   "fade_comeca_menos_1a_palavra_s": -0.186,
+   "sai_menos_fim_ultima_s": 0.16,
+   "largura_px": 616,
+   "altura_px": 57,
+   "centro_y_frac": 0.8018,
+   "centro_x_frac": 0.4972,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 472,
+   "de_s": 78.704,
+   "ate_s": 79.663,
+   "dur_s": 0.959,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 13,
+   "entra_menos_1a_palavra_s": -0.136,
+   "fade_comeca_menos_1a_palavra_s": -0.22,
+   "sai_menos_fim_ultima_s": 0.123,
+   "largura_px": 465,
+   "altura_px": 52,
+   "centro_y_frac": 0.8016,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    223,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 282,
+   "de_s": 79.746,
+   "ate_s": 80.455,
+   "dur_s": 0.709,
+   "palavras": 2,
+   "texto_provavel": "Only six",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": -0.154,
+   "fade_comeca_menos_1a_palavra_s": -0.237,
+   "sai_menos_fim_ultima_s": -0.185,
+   "largura_px": 282,
+   "altura_px": 69,
+   "centro_y_frac": 0.8055,
+   "centro_x_frac": 0.4981,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 600,
+   "de_s": 80.539,
+   "ate_s": 81.623,
+   "dur_s": 1.084,
+   "palavras": 3,
+   "texto_provavel": "people have ever",
+   "chars": 16,
+   "entra_menos_1a_palavra_s": -0.101,
+   "fade_comeca_menos_1a_palavra_s": -0.185,
+   "sai_menos_fim_ultima_s": -0.137,
+   "largura_px": 600,
+   "altura_px": 70,
+   "centro_y_frac": 0.8052,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    180,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 438,
+   "de_s": 81.707,
+   "ate_s": 82.666,
+   "dur_s": 0.959,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 13,
+   "entra_menos_1a_palavra_s": -0.053,
+   "fade_comeca_menos_1a_palavra_s": -0.137,
+   "sai_menos_fim_ultima_s": 0.206,
+   "largura_px": 456,
+   "altura_px": 51,
+   "centro_y_frac": 0.8018,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    222,
+    179,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 315,
+   "de_s": 82.749,
+   "ate_s": 83.458,
+   "dur_s": 0.709,
+   "palavras": 2,
+   "texto_provavel": "His name",
+   "chars": 8,
+   "entra_menos_1a_palavra_s": -0.131,
+   "fade_comeca_menos_1a_palavra_s": -0.214,
+   "sai_menos_fim_ultima_s": -0.042,
+   "largura_px": 318,
+   "altura_px": 51,
+   "centro_y_frac": 0.8018,
+   "centro_x_frac": 0.4991,
+   "cor": [
+    223,
+    180,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "largura_prevista_px": 671,
+   "de_s": 83.542,
+   "ate_s": 84.835,
+   "dur_s": 1.293,
+   "palavras": 3,
+   "texto_provavel": "[fala original]",
+   "chars": 18,
+   "entra_menos_1a_palavra_s": 0.042,
+   "fade_comeca_menos_1a_palavra_s": -0.042,
+   "sai_menos_fim_ultima_s": 0.035,
+   "largura_px": 671,
+   "altura_px": 54,
+   "centro_y_frac": 0.801,
+   "centro_x_frac": 0.4986,
+   "cor": [
+    222,
+    178,
+    1
+   ],
+   "contorno": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

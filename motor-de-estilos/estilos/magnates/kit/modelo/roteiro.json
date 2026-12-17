@@ -1,0 +1,298 @@
+{
+ "fps": 25,
+ "duracao": 16.32,
+ "tema": "MOLDE DA ABERTURA (tempos calibrados 1:1 na referência). Troque placas, textos e logos pelos do tema; a ordem e os tempos são o molde.",
+ "acabamento": {},
+ "planos": [
+  {
+   "id": "p01",
+   "tipo": "preto",
+   "de": 0.0,
+   "ate": 0.08
+  },
+  {
+   "id": "p02",
+   "tipo": "barras_tv",
+   "de": 0.08,
+   "ate": 0.44
+  },
+  {
+   "id": "p03",
+   "tipo": "arquivo",
+   "de": 0.44,
+   "ate": 2.8,
+   "img": "/assets/molde/arquivo_medio.jpg",
+   "zoomPorQuadro": 1.0003,
+   "legendas": [
+    {
+     "de": 0,
+     "ate": 1.0,
+     "texto": "Levanta a mão aí:"
+    },
+    {
+     "de": 1.0,
+     "ate": 2.36,
+     "texto": "quem já ouviu falar da [EMPRESA]?"
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "tipo": "arquivo",
+   "de": 2.8,
+   "ate": 5.44,
+   "img": "/assets/molde/arquivo_aberto.jpg",
+   "zoomPorQuadro": 1.0017,
+   "logoSelo": "/assets/molde/selo.png",
+   "selos": [
+    {
+     "t": 0.16,
+     "x": 0.66,
+     "y": 0.62,
+     "tam": 0.15,
+     "saida": {
+      "t": 2.1,
+      "apaga": 13
+     }
+    },
+    {
+     "t": 0.56,
+     "x": 0.33,
+     "y": 0.66,
+     "tam": 0.17,
+     "saida": {
+      "t": 2.1,
+      "apaga": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "tipo": "moldura_fogo",
+   "de": 5.44,
+   "ate": 7.68,
+   "fotos": [
+    {
+     "img": "/assets/molde/foto1.jpg",
+     "de": 0.0,
+     "ate": 0.56,
+     "moldura": [
+      0.68,
+      0.815
+     ]
+    },
+    {
+     "img": "/assets/molde/foto2.jpg",
+     "de": 0.56,
+     "ate": 1.12,
+     "moldura": [
+      0.7,
+      0.815
+     ]
+    },
+    {
+     "img": "/assets/molde/foto3.jpg",
+     "de": 1.12,
+     "ate": 1.68,
+     "moldura": [
+      0.61,
+      1.05
+     ],
+     "centro": [
+      0.49,
+      0.5
+     ],
+     "giro": -0.4
+    },
+    {
+     "img": "/assets/molde/foto4.jpg",
+     "de": 1.68,
+     "ate": 2.24,
+     "moldura": [
+      0.74,
+      0.815
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "tipo": "google_home",
+   "de": 7.68,
+   "ate": 9.96,
+   "dur": 2.04,
+   "atraso": 0.24
+  },
+  {
+   "id": "p07",
+   "tipo": "busca_digitando",
+   "de": 9.96,
+   "ate": 11.64,
+   "texto": "As empresas mais valiosas do mundo"
+  },
+  {
+   "id": "p08",
+   "tipo": "resultados",
+   "de": 11.64,
+   "ate": 13.0,
+   "perguntas": [
+    "Qual é a empresa mais valiosa do mundo?",
+    "Quais são as 10 maiores empresas do mundo?",
+    "Quem vale mais: [A] ou [B]?",
+    "Quais empresas cresceram mais em 2026?"
+   ],
+   "resultados": [
+    {
+     "url": "https://pt.wikipedia.org › wiki › Lista_de_empresas",
+     "titulo": "Lista das maiores empresas do mundo – Wikipédia",
+     "resumo": [
+      "As **maiores empresas** do mundo por valor de mercado, receita e número de",
+      "funcionários. Troque este texto pelo resultado real do tema ..."
+     ]
+    },
+    {
+     "url": "https://www.exemplo.com.br › ranking",
+     "titulo": "Ranking: as 100 empresas mais valiosas do planeta",
+     "resumo": [
+      "Veja quem lidera o **ranking** deste ano e quanto vale cada uma ..."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "tipo": "plexo_logos",
+   "de": 13.0,
+   "ate": 16.32,
+   "logos": [
+    {
+     "nome": "Marca A",
+     "img": "/assets/molde/logo1.png",
+     "t": 0.2,
+     "altura": 5.0
+    },
+    {
+     "nome": "Marca B",
+     "img": "/assets/molde/logo2.png",
+     "t": 0.76,
+     "altura": 5.0
+    },
+    {
+     "nome": "Marca C",
+     "img": "/assets/molde/logo3.png",
+     "t": 1.24,
+     "altura": 5.0
+    }
+   ]
+  }
+ ],
+ "transicoes": [
+  {
+   "tipo": "queima",
+   "t": 5.44,
+   "antes": 0.08,
+   "depois": 0.16
+  },
+  {
+   "tipo": "glitch",
+   "t": 7.68,
+   "antes": 0.24,
+   "depois": 0.28
+  },
+  {
+   "tipo": "lente",
+   "t": 13.0,
+   "antes": 0.04,
+   "depois": 0.04
+  }
+ ],
+ "voz": [],
+ "som": [
+  {
+   "tipo": "chiado_tv",
+   "t": 0.08,
+   "dur": 0.36
+  },
+  {
+   "tipo": "pop",
+   "t": 2.96,
+   "ganho": 0.35
+  },
+  {
+   "tipo": "pop",
+   "t": 3.36,
+   "ganho": 0.32
+  },
+  {
+   "tipo": "brilho",
+   "t": 5.4,
+   "dur": 0.35
+  },
+  {
+   "tipo": "whoosh",
+   "t": 5.44,
+   "dur": 0.5
+  },
+  {
+   "tipo": "impacto",
+   "t": 5.48,
+   "ganho": 0.63
+  },
+  {
+   "tipo": "foto",
+   "t": 6.0
+  },
+  {
+   "tipo": "foto",
+   "t": 6.56
+  },
+  {
+   "tipo": "foto",
+   "t": 7.12
+  },
+  {
+   "tipo": "glitch",
+   "t": 7.44,
+   "dur": 0.48
+  },
+  {
+   "tipo": "impacto",
+   "t": 7.92,
+   "ganho": 0.45
+  },
+  {
+   "tipo": "teclado",
+   "t": 9.98,
+   "n": 34,
+   "passo": 0.021
+  },
+  {
+   "tipo": "whoosh",
+   "t": 13.0,
+   "dur": 0.4,
+   "pan": -0.3,
+   "ganho": 0.25
+  },
+  {
+   "tipo": "impacto",
+   "t": 13.36,
+   "ganho": 0.2
+  },
+  {
+   "tipo": "pop",
+   "t": 13.2,
+   "ganho": 0.7
+  },
+  {
+   "tipo": "pop",
+   "t": 13.76,
+   "ganho": 0.7
+  },
+  {
+   "tipo": "pop",
+   "t": 14.24,
+   "ganho": 0.7
+  }
+ ]
+}

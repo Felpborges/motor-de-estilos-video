@@ -1,0 +1,95 @@
+{
+ "loudness": {
+  "lufs_integrado": -15.54,
+  "pico_real_dbtp": -0.89,
+  "lra": 4.3
+ },
+ "estereo": {
+  "correlacao_ED": 0.986,
+  "lateral_na_fala_db": -40.0,
+  "lateral_nas_pausas_db": -37.1
+ },
+ "voz_db": -17.7,
+ "meio_nas_pausas_db": -21.3,
+ "voz_menos_cama_db": 3.6,
+ "pausas": {
+  "n": 26,
+  "mediana_s": 0.43,
+  "max_s": 1.1
+ },
+ "ataques_fora_da_fala": [
+  {
+   "t": 4.19,
+   "db": -9.7,
+   "na_fala": false
+  },
+  {
+   "t": 24.48,
+   "db": -16.5,
+   "na_fala": false
+  },
+  {
+   "t": 31.51,
+   "db": -13.9,
+   "na_fala": false
+  },
+  {
+   "t": 34.61,
+   "db": -15.2,
+   "na_fala": false
+  },
+  {
+   "t": 40.51,
+   "db": -14.0,
+   "na_fala": false
+  },
+  {
+   "t": 50.08,
+   "db": -9.1,
+   "na_fala": false
+  },
+  {
+   "t": 64.6,
+   "db": -18.5,
+   "na_fala": false
+  },
+  {
+   "t": 64.94,
+   "db": -12.2,
+   "na_fala": false
+  },
+  {
+   "t": 71.91,
+   "db": -14.6,
+   "na_fala": false
+  }
+ ],
+ "ataques_total": 59
+}
+fala: {'palavras': 239, 'duracao_s': 90.5694375, 'pps_total': 2.639, 'primeira_palavra_s': 0.0, 'ultima_palavra_fim_s': 90.1, 'palavras_por_frase_mediana': 9.0}
+entre frases: 0.38 0.77
+{'ini': 0.0, 'texto': "[fala original]", 'f0_med': 125.0, 'f0_iqr': 42.9}
+{'ini': 4.[fala original]', 'f0_med': 110.7, 'f0_iqr': 52.0}
+{'ini': 9.[fala original]', 'f0_med': 99.7, 'f0_iqr': 27.4}
+{'ini': 13.[fala original]', 'f0_med': 91.2, 'f0_iqr': 16.7}
+{'ini': 15.86, 'texto': "[fala original] [fala original]", 'f0_med': 107.5, 'f0_iqr': 43.5}
+{'ini': 19.[fala original]', 'f0_med': 113.6, 'f0_iqr': 22.7}
+{'ini': 24.68, 'texto': '10 days.', 'f0_med': 82.4, 'f0_iqr': 11.2}
+{'ini': 25.[fala original]', 'f0_med': 106.9, 'f0_iqr': 70.2}
+{'ini': 31.[fala original]', 'f0_med': 85.1, 'f0_iqr': 41.3}
+{'ini': 34.64, 'texto': "[fala original]", 'f0_med': 60.7, 'f0_iqr': 1.0}
+{'ini': 39.[fala original]', 'f0_med': 130.1, 'f0_iqr': 68.2}
+{'ini': 42.[fala original] [fala original]', 'f0_med': 114.6, 'f0_iqr': 64.4}
+{'ini': 45.[fala original] [fala original]', 'f0_med': 110.7, 'f0_iqr': 59.1}
+{'ini': 50.18, 'texto': 'Day 11.', 'f0_med': 131.6, 'f0_iqr': 54.2}
+{'ini': 51.[fala original]', 'f0_med': 101.5, 'f0_iqr': 44.5}
+{'ini': 53.[fala original] [fala original]', 'f0_med': 99.2, 'f0_iqr': 47.9}
+{'ini': 58.[fala original]2, 'f0_iqr': 27.0}
+{'ini': 61.56, 'texto': "[fala original]", 'f0_med': 183.0, 'f0_iqr': 73.3}
+{'ini': 65.0, 'texto': "[fala original]", 'f0_med': 122.5, 'f0_iqr': 40.0}
+{'ini': 67.[fala original]', 'f0_med': 271.0, 'f0_iqr': 30.5}
+{'ini': 70.[fala original]', 'f0_med': 130.9, 'f0_iqr': 21.3}
+{'ini': 71.[fala original]', 'f0_med': 112.6, 'f0_iqr': 16.9}
+{'ini': 76.8, 'texto': "[fala original]", 'f0_med': 110.0, 'f0_iqr': 31.7}
+{'ini': 83.[fala original]', 'f0_med': 127.9, 'f0_iqr': 45.9}
+{'ini': 86.[fala original] [fala original]', 'f0_med': 99.7, 'f0_iqr': 60.2}

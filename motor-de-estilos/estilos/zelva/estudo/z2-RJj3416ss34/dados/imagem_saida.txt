@@ -1,0 +1,62 @@
+T01 {'cobertura_pct': 7.42, 'largura_px1080': {'p25': 2.0, 'mediana': 5.0, 'p75': 7.0, 'p90': 8.59}, 'cor': '#231212'} {'espacial_dp': 0.01, 'correlacao_entre_quadros': 0.042} {'frac_nitida': 0.095, 'contraste_nitidez': 23.9} 0.556
+T02 {'cobertura_pct': 7.45, 'largura_px1080': {'p25': 3.0, 'mediana': 3.6, 'p75': 5.0, 'p90': 6.0}, 'cor': '#0F2752'} {'espacial_dp': 0.05, 'correlacao_entre_quadros': 0.005} {'frac_nitida': 0.021, 'contraste_nitidez': 9.1} 0.869
+T03 {'cobertura_pct': 1.58, 'largura_px1080': {'p25': 1.4, 'mediana': 3.0, 'p75': 5.0, 'p90': 7.0}, 'cor': '#030002'} {'espacial_dp': 0.14, 'correlacao_entre_quadros': 0.001} {'frac_nitida': 0.028, 'contraste_nitidez': 72.2} 0.648
+T04 {'cobertura_pct': 3.89, 'largura_px1080': {'p25': 2.0, 'mediana': 2.8, 'p75': 4.0, 'p90': 6.0}, 'cor': '#152325'} {'espacial_dp': 0.05, 'correlacao_entre_quadros': -0.003} {'frac_nitida': 0.058, 'contraste_nitidez': 33.7} 0.543
+T05 {'cobertura_pct': 4.77, 'largura_px1080': {'p25': 2.0, 'mediana': 3.0, 'p75': 4.0, 'p90': 5.0}, 'cor': '#292638'} {'espacial_dp': 0.07, 'correlacao_entre_quadros': 0.01} {'frac_nitida': 0.088, 'contraste_nitidez': 14.8} 0.748
+T06 {'cobertura_pct': 6.08, 'largura_px1080': {'p25': 4.0, 'mediana': 7.0, 'p75': 8.0, 'p90': 9.0}, 'cor': '#0D1610'} {'espacial_dp': 0.02, 'correlacao_entre_quadros': 0.002} {'frac_nitida': 0.055, 'contraste_nitidez': 183.7} 1.883
+T07 {'cobertura_pct': 8.11, 'largura_px1080': {'p25': 3.0, 'mediana': 4.0, 'p75': 5.0, 'p90': 6.0}, 'cor': '#0D1C36'} {'espacial_dp': 0.13, 'correlacao_entre_quadros': 0.004} {'frac_nitida': 0.049, 'contraste_nitidez': 11.8} 0.931
+T08 {'cobertura_pct': 4.79, 'largura_px1080': {'p25': 2.0, 'mediana': 3.0, 'p75': 4.0, 'p90': 5.0}, 'cor': '#0D262E'} {'espacial_dp': 0.14, 'correlacao_entre_quadros': 0.013} {'frac_nitida': 0.042, 'contraste_nitidez': 32.7} 1.014
+T09 {'cobertura_pct': 7.25, 'largura_px1080': {'p25': 3.6, 'mediana': 4.2, 'p75': 5.39, 'p90': 6.39}, 'cor': '#25202C'} {'espacial_dp': 0.06, 'correlacao_entre_quadros': 0.001} {'frac_nitida': 0.061, 'contraste_nitidez': 10.1} 0.593
+T10 {'cobertura_pct': 4.59, 'largura_px1080': {'p25': 3.6, 'mediana': 5.0, 'p75': 6.4, 'p90': 7.19}, 'cor': '#2A1F1E'} {'espacial_dp': 0.03, 'correlacao_entre_quadros': 0.001} {'frac_nitida': 0.043, 'contraste_nitidez': 72.6} 0.79
+T11 {'cobertura_pct': 0.66, 'largura_px1080': {'p25': 6.0, 'mediana': 7.0, 'p75': 7.19, 'p90': 11.8}, 'cor': '#020000'} {'espacial_dp': 0.49, 'correlacao_entre_quadros': 0.035} {'frac_nitida': 0.021, 'contraste_nitidez': 48.7} 1.031
+T12 {'cobertura_pct': 2.81, 'largura_px1080': {'p25': 2.2, 'mediana': 3.2, 'p75': 6.0, 'p90': 8.0}, 'cor': '#161815'} {'espacial_dp': 0.06, 'correlacao_entre_quadros': -0.001} {'frac_nitida': 0.04, 'contraste_nitidez': 25.6} 1.883
+T13 {'cobertura_pct': 3.61, 'largura_px1080': {'p25': 3.0, 'mediana': 4.2, 'p75': 6.0, 'p90': 7.0}, 'cor': '#0F2219'} {'espacial_dp': 0.03, 'correlacao_entre_quadros': 0.004} {'frac_nitida': 0.045, 'contraste_nitidez': 83.1} 1.075
+T14 {'cobertura_pct': 3.73, 'largura_px1080': {'p25': 3.6, 'mediana': 5.0, 'p75': 6.0, 'p90': 7.0}, 'cor': '#161F17'} {'espacial_dp': 0.02, 'correlacao_entre_quadros': 0.201} {'frac_nitida': 0.053, 'contraste_nitidez': 209.5} 1.008
+T15 {'cobertura_pct': 6.22, 'largura_px1080': {'p25': 5.0, 'mediana': 6.59, 'p75': 8.59, 'p90': 9.8}, 'cor': '#231913'} {'espacial_dp': 0.03, 'correlacao_entre_quadros': -0.003} {'frac_nitida': 0.053, 'contraste_nitidez': 38.3} 0.888
+T16 {'cobertura_pct': 3.18, 'largura_px1080': {'p25': 3.2, 'mediana': 6.0, 'p75': 9.0, 'p90': 11.0}, 'cor': '#2E1B14'} {'espacial_dp': 0.02, 'correlacao_entre_quadros': 0.0} {'frac_nitida': 0.018, 'contraste_nitidez': 48.0} 1.135
+T17 {'cobertura_pct': 1.74, 'largura_px1080': {'p25': 1.4, 'mediana': 4.0, 'p75': 6.0, 'p90': 7.0}, 'cor': '#040001'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': 0.368} {'frac_nitida': 0.037, 'contraste_nitidez': 83.4} 1.407
+T18 {'cobertura_pct': 4.17, 'largura_px1080': {'p25': 4.0, 'mediana': 6.0, 'p75': 6.4, 'p90': 7.8}, 'cor': '#3A1811'} {'espacial_dp': 0.03, 'correlacao_entre_quadros': 0.427} {'frac_nitida': 0.046, 'contraste_nitidez': 116.5} 0.972
+T19 {'cobertura_pct': 5.96, 'largura_px1080': {'p25': 4.0, 'mediana': 6.0, 'p75': 7.0, 'p90': 8.0}, 'cor': '#3A1A14'} {'espacial_dp': 0.03, 'correlacao_entre_quadros': 0.004} {'frac_nitida': 0.075, 'contraste_nitidez': 20.0} 0.885
+T20 {'cobertura_pct': 9.17, 'largura_px1080': {'p25': 5.0, 'mediana': 5.39, 'p75': 6.4, 'p90': 8.0}, 'cor': '#242020'} {'espacial_dp': 0.03, 'correlacao_entre_quadros': 0.005} {'frac_nitida': 0.27, 'contraste_nitidez': 10.0} 1.051
+T21 {'cobertura_pct': 0.46, 'largura_px1080': {'p25': 3.0, 'mediana': 4.0, 'p75': 5.0, 'p90': 6.0}, 'cor': '#3A2319'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': 0.0} {'frac_nitida': 0.0, 'contraste_nitidez': 13.9} 1.256
+T22 {'cobertura_pct': 5.05, 'largura_px1080': {'p25': 4.0, 'mediana': 5.0, 'p75': 6.0, 'p90': 6.59}, 'cor': '#0A1D1B'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': -0.001} {'frac_nitida': 0.044, 'contraste_nitidez': 188.8} 1.008
+T23 {'cobertura_pct': 5.18, 'largura_px1080': {'p25': 5.0, 'mediana': 5.6, 'p75': 6.39, 'p90': 7.0}, 'cor': '#2A1425'} {'espacial_dp': 0.02, 'correlacao_entre_quadros': 0.17} {'frac_nitida': 0.029, 'contraste_nitidez': 49.0} 1.134
+T24 {'cobertura_pct': 3.92, 'largura_px1080': {'p25': 4.0, 'mediana': 5.0, 'p75': 6.0, 'p90': 6.59}, 'cor': '#0D1A17'} {'espacial_dp': 0.03, 'correlacao_entre_quadros': 0.0} {'frac_nitida': 0.044, 'contraste_nitidez': 289.9} 0.97
+T25 {'cobertura_pct': 3.4, 'largura_px1080': {'p25': 2.8, 'mediana': 4.0, 'p75': 4.39, 'p90': 6.0}, 'cor': '#142018'} {'espacial_dp': 0.02, 'correlacao_entre_quadros': 0.432} {'frac_nitida': 0.043, 'contraste_nitidez': 293.2} 1.137
+T26 {'cobertura_pct': 4.08, 'largura_px1080': {'p25': 4.0, 'mediana': 6.0, 'p75': 6.4, 'p90': 7.0}, 'cor': '#2D1712'} {'espacial_dp': 0.02, 'correlacao_entre_quadros': -0.001} {'frac_nitida': 0.063, 'contraste_nitidez': 201.4} 1.06
+T27 {'cobertura_pct': 4.07, 'largura_px1080': {'p25': 6.0, 'mediana': 7.0, 'p75': 7.19, 'p90': 8.0}, 'cor': '#2E1713'} {'espacial_dp': 0.01, 'correlacao_entre_quadros': -0.0} {'frac_nitida': 0.055, 'contraste_nitidez': 526.0} 1.044
+T28 {'cobertura_pct': 1.77, 'largura_px1080': {'p25': 1.0, 'mediana': 2.0, 'p75': 3.0, 'p90': 6.0}, 'cor': '#1B2025'} {'espacial_dp': 0.09, 'correlacao_entre_quadros': 0.003} {'frac_nitida': 0.018, 'contraste_nitidez': 24.5} 1.361
+T29 {'cobertura_pct': 3.52, 'largura_px1080': {'p25': 2.0, 'mediana': 3.0, 'p75': 4.0, 'p90': 6.0}, 'cor': '#211C1D'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': 0.017} {'frac_nitida': 0.037, 'contraste_nitidez': 247.8} 1.302
+T30 {'cobertura_pct': 5.13, 'largura_px1080': {'p25': 2.0, 'mediana': 2.8, 'p75': 3.6, 'p90': 4.2}, 'cor': '#23242A'} {'espacial_dp': 0.03, 'correlacao_entre_quadros': 0.041} {'frac_nitida': 0.155, 'contraste_nitidez': 12.6} 0.96
+T31 {'cobertura_pct': 4.86, 'largura_px1080': {'p25': 3.0, 'mediana': 4.0, 'p75': 5.0, 'p90': 6.39}, 'cor': '#0F1A14'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': 0.261} {'frac_nitida': 0.071, 'contraste_nitidez': 277.9} 1.444
+T32 {'cobertura_pct': 4.76, 'largura_px1080': {'p25': 3.0, 'mediana': 4.0, 'p75': 5.0, 'p90': 6.0}, 'cor': '#111B15'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': 0.116} {'frac_nitida': 0.067, 'contraste_nitidez': 164.5} 1.694
+T33 {'cobertura_pct': 0.59, 'largura_px1080': {'p25': 6.0, 'mediana': 7.0, 'p75': 7.0, 'p90': 7.19}, 'cor': '#020000'} {'espacial_dp': 0.36, 'correlacao_entre_quadros': 0.003} {'frac_nitida': 0.021, 'contraste_nitidez': 58.9} 1.002
+T34 {'cobertura_pct': 1.1, 'largura_px1080': {'p25': 2.0, 'mediana': 6.0, 'p75': 7.0, 'p90': 10.0}, 'cor': '#010001'} {'espacial_dp': 0.15, 'correlacao_entre_quadros': 0.063} {'frac_nitida': 0.03, 'contraste_nitidez': 121.0} 1.217
+T35 {'cobertura_pct': 15.18, 'largura_px1080': {'p25': 7.0, 'mediana': 8.0, 'p75': 9.0, 'p90': 10.0}, 'cor': '#261A13'} {'espacial_dp': 0.06, 'correlacao_entre_quadros': -0.005} {'frac_nitida': 0.1, 'contraste_nitidez': 11.5} 0.767
+T36 {'cobertura_pct': 0.16, 'largura_px1080': {'p25': 2.0, 'mediana': 3.0, 'p75': 4.0, 'p90': 6.0}, 'cor': '#192A26'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': 0.005} {'frac_nitida': 0.001, 'contraste_nitidez': 11.5} 1.149
+T37 {'cobertura_pct': 1.38, 'largura_px1080': {'p25': 5.0, 'mediana': 6.0, 'p75': 7.0, 'p90': 7.0}, 'cor': '#040001'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': 0.002} {'frac_nitida': 0.032, 'contraste_nitidez': 326.2} 0.974
+T38 {'cobertura_pct': 6.39, 'largura_px1080': {'p25': 4.0, 'mediana': 5.0, 'p75': 6.59, 'p90': 7.19}, 'cor': '#371E12'} {'espacial_dp': 0.01, 'correlacao_entre_quadros': 0.007} {'frac_nitida': 0.112, 'contraste_nitidez': 24.6} 0.993
+T39 {'cobertura_pct': 1.25, 'largura_px1080': {'p25': 4.0, 'mediana': 6.0, 'p75': 7.0, 'p90': 10.0}, 'cor': '#030103'} {'espacial_dp': 0.02, 'correlacao_entre_quadros': -0.002} {'frac_nitida': 0.022, 'contraste_nitidez': 254.8} 1.329
+/private/tmp/claude-501/s/984110479370/scratchpad/venv2/lib/python3.11/site-packages/numpy/_core/_methods.[fala original] <= [fala original]
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/private/tmp/claude-501/s/984110479370/scratchpad/venv2/lib/python3.11/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/private/tmp/claude-501/s/984110479370/scratchpad/venv2/lib/python3.11/site-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+/private/tmp/claude-501/s/984110479370/scratchpad/venv2/lib/python3.11/site-packages/numpy/lib/_function_base_impl.[fala original]
+  avg = a.mean(axis, **keepdims_kw)
+/private/tmp/claude-501/s/984110479370/scratchpad/venv2/lib/python3.11/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+/private/tmp/claude-501/s/984110479370/scratchpad/venv2/lib/python3.11/site-packages/numpy/lib/_function_base_impl.[fala original] <= [fala original]
+  c = cov(x, y, rowvar, dtype=dtype)
+/private/tmp/claude-501/s/984110479370/scratchpad/venv2/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:2888: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/private/tmp/claude-501/s/984110479370/scratchpad/venv2/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py:2888: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+T40 {'cobertura_pct': 2.15, 'largura_px1080': {'p25': 2.8, 'mediana': 4.0, 'p75': 5.79, 'p90': 7.0}, 'cor': '#191F31'} {'espacial_dp': nan, 'correlacao_entre_quadros': nan} {'frac_nitida': 0.043, 'contraste_nitidez': 243.5} 1.323
+T41 {'cobertura_pct': 3.41, 'largura_px1080': {'p25': 3.0, 'mediana': 4.0, 'p75': 5.0, 'p90': 7.0}, 'cor': '#3D1B0F'} {'espacial_dp': 0.01, 'correlacao_entre_quadros': 0.008} {'frac_nitida': 0.055, 'contraste_nitidez': 631.6} 1.085
+T42 {'cobertura_pct': 2.19, 'largura_px1080': {'p25': 4.0, 'mediana': 5.0, 'p75': 6.0, 'p90': 7.0}, 'cor': '#201D1A'} {'espacial_dp': 0.05, 'correlacao_entre_quadros': 0.002} {'frac_nitida': 0.022, 'contraste_nitidez': 108.5} 1.121
+T43 {'cobertura_pct': 5.73, 'largura_px1080': {'p25': 5.0, 'mediana': 6.59, 'p75': 7.99, 'p90': 9.39}, 'cor': '#402A13'} {'espacial_dp': 0.18, 'correlacao_entre_quadros': 0.003} {'frac_nitida': 0.026, 'contraste_nitidez': 99.7} 0.742
+T44 {'cobertura_pct': 9.36, 'largura_px1080': {'p25': 3.6, 'mediana': 5.0, 'p75': 5.6, 'p90': 6.39}, 'cor': '#18242F'} {'espacial_dp': 0.1, 'correlacao_entre_quadros': -0.005} {'frac_nitida': 0.081, 'contraste_nitidez': 12.1} 1.022
+T45 {'cobertura_pct': 0.93, 'largura_px1080': {'p25': 5.6, 'mediana': 6.0, 'p75': 7.0, 'p90': 9.0}, 'cor': '#010000'} {'espacial_dp': 0.04, 'correlacao_entre_quadros': -0.002} {'frac_nitida': 0.027, 'contraste_nitidez': 206.1} 0.677
+T46 {'cobertura_pct': 5.58, 'largura_px1080': {'p25': 3.2, 'mediana': 5.0, 'p75': 6.0, 'p90': 7.0}, 'cor': '#171A11'} {'espacial_dp': 0.05, 'correlacao_entre_quadros': 0.002} {'frac_nitida': 0.066, 'contraste_nitidez': 249.5} 0.547

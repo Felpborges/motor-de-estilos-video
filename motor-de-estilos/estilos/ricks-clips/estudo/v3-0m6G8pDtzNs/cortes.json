@@ -1,0 +1,24 @@
+{
+ "fps": 30.00049587596489,
+ "frames": 1815,
+ "cortes": [
+  0
+ ],
+ "planos": [
+  {
+   "plano": 1,
+   "f_ini": 0,
+   "f_fim": 1814,
+   "frames": 1815,
+   "t_ini": 0.0,
+   "dur_s": 60.499,
+   "zoom_acumulado": 202.3189,
+   "pan_x_total": -1.6381,
+   "pan_y_total": -0.6742,
+   "luma": 0.514,
+   "saturacao": 0.431,
+   "calor": -10.62,
+   "mov_medio": 0.03868
+  }
+ ]
+}

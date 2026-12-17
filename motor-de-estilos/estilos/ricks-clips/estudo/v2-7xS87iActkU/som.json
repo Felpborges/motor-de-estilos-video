@@ -1,0 +1,292 @@
+{
+ "correlacao_E_D": 0.9918,
+ "lateral_menos_centro_db": -23.9,
+ "cama_continua_pct_quadros": 97.9,
+ "cama_andamento_bpm": 172.3,
+ "cama_tom_estimado": "E menor",
+ "cama_tom_confianca": 0.67,
+ "cama_centroide_hz": 978,
+ "cama_nivel_em_8_fatias_db": [
+  -44.8,
+  -48.0,
+  -47.6,
+  -45.4,
+  -48.1,
+  -47.3,
+  -43.5,
+  -33.0
+ ],
+ "subgrave_em_8_fatias_db": [
+  24.9,
+  25.3,
+  26.4,
+  28.2,
+  24.3,
+  24.9,
+  29.3,
+  29.7
+ ],
+ "voz": {
+  "f0_mediana_hz": 203.0,
+  "f0_p10": 133.1,
+  "f0_p90": 307.5,
+  "variacao_semitons_p10_p90": 14.5
+ },
+ "transicoes": 51,
+ "transicoes_com_efeito(+6dB no lateral)": 20,
+ "eventos_lateral": [
+  {
+   "frame": 25,
+   "t": 0.83,
+   "excesso_db": 8.6,
+   "dur_quadros": 20,
+   "centroide_hz": 1027,
+   "sub_grave_db_sobre_mediana": 4.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 148,
+   "t": 4.93,
+   "excesso_db": 17.4,
+   "dur_quadros": 1,
+   "centroide_hz": 13195,
+   "sub_grave_db_sobre_mediana": -2.8,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 250,
+   "t": 8.33,
+   "excesso_db": 15.9,
+   "dur_quadros": 1,
+   "centroide_hz": 6997,
+   "sub_grave_db_sobre_mediana": 5.4,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 375,
+   "t": 12.5,
+   "excesso_db": 9.1,
+   "dur_quadros": 5,
+   "centroide_hz": 2401,
+   "sub_grave_db_sobre_mediana": 9.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 393,
+   "t": 13.1,
+   "excesso_db": 10.8,
+   "dur_quadros": 6,
+   "centroide_hz": 3596,
+   "sub_grave_db_sobre_mediana": 2.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 421,
+   "t": 14.03,
+   "excesso_db": 19.7,
+   "dur_quadros": 1,
+   "centroide_hz": 6476,
+   "sub_grave_db_sobre_mediana": -2.5,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 689,
+   "t": 22.97,
+   "excesso_db": 8.8,
+   "dur_quadros": 16,
+   "centroide_hz": 1245,
+   "sub_grave_db_sobre_mediana": 1.4,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 772,
+   "t": 25.73,
+   "excesso_db": 9.6,
+   "dur_quadros": 18,
+   "centroide_hz": 2139,
+   "sub_grave_db_sobre_mediana": 8.7,
+   "na_transicao": "",
+   "palavras_perto": "finishes first."
+  },
+  {
+   "frame": 1009,
+   "t": 33.63,
+   "excesso_db": 11.0,
+   "dur_quadros": 3,
+   "centroide_hz": 940,
+   "sub_grave_db_sobre_mediana": 13.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1062,
+   "t": 35.4,
+   "excesso_db": 8.4,
+   "dur_quadros": 6,
+   "centroide_hz": 2838,
+   "sub_grave_db_sobre_mediana": -1.6,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1407,
+   "t": 46.9,
+   "excesso_db": 20.3,
+   "dur_quadros": 1,
+   "centroide_hz": 10785,
+   "sub_grave_db_sobre_mediana": -3.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1531,
+   "t": 51.03,
+   "excesso_db": 19.9,
+   "dur_quadros": 2,
+   "centroide_hz": 2122,
+   "sub_grave_db_sobre_mediana": 12.6,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1539,
+   "t": 51.3,
+   "excesso_db": 9.3,
+   "dur_quadros": 20,
+   "centroide_hz": 1625,
+   "sub_grave_db_sobre_mediana": 7.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1795,
+   "t": 59.83,
+   "excesso_db": 8.1,
+   "dur_quadros": 10,
+   "centroide_hz": 1635,
+   "sub_grave_db_sobre_mediana": -1.5,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1855,
+   "t": 61.83,
+   "excesso_db": 8.9,
+   "dur_quadros": 20,
+   "centroide_hz": 1699,
+   "sub_grave_db_sobre_mediana": 17.7,
+   "na_transicao": "",
+   "palavras_perto": "railroad kicks"
+  },
+  {
+   "frame": 1916,
+   "t": 63.87,
+   "excesso_db": 8.2,
+   "dur_quadros": 2,
+   "centroide_hz": 4938,
+   "sub_grave_db_sobre_mediana": 0.2,
+   "na_transicao": "",
+   "palavras_perto": "right as a train"
+  }
+ ],
+ "eventos_subgrave": [
+  {
+   "frame": 375,
+   "t": 12.5,
+   "excesso_db": 12.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 530,
+   "t": 17.67,
+   "excesso_db": 15.8,
+   "na_transicao": "",
+   "palavras_perto": "goes purple."
+  },
+  {
+   "frame": 710,
+   "t": 23.67,
+   "excesso_db": 20.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original],"
+  },
+  {
+   "frame": 720,
+   "t": 24.0,
+   "excesso_db": 12.1,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 770,
+   "t": 25.67,
+   "excesso_db": 16.4,
+   "na_transicao": "",
+   "palavras_perto": "finishes first."
+  },
+  {
+   "frame": 995,
+   "t": 33.17,
+   "excesso_db": 14.8,
+   "na_transicao": "",
+   "palavras_perto": "clickety -clack"
+  },
+  {
+   "frame": 1010,
+   "t": 33.67,
+   "excesso_db": 14.8,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1179,
+   "t": 39.3,
+   "excesso_db": 15.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1282,
+   "t": 42.73,
+   "excesso_db": 20.7,
+   "na_transicao": "",
+   "palavras_perto": "July, barely"
+  },
+  {
+   "frame": 1308,
+   "t": 43.6,
+   "excesso_db": 16.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original],"
+  },
+  {
+   "frame": 1827,
+   "t": 60.9,
+   "excesso_db": 15.8,
+   "na_transicao": "viagem",
+   "palavras_perto": "the perfect"
+  },
+  {
+   "frame": 1855,
+   "t": 61.83,
+   "excesso_db": 16.4,
+   "na_transicao": "",
+   "palavras_perto": "railroad kicks"
+  },
+  {
+   "frame": 1881,
+   "t": 62.7,
+   "excesso_db": 13.7,
+   "na_transicao": "viagem",
+   "palavras_perto": "sideways like a"
+  }
+ ]
+}

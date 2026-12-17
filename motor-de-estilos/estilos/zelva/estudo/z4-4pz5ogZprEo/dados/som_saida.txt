@@ -1,0 +1,110 @@
+{
+ "loudness": {
+  "lufs_integrado": -16.66,
+  "pico_real_dbtp": -1.41,
+  "lra": 3.9
+ },
+ "estereo": {
+  "correlacao_ED": 0.991,
+  "lateral_na_fala_db": -42.9,
+  "lateral_nas_pausas_db": -42.5
+ },
+ "voz_db": -18.7,
+ "meio_nas_pausas_db": -25.0,
+ "voz_menos_cama_db": 6.3,
+ "pausas": {
+  "n": 33,
+  "mediana_s": 0.36,
+  "max_s": 2.7
+ },
+ "ataques_fora_da_fala": [
+  {
+   "t": 4.01,
+   "db": -16.1,
+   "na_fala": false
+  },
+  {
+   "t": 10.47,
+   "db": -11.3,
+   "na_fala": false
+  },
+  {
+   "t": 11.4,
+   "db": -19.9,
+   "na_fala": false
+  },
+  {
+   "t": 14.44,
+   "db": -19.0,
+   "na_fala": false
+  },
+  {
+   "t": 18.37,
+   "db": -21.1,
+   "na_fala": false
+  },
+  {
+   "t": 32.02,
+   "db": -15.8,
+   "na_fala": false
+  },
+  {
+   "t": 33.81,
+   "db": -18.1,
+   "na_fala": false
+  },
+  {
+   "t": 38.52,
+   "db": -16.8,
+   "na_fala": false
+  },
+  {
+   "t": 45.54,
+   "db": -23.0,
+   "na_fala": false
+  },
+  {
+   "t": 46.79,
+   "db": -9.5,
+   "na_fala": false
+  },
+  {
+   "t": 78.14,
+   "db": -14.3,
+   "na_fala": false
+  }
+ ],
+ "ataques_total": 79
+}
+fala: {'palavras': 225, 'duracao_s': 87.136, 'pps_total': 2.582, 'primeira_palavra_s': 0.0, 'ultima_palavra_fim_s': 87.06, 'palavras_por_frase_mediana': 7.0}
+entre frases: 0.36 0.5840000000000001
+{'ini': 0.0, 'texto': "[fala original]", 'f0_med': 117.6, 'f0_iqr': 40.9}
+{'ini': 4.06, 'texto': "[fala original]", 'f0_med': 106.9, 'f0_iqr': 44.3}
+{'ini': 8.14, 'texto': "[fala original]", 'f0_med': 139.4, 'f0_iqr': 32.9}
+{'ini': 10.[fala original]', 'f0_med': 117.3, 'f0_iqr': 45.5}
+{'ini': 14.54, 'texto': "It's 1803.", 'f0_med': 134.7, 'f0_iqr': 38.8}
+{'ini': 16.[fala original]', 'f0_med': 96.4, 'f0_iqr': 46.6}
+{'ini': 18.86, 'texto': "[fala original]", 'f0_med': 101.5, 'f0_iqr': 29.6}
+{'ini': 23.[fala original]', 'f0_med': 145.6, 'f0_iqr': 85.1}
+{'ini': 26.[fala original]', 'f0_med': 152.1, 'f0_iqr': 48.1}
+{'ini': 28.[fala original]', 'f0_med': 163.9, 'f0_iqr': 58.0}
+{'ini': 34.[fala original]', 'f0_med': 103.6, 'f0_iqr': 45.8}
+{'ini': 37.2, 'texto': '22 boys, a 70-day trip.', 'f0_med': 121.4, 'f0_iqr': 30.4}
+{'ini': 40.[fala original]', 'f0_med': 120.0, 'f0_iqr': 57.2}
+{'ini': 42.[fala original]', 'f0_med': 110.0, 'f0_iqr': 45.6}
+{'ini': 45.76, 'texto': "[fala original]", 'f0_med': 277.3, 'f0_iqr': 33.5}
+{'ini': 47.[fala original]', 'f0_med': 273.3, 'f0_iqr': 32.6}
+{'ini': 48.[fala original]', 'f0_med': 110.0, 'f0_iqr': 28.7}
+{'ini': 51.3, 'texto': 'Storms hit.', 'f0_med': 93.6, 'f0_iqr': 29.8}
+{'ini': 52.4, 'texto': "[fala original]", 'f0_med': 106.6, 'f0_iqr': 17.4}
+{'ini': 55.[fala original]', 'f0_med': 115.9, 'f0_iqr': 17.3}
+{'ini': 56.[fala original]', 'f0_med': 110.0, 'f0_iqr': 16.8}
+{'ini': 60.[fala original]', 'f0_med': 108.8, 'f0_iqr': 41.9}
+{'ini': 61.08, 'texto': 'Land!', 'f0_med': 334.5, 'f0_iqr': 35.9}
+{'ini': 62.[fala original]', 'f0_med': 106.9, 'f0_iqr': 57.3}
+{'ini': 64.[fala original]', 'f0_med': 117.3, 'f0_iqr': 28.5}
+{'ini': 66.[fala original]', 'f0_med': 147.3, 'f0_iqr': 59.6}
+{'ini': 67.[fala original]', 'f0_med': 137.0, 'f0_iqr': 52.3}
+{'ini': 71.[fala original]', 'f0_med': 147.7, 'f0_iqr': 48.9}
+{'ini': 77.[fala original]', 'f0_med': 119.3, 'f0_iqr': 34.8}
+{'ini': 80.[fala original]', 'f0_med': 110.7, 'f0_iqr': 26.5}

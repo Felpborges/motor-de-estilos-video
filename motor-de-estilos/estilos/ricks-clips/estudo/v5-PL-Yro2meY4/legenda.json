@@ -1,0 +1,137 @@
+{
+ "cartelas": 122,
+ "quadros_com_legenda_pct": 100.0,
+ "dur_quadros_media": 9.5,
+ "dur_quadros_mediana": 9.0,
+ "dur_min": 2,
+ "dur_max": 26,
+ "palavras_por_cartela_media": 1.17,
+ "dist_palavras_por_cartela": {
+  "0": 15,
+  "1": 54,
+  "2": 42,
+  "3": 11,
+  "4": 0
+ },
+ "centro_y_px_mediana": 1350.5,
+ "centro_y_pct_da_altura": 70.3,
+ "centro_x_px_mediana": 539.0,
+ "altura_bloco_px_mediana": 52.164999999999964,
+ "largura_px_mediana": 213.0,
+ "largura_px_max": 535.0,
+ "largura_max_pct_do_quadro": 49.5,
+ "primeiras_cartelas": [
+  {
+   "f": [
+    0,
+    7
+   ],
+   "txt": "If",
+   "w": 199
+  },
+  {
+   "f": [
+    8,
+    25
+   ],
+   "txt": "[fala original]",
+   "w": 386
+  },
+  {
+   "f": [
+    26,
+    35
+   ],
+   "txt": "holding",
+   "w": 274
+  },
+  {
+   "f": [
+    36,
+    43
+   ],
+   "txt": "two",
+   "w": 129
+  },
+  {
+   "f": [
+    44,
+    68
+   ],
+   "txt": "two steel balls,",
+   "w": 400
+  },
+  {
+   "f": [
+    69,
+    82
+   ],
+   "txt": "you might",
+   "w": 361
+  },
+  {
+   "f": [
+    83,
+    92
+   ],
+   "txt": "might wake",
+   "w": 299
+  },
+  {
+   "f": [
+    93,
+    113
+   ],
+   "txt": "up a genius.",
+   "w": 327
+  },
+  {
+   "f": [
+    114,
+    116
+   ],
+   "txt": "",
+   "w": 126
+  },
+  {
+   "f": [
+    117,
+    125
+   ],
+   "txt": "You",
+   "w": 147
+  },
+  {
+   "f": [
+    126,
+    141
+   ],
+   "txt": "see, first",
+   "w": 163
+  },
+  {
+   "f": [
+    142,
+    151
+   ],
+   "txt": "you put",
+   "w": 269
+  },
+  {
+   "f": [
+    152,
+    159
+   ],
+   "txt": "put",
+   "w": 129
+  },
+  {
+   "f": [
+    160,
+    166
+   ],
+   "txt": "two",
+   "w": 207
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+[
+ {
+  "quadro": 30,
+  "camada": "câmera",
+  "som": "whoosh grua",
+  "pico_rel_voz_db": -12,
+  "entra_s": 0.38
+ },
+ {
+  "quadro": 45,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -6.937261333488332,
+  "entra_s": 1.73
+ },
+ {
+  "quadro": 56,
+  "camada": "ação",
+  "som": "ferramentas",
+  "pico_rel_voz_db": -6,
+  "entra_s": 2.33
+ },
+ {
+  "quadro": 66,
+  "camada": "ação",
+  "som": "ferramentas",
+  "pico_rel_voz_db": -10,
+  "entra_s": 2.75
+ },
+ {
+  "quadro": 92,
+  "camada": "ação",
+  "som": "rangido porta",
+  "pico_rel_voz_db": -10,
+  "entra_s": 3.83
+ },
+ {
+  "quadro": 104,
+  "camada": "ação",
+  "som": "porta fecha",
+  "pico_rel_voz_db": -4,
+  "entra_s": 4.1
+ },
+ {
+  "quadro": 115,
+  "camada": "câmera",
+  "som": "whoosh cortina",
+  "pico_rel_voz_db": -9,
+  "entra_s": 4.04
+ },
+ {
+  "quadro": 118,
+  "camada": "ação",
+  "som": "carteiro correndo longe",
+  "pico_rel_voz_db": -11,
+  "entra_s": 4.92
+ },
+ {
+  "quadro": 140,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -6.560785774387016,
+  "entra_s": 5.52
+ },
+ {
+  "quadro": 168,
+  "camada": "ação",
+  "som": "relógio trava",
+  "pico_rel_voz_db": -3,
+  "entra_s": 6.7
+ },
+ {
+  "quadro": 168,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.936982025023521,
+  "entra_s": 6.82
+ },
+ {
+  "quadro": 194,
+  "camada": "ação",
+  "som": "passos chegando",
+  "pico_rel_voz_db": -7,
+  "entra_s": 8.08
+ },
+ {
+  "quadro": 195,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -6.3161163865093455,
+  "entra_s": 7.74
+ },
+ {
+  "quadro": 240,
+  "camada": "ação",
+  "som": "relógio de bolso",
+  "pico_rel_voz_db": -6,
+  "entra_s": 9.86
+ },
+ {
+  "quadro": 252,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -8.486836738586064,
+  "entra_s": 10.34
+ },
+ {
+  "quadro": 271,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -6.507326428119884,
+  "entra_s": 10.98
+ },
+ {
+  "quadro": 321,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.330162617890698,
+  "entra_s": 13.23
+ },
+ {
+  "quadro": 338,
+  "camada": "ação",
+  "som": "pisão do prefeito",
+  "pico_rel_voz_db": -2,
+  "entra_s": 13.88
+ },
+ {
+  "quadro": 364,
+  "camada": "ação",
+  "som": "escada da torre",
+  "pico_rel_voz_db": -10,
+  "entra_s": 15.17
+ },
+ {
+  "quadro": 364,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.803935969748067,
+  "entra_s": 14.78
+ },
+ {
+  "quadro": 422,
+  "camada": "câmera",
+  "som": "swish escuro",
+  "pico_rel_voz_db": -10,
+  "entra_s": 17.34
+ },
+ {
+  "quadro": 452,
+  "camada": "ação",
+  "som": "armário abre devagar",
+  "pico_rel_voz_db": -6,
+  "entra_s": 18.83
+ },
+ {
+  "quadro": 452,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.862826030864689,
+  "entra_s": 18.69
+ },
+ {
+  "quadro": 507,
+  "camada": "ação",
+  "som": "engrenagens",
+  "pico_rel_voz_db": -13,
+  "entra_s": 21.12
+ },
+ {
+  "quadro": 515,
+  "camada": "câmera",
+  "som": "whoosh engrenagens",
+  "pico_rel_voz_db": -10,
+  "entra_s": 20.45
+ },
+ {
+  "quadro": 537,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.238629352605117,
+  "entra_s": 22.03
+ },
+ {
+  "quadro": 540,
+  "camada": "ação",
+  "som": "piados ninho",
+  "pico_rel_voz_db": -9,
+  "entra_s": 22.5
+ },
+ {
+  "quadro": 561,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.116256619813769,
+  "entra_s": 23.22
+ },
+ {
+  "quadro": 562,
+  "camada": "ação",
+  "som": "três filhotes",
+  "pico_rel_voz_db": -6,
+  "entra_s": 23.42
+ },
+ {
+  "quadro": 591,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -6.518345201965618,
+  "entra_s": 24.31
+ },
+ {
+  "quadro": 610,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -6.944551926397093,
+  "entra_s": 25.26
+ },
+ {
+  "quadro": 633,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.961728254411002,
+  "entra_s": 26.06
+ },
+ {
+  "quadro": 661,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -8.099469915355389,
+  "entra_s": 27.4
+ },
+ {
+  "quadro": 662,
+  "camada": "ação",
+  "som": "dia 5",
+  "pico_rel_voz_db": -10,
+  "entra_s": 27.58
+ },
+ {
+  "quadro": 688,
+  "camada": "ação",
+  "som": "dia 12",
+  "pico_rel_voz_db": -9,
+  "entra_s": 28.67
+ },
+ {
+  "quadro": 710,
+  "camada": "ação",
+  "som": "dia 19",
+  "pico_rel_voz_db": -8,
+  "entra_s": 29.58
+ },
+ {
+  "quadro": 731,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -8.390144980096542,
+  "entra_s": 30.11
+ },
+ {
+  "quadro": 734,
+  "camada": "ação",
+  "som": "agitação",
+  "pico_rel_voz_db": -12,
+  "entra_s": 30.58
+ },
+ {
+  "quadro": 751,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -8.41079930306601,
+  "entra_s": 31.11
+ },
+ {
+  "quadro": 768,
+  "camada": "ação",
+  "som": "pulinho",
+  "pico_rel_voz_db": -10,
+  "entra_s": 31.87
+ },
+ {
+  "quadro": 778,
+  "camada": "ação",
+  "som": "pulinho",
+  "pico_rel_voz_db": -10,
+  "entra_s": 32.3
+ },
+ {
+  "quadro": 788,
+  "camada": "ação",
+  "som": "pulinho",
+  "pico_rel_voz_db": -10,
+  "entra_s": 32.61
+ },
+ {
+  "quadro": 801,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.334484936686778,
+  "entra_s": 33.03
+ },
+ {
+  "quadro": 820,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -6.2070805670178695,
+  "entra_s": 34.02
+ },
+ {
+  "quadro": 821,
+  "camada": "ação",
+  "som": "queda",
+  "pico_rel_voz_db": -6,
+  "entra_s": 34.21
+ },
+ {
+  "quadro": 828,
+  "camada": "ação",
+  "som": "bate as asas",
+  "pico_rel_voz_db": -3,
+  "entra_s": 34.5
+ },
+ {
+  "quadro": 874,
+  "camada": "ação",
+  "som": "voa",
+  "pico_rel_voz_db": -2,
+  "entra_s": 35.65
+ },
+ {
+  "quadro": 878,
+  "camada": "ação",
+  "som": "piado do voo",
+  "pico_rel_voz_db": -6,
+  "entra_s": 36.34
+ },
+ {
+  "quadro": 887,
+  "camada": "câmera",
+  "som": "brilho janela",
+  "pico_rel_voz_db": -9,
+  "entra_s": 36.96
+ },
+ {
+  "quadro": 899,
+  "camada": "ação",
+  "som": "dá corda",
+  "pico_rel_voz_db": -4,
+  "entra_s": 37.46
+ },
+ {
+  "quadro": 920,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.214705883501216,
+  "entra_s": 37.99
+ },
+ {
+  "quadro": 925,
+  "camada": "ação",
+  "som": "tique contínuo",
+  "pico_rel_voz_db": -15,
+  "entra_s": 38.54
+ },
+ {
+  "quadro": 954,
+  "camada": "ação",
+  "som": "sino volta a bater",
+  "pico_rel_voz_db": 3,
+  "entra_s": 39.5
+ },
+ {
+  "quadro": 985,
+  "camada": "ação",
+  "som": "pássaro em volta da torre",
+  "pico_rel_voz_db": -12,
+  "entra_s": 40.38
+ },
+ {
+  "quadro": 1020,
+  "camada": "câmera",
+  "som": "swish",
+  "pico_rel_voz_db": -7.25781641151624,
+  "entra_s": 42.34
+ },
+ {
+  "quadro": 1040,
+  "camada": "ação",
+  "som": "pássaro em volta da torre",
+  "pico_rel_voz_db": -14,
+  "entra_s": 42.67
+ }
+]

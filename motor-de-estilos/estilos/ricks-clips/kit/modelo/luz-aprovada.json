@@ -1,0 +1,44 @@
+{
+ "_sobre": "Luz aprovada do estilo (réplica, plano B): cômodo escuro com lâmpada. O tempo.py usa este bloco no esqueleto de todo plano novo. Para dia, noite, mar ou diagrama, troque 'luz' e apague 'luzTroca' (o preset de mundo.LUZ vale sozinho) ou ajuste os valores.",
+ "luz": "interior_escuro",
+ "luzTroca": {
+  "ceu": [
+   "#060509",
+   "#0a0a0e"
+  ],
+  "nevoa": null,
+  "elenco": "#fff8ee",
+  "hemi": [
+   "#fff0dc",
+   "#1a1418",
+   0.5
+  ],
+  "sol": [
+   "#ffe2bd",
+   1.7,
+   [
+    0.2,
+    8,
+    1.2
+   ]
+  ],
+  "pos": {
+   "exposicao": 1.0,
+   "contraste": 1.08,
+   "saturacao": 0.84,
+   "vinheta": 0.22,
+   "brilho": 0.16,
+   "brilhoLimiar": 0.72,
+   "brilhoRaio": 1.0,
+   "grao": 0.03
+  }
+ },
+ "foco_close": {
+  "alvo": [
+   0,
+   1.9,
+   0.1
+  ],
+  "abertura": 0.03
+ }
+}

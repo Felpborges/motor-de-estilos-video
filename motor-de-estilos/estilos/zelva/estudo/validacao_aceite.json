@@ -1,0 +1,125 @@
+{
+ "robustos": [
+  "cadencia.quadros_repetidos_frac",
+  "camera.fases.deriva.p75",
+  "camera.fases.deriva.quadros_mediana",
+  "camera.fases.move.p25",
+  "camera.frac_tempo_movendo_>4px",
+  "camera.move_pico_vel_mediana",
+  "camera.residuo_local_mediana_px",
+  "fala.primeira_palavra_s",
+  "fontes.bateria_na_grade_frac",
+  "fontes.centroide_musica_hz",
+  "fontes.voz_menos_musica_sob_fala_db",
+  "grade.contraste.p10",
+  "grade.luz.p50",
+  "grade.luz.p90",
+  "grade.p5.p10",
+  "grade.p5.p90",
+  "grade.p95.p50",
+  "grade.p95.p90",
+  "grade.sat.p10",
+  "grao.espacial_dp_niveis",
+  "legenda.altura_px_mediana",
+  "legenda.buraco_entre_cartelas_mediana_s",
+  "legenda.buracos_zero_frac",
+  "legenda.centro_x_mediana",
+  "legenda.centro_y_mediana",
+  "legenda.chars_max",
+  "legenda.chars_mediana",
+  "legenda.contorno_mediana[0]",
+  "legenda.contorno_mediana[1]",
+  "legenda.contorno_mediana[2]",
+  "legenda.cor_mediana[0]",
+  "legenda.cor_mediana[1]",
+  "som.correlacao_ED",
+  "som.lra",
+  "som.lufs",
+  "som.meio_nas_pausas_db",
+  "som.voz_db",
+  "traco.largura_mediana_px1080",
+  "traco.por_tomada_p25_p75[0]",
+  "traco.por_tomada_p25_p75[1]",
+  "vinheta_cantos_sobre_centro_media"
+ ],
+ "apertados": {
+  "camera.fases.deriva.frac_tempo": [
+   "z2-RJj3416ss34"
+  ],
+  "camera.fases.deriva.p25": [
+   "z4-4pz5ogZprEo"
+  ],
+  "camera.fases.move.frac_tempo": [
+   "z1-J7AQB3W_VWY"
+  ],
+  "camera.fases.move.p75": [
+   "z1-J7AQB3W_VWY",
+   "z4-4pz5ogZprEo"
+  ],
+  "camera.fases.move.quadros_mediana": [
+   "z4-4pz5ogZprEo"
+  ],
+  "camera.fases.segura.p25": [
+   "z2-RJj3416ss34"
+  ],
+  "camera.fases.segura.quadros_mediana": [
+   "z2-RJj3416ss34"
+  ],
+  "camera.frac_tempo_deriva_1a4px": [
+   "z2-RJj3416ss34"
+  ],
+  "camera.frac_tempo_parada_<1px": [
+   "z2-RJj3416ss34"
+  ],
+  "camera.move_pico_em_mediana": [
+   "z1-J7AQB3W_VWY"
+  ],
+  "camera.vel_px_q_1080.p50": [
+   "z1-J7AQB3W_VWY"
+  ],
+  "camera.vel_px_q_1080.p99": [
+   "z3-4dQZZ1sYVwY"
+  ],
+  "fala.entre_frases_mediana_s": [
+   "z2-RJj3416ss34"
+  ],
+  "fala.entre_frases_p90_s": [
+   "z0-TeyquR714aM"
+  ],
+  "fontes.efeitos_fortes_sob_fala_frac": [
+   "z4-4pz5ogZprEo"
+  ],
+  "fontes.musica_p90_menos_p10_db": [
+   "z4-4pz5ogZprEo"
+  ],
+  "grade.contraste.p50": [
+   "z1-J7AQB3W_VWY"
+  ],
+  "grade.contraste.p90": [
+   "z1-J7AQB3W_VWY"
+  ],
+  "grade.luz.p10": [
+   "z2-RJj3416ss34"
+  ],
+  "grade.p95.p10": [
+   "z2-RJj3416ss34"
+  ],
+  "grade.sat.p50": [
+   "z1-J7AQB3W_VWY",
+   "z4-4pz5ogZprEo"
+  ],
+  "grade.sat.p90": [
+   "z1-J7AQB3W_VWY",
+   "z4-4pz5ogZprEo"
+  ],
+  "legenda.dur_mediana_s": [
+   "z0-TeyquR714aM"
+  ],
+  "legenda.quadros_com_legenda_frac": [
+   "z3-4dQZZ1sYVwY"
+  ],
+  "montagem.tomada_mediana_s": [
+   "z1-J7AQB3W_VWY"
+  ]
+ }
+}

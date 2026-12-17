@@ -1,0 +1,168 @@
+{
+ "formato": {
+  "largura": 1080,
+  "altura": 1920,
+  "qps": 24,
+  "duracao_s": 90.54,
+  "quadros": 2173
+ },
+ "cadencia": {
+  "quadros_repetidos_frac": 0.0128
+ },
+ "montagem": {
+  "eventos": {
+   "corte": 24,
+   "montagem": 39
+  },
+  "tomadas": 64,
+  "tomada_mediana_s": 1.126,
+  "tomada_max_s": 6.922,
+  "tomadas_acima_4s_frac_tempo": 0.181,
+  "corte_menos_inicio_de_palavra_mediana_s": 0.037
+ },
+ "camera": {
+  "vel_px_q_1080": {
+   "p10": 0.581,
+   "p50": 2.701,
+   "p90": 43.139,
+   "p99": 164.686
+  },
+  "frac_tempo_parada_<1px": 0.196,
+  "frac_tempo_deriva_1a4px": 0.395,
+  "frac_tempo_movendo_>4px": 0.408,
+  "fases": {
+   "segura": {
+    "n": 44,
+    "quadros_mediana": 5.5,
+    "p25": 3.75,
+    "p75": 8.0,
+    "frac_tempo": 0.139
+   },
+   "deriva": {
+    "n": 72,
+    "quadros_mediana": 5.5,
+    "p25": 3.75,
+    "p75": 11.0,
+    "frac_tempo": 0.333
+   },
+   "move": {
+    "n": 77,
+    "quadros_mediana": 6.0,
+    "p25": 4.0,
+    "p75": 14.0,
+    "frac_tempo": 0.428
+   }
+  },
+  "move_pico_em_mediana": 0.335,
+  "move_pico_vel_mediana": 74.4,
+  "residuo_local_mediana_px": 4.89
+ },
+ "grade": {
+  "luz": {
+   "p10": 0.344,
+   "p50": 0.447,
+   "p90": 0.591
+  },
+  "sat": {
+   "p10": 0.41,
+   "p50": 0.565,
+   "p90": 0.701
+  },
+  "calor": {
+   "p10": -0.253,
+   "p50": -0.067,
+   "p90": 0.369
+  },
+  "contraste": {
+   "p10": 0.134,
+   "p50": 0.165,
+   "p90": 0.206
+  },
+  "p5": {
+   "p10": 0.074,
+   "p50": 0.18,
+   "p90": 0.29
+  },
+  "p95": {
+   "p10": 0.592,
+   "p50": 0.686,
+   "p90": 0.816
+  }
+ },
+ "traco": {
+  "largura_mediana_px1080": 3.0,
+  "por_tomada_p25_p75": [
+   2.2,
+   3.6
+  ],
+  "cor_mediana_rgb": [
+   19,
+   30,
+   20
+  ],
+  "cobertura_mediana_pct": 2.54
+ },
+ "grao": {
+  "espacial_dp_niveis": 0.04
+ },
+ "vinheta_cantos_sobre_centro_media": 0.903,
+ "legenda": {
+  "quadros_com_legenda_frac": 0.839,
+  "cartelas": 94,
+  "dur_mediana_s": 0.792,
+  "palavras_por_cartela": {
+   "1": 3,
+   "2": 49,
+   "3": 31,
+   "4": 10,
+   "5": 1
+  },
+  "chars_mediana": 12.0,
+  "chars_max": 19,
+  "entra_menos_palavra_mediana_s": 0.046,
+  "buraco_entre_cartelas_mediana_s": 0.125,
+  "buracos_zero_frac": 0.011,
+  "altura_px_mediana": 71.5,
+  "centro_y_mediana": 0.7875,
+  "centro_x_mediana": 0.4991,
+  "cor_mediana": [
+   214.0,
+   181.0,
+   0.0
+  ],
+  "contorno_mediana": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "som": {
+  "lufs": -15.54,
+  "pico_dbtp": -0.89,
+  "lra": 4.3,
+  "correlacao_ED": 0.986,
+  "voz_db": -17.7,
+  "meio_nas_pausas_db": -21.3
+ },
+ "fala": {
+  "palavras": 239,
+  "duracao_s": 90.5694375,
+  "pps_total": 2.639,
+  "primeira_palavra_s": 0.0,
+  "ultima_palavra_fim_s": 90.1,
+  "palavras_por_frase_mediana": 9.0,
+  "entre_frases_mediana_s": 0.38,
+  "entre_frases_p90_s": 0.77
+ },
+ "fontes": {
+  "voz_menos_musica_sob_fala_db": 19.6,
+  "ducking_db": 2.0,
+  "centroide_musica_hz": 1406,
+  "musica_p90_menos_p10_db": 8.1,
+  "bateria_na_grade_frac": 0.32,
+  "efeitos_fortes_n": 50,
+  "efeitos_fortes_por_min": 32.6,
+  "efeitos_fortes_sob_fala_frac": 0.8,
+  "efeitos_fortes_pico_menos_voz_p50": -5.7
+ }
+}

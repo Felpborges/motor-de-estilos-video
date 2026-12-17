@@ -1,0 +1,209 @@
+{
+ "demo": true,
+ "_demo": "planos de demonstração do modelo: o tempo.py troca este arquivo pelo esqueleto do seu roteiro na primeira vez que rodar",
+ "fps": 30,
+ "frames": 150,
+ "marcos": {
+  "virada_f": null,
+  "payoff_f": null
+ },
+ "planos": [
+  {
+   "id": "p01",
+   "f0": 0,
+   "fala": "Ele passou a noite inteira procurando uma ideia.",
+   "cena": "quarto",
+   "luz": "interior_escuro",
+   "luzTroca": {
+    "ceu": [
+     "#060509",
+     "#0a0a0e"
+    ],
+    "nevoa": null,
+    "elenco": "#fff8ee",
+    "hemi": [
+     "#fff0dc",
+     "#1a1418",
+     0.5
+    ],
+    "sol": [
+     "#ffe2bd",
+     1.7,
+     [
+      0.2,
+      8,
+      1.2
+     ]
+    ],
+    "pos": {
+     "exposicao": 1.0,
+     "contraste": 1.08,
+     "saturacao": 0.84,
+     "vinheta": 0.22,
+     "brilho": 0.16,
+     "brilhoLimiar": 0.72,
+     "brilhoRaio": 1.0,
+     "grao": 0.03
+    }
+   },
+   "foco": {
+    "alvo": [
+     0,
+     1.9,
+     0.1
+    ],
+    "abertura": 0.03
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": 4,
+      "el": 4,
+      "dist": 2.9,
+      "alvo": [
+       0,
+       1.72,
+       0.1
+      ],
+      "fov": 30
+     },
+     "deriva": 5
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "f0": 90,
+   "fala": "E ela estava em cima da cabeça dele.",
+   "cena": "quarto",
+   "luz": "interior_escuro",
+   "luzTroca": {
+    "ceu": [
+     "#060509",
+     "#0a0a0e"
+    ],
+    "nevoa": null,
+    "elenco": "#fff8ee",
+    "hemi": [
+     "#fff0dc",
+     "#1a1418",
+     0.5
+    ],
+    "sol": [
+     "#ffe2bd",
+     1.7,
+     [
+      0.2,
+      8,
+      1.2
+     ]
+    ],
+    "pos": {
+     "exposicao": 1.0,
+     "contraste": 1.08,
+     "saturacao": 0.84,
+     "vinheta": 0.22,
+     "brilho": 0.16,
+     "brilhoLimiar": 0.72,
+     "brilhoRaio": 1.0,
+     "grao": 0.03
+    }
+   },
+   "entrada": {
+    "tipo": "fusao",
+    "quadros": 7
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": 12,
+      "el": 14,
+      "dist": 8.2,
+      "alvo": [
+       0,
+       1.1,
+       0
+      ],
+      "fov": 30
+     },
+     "deriva": 2
+    },
+    {
+     "f": 60,
+     "viagem": 50,
+     "cam": {
+      "az": 6,
+      "el": 12,
+      "dist": 9.2,
+      "alvo": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 30
+     },
+     "deriva": 2
+    }
+   ]
+  }
+ ],
+ "cartelas": [
+  {
+   "f0": 0,
+   "f1": 14,
+   "txt": "Ele"
+  },
+  {
+   "f0": 14,
+   "f1": 30,
+   "txt": "passou"
+  },
+  {
+   "f0": 30,
+   "f1": 44,
+   "txt": "a noite"
+  },
+  {
+   "f0": 44,
+   "f1": 58,
+   "txt": "inteira"
+  },
+  {
+   "f0": 58,
+   "f1": 75,
+   "txt": "procurando"
+  },
+  {
+   "f0": 75,
+   "f1": 90,
+   "txt": "uma ideia."
+  },
+  {
+   "f0": 90,
+   "f1": 102,
+   "txt": "E ela"
+  },
+  {
+   "f0": 102,
+   "f1": 114,
+   "txt": "estava"
+  },
+  {
+   "f0": 114,
+   "f1": 128,
+   "txt": "em cima"
+  },
+  {
+   "f0": 128,
+   "f1": 140,
+   "txt": "da cabeça"
+  },
+  {
+   "f0": 140,
+   "f1": 150,
+   "txt": "dele."
+  }
+ ]
+}

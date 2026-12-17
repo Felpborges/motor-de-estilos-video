@@ -1,0 +1,1387 @@
+{
+ "fps": 30,
+ "frames": 1051,
+ "medidas": {
+  "duracao_s": 35.02,
+  "frames": 1051,
+  "palavras": 93,
+  "palavras_por_s": 2.66,
+  "cartelas": 66,
+  "palavras_por_cartela": 1.41,
+  "cartelas_de_1_palavra_pct": 64,
+  "cartela_quadros_mediana": 16,
+  "pausa_max_s": 0.54,
+  "pausas_acima_de_0_5_s": [
+   [
+    0.54,
+    "1831,",
+    "eles"
+   ]
+  ],
+  "semelhanca_voz_roteiro": 0.926,
+  "palavras_com_tempo_estimado": 4
+ },
+ "frases": [
+  {
+   "n": 1,
+   "txt": "Setenta e quatro soldados derrubaram uma ponte de ferro só com os pés.",
+   "pal": [
+    0,
+    12
+   ],
+   "f0": 0,
+   "f1": 125,
+   "palavras": 13,
+   "pal_por_s": 3.11
+  },
+  {
+   "n": 2,
+   "txt": "Acontece que, em 1831, eles voltavam do treino marchando, todos no mesmo passo, e a ponte começou a balançar junto.",
+   "pal": [
+    13,
+    32
+   ],
+   "f0": 135,
+   "f1": 386,
+   "palavras": 20,
+   "pal_por_s": 2.39
+  },
+  {
+   "n": 3,
+   "txt": "Eles acharam graça.",
+   "pal": [
+    33,
+    35
+   ],
+   "f0": 398,
+   "f1": 432,
+   "palavras": 3,
+   "pal_por_s": 2.68
+  },
+  {
+   "n": 4,
+   "txt": "Um começou a assobiar, e a tropa pisou ainda mais forte.",
+   "pal": [
+    36,
+    46
+   ],
+   "f0": 442,
+   "f1": 544,
+   "palavras": 11,
+   "pal_por_s": 3.24
+  },
+  {
+   "n": 5,
+   "txt": "Então um parafuso estourou, e a ponte inteira despencou no rio.",
+   "pal": [
+    47,
+    57
+   ],
+   "f0": 553,
+   "f1": 664,
+   "palavras": 11,
+   "pal_por_s": 2.97
+  },
+  {
+   "n": 6,
+   "txt": "É igual empurrar criança no balanço:",
+   "pal": [
+    58,
+    63
+   ],
+   "f0": 671,
+   "f1": 733,
+   "palavras": 6,
+   "pal_por_s": 2.88
+  },
+  {
+   "n": 7,
+   "txt": "um empurrãozinho fraco, sempre na hora certa, e ela vai lá em cima.",
+   "pal": [
+    64,
+    76
+   ],
+   "f0": 740,
+   "f1": 866,
+   "palavras": 13,
+   "pal_por_s": 3.1
+  },
+  {
+   "n": 8,
+   "txt": "Desde aquele dia, antes de cruzar uma ponte, soldado recebe a mesma ordem:",
+   "pal": [
+    77,
+    89
+   ],
+   "f0": 866,
+   "f1": 1017,
+   "palavras": 13,
+   "pal_por_s": 2.58
+  },
+  {
+   "n": 9,
+   "txt": "quebrar o passo.",
+   "pal": [
+    90,
+    92
+   ],
+   "f0": 1024,
+   "f1": 1045,
+   "palavras": 3,
+   "pal_por_s": 4.29
+  }
+ ],
+ "cartelas": [
+  {
+   "f0": 0,
+   "txt": "Setenta",
+   "pal": [
+    0,
+    0
+   ],
+   "f1": 4
+  },
+  {
+   "f0": 4,
+   "txt": "e quatro",
+   "pal": [
+    1,
+    2
+   ],
+   "f1": 12
+  },
+  {
+   "f0": 12,
+   "txt": "soldados",
+   "pal": [
+    3,
+    3
+   ],
+   "f1": 43
+  },
+  {
+   "f0": 43,
+   "txt": "derrubaram",
+   "pal": [
+    4,
+    4
+   ],
+   "f1": 61
+  },
+  {
+   "f0": 61,
+   "txt": "uma ponte",
+   "pal": [
+    5,
+    6
+   ],
+   "f1": 76
+  },
+  {
+   "f0": 76,
+   "txt": "de ferro",
+   "pal": [
+    7,
+    8
+   ],
+   "f1": 94
+  },
+  {
+   "f0": 94,
+   "txt": "só",
+   "pal": [
+    9,
+    9
+   ],
+   "f1": 100
+  },
+  {
+   "f0": 100,
+   "txt": "com os",
+   "pal": [
+    10,
+    11
+   ],
+   "f1": 112
+  },
+  {
+   "f0": 112,
+   "txt": "pés.",
+   "pal": [
+    12,
+    12
+   ],
+   "f1": 132
+  },
+  {
+   "f0": 132,
+   "txt": "Acontece",
+   "pal": [
+    13,
+    13
+   ],
+   "f1": 148
+  },
+  {
+   "f0": 148,
+   "txt": "que,",
+   "pal": [
+    14,
+    14
+   ],
+   "f1": 162
+  },
+  {
+   "f0": 162,
+   "txt": "em 1831,",
+   "pal": [
+    15,
+    16
+   ],
+   "f1": 221
+  },
+  {
+   "f0": 221,
+   "txt": "eles",
+   "pal": [
+    17,
+    17
+   ],
+   "f1": 228
+  },
+  {
+   "f0": 228,
+   "txt": "voltavam",
+   "pal": [
+    18,
+    18
+   ],
+   "f1": 244
+  },
+  {
+   "f0": 244,
+   "txt": "do treino",
+   "pal": [
+    19,
+    20
+   ],
+   "f1": 261
+  },
+  {
+   "f0": 261,
+   "txt": "marchando,",
+   "pal": [
+    21,
+    21
+   ],
+   "f1": 284
+  },
+  {
+   "f0": 284,
+   "txt": "todos",
+   "pal": [
+    22,
+    22
+   ],
+   "f1": 289
+  },
+  {
+   "f0": 289,
+   "txt": "no mesmo",
+   "pal": [
+    23,
+    24
+   ],
+   "f1": 304
+  },
+  {
+   "f0": 304,
+   "txt": "passo,",
+   "pal": [
+    25,
+    25
+   ],
+   "f1": 326
+  },
+  {
+   "f0": 326,
+   "txt": "e a ponte",
+   "pal": [
+    26,
+    28
+   ],
+   "f1": 339
+  },
+  {
+   "f0": 339,
+   "txt": "começou",
+   "pal": [
+    29,
+    29
+   ],
+   "f1": 355
+  },
+  {
+   "f0": 355,
+   "txt": "a balançar",
+   "pal": [
+    30,
+    31
+   ],
+   "f1": 375
+  },
+  {
+   "f0": 375,
+   "txt": "junto.",
+   "pal": [
+    32,
+    32
+   ],
+   "f1": 395
+  },
+  {
+   "f0": 395,
+   "txt": "Eles",
+   "pal": [
+    33,
+    33
+   ],
+   "f1": 401
+  },
+  {
+   "f0": 401,
+   "txt": "acharam",
+   "pal": [
+    34,
+    34
+   ],
+   "f1": 420
+  },
+  {
+   "f0": 420,
+   "txt": "graça.",
+   "pal": [
+    35,
+    35
+   ],
+   "f1": 439
+  },
+  {
+   "f0": 439,
+   "txt": "Um começou",
+   "pal": [
+    36,
+    37
+   ],
+   "f1": 455
+  },
+  {
+   "f0": 455,
+   "txt": "a assobiar,",
+   "pal": [
+    38,
+    39
+   ],
+   "f1": 483
+  },
+  {
+   "f0": 483,
+   "txt": "e a tropa",
+   "pal": [
+    40,
+    42
+   ],
+   "f1": 499
+  },
+  {
+   "f0": 499,
+   "txt": "pisou",
+   "pal": [
+    43,
+    43
+   ],
+   "f1": 510
+  },
+  {
+   "f0": 510,
+   "txt": "ainda",
+   "pal": [
+    44,
+    44
+   ],
+   "f1": 517
+  },
+  {
+   "f0": 517,
+   "txt": "mais",
+   "pal": [
+    45,
+    45
+   ],
+   "f1": 529
+  },
+  {
+   "f0": 529,
+   "txt": "forte.",
+   "pal": [
+    46,
+    46
+   ],
+   "f1": 550
+  },
+  {
+   "f0": 550,
+   "txt": "Então",
+   "pal": [
+    47,
+    47
+   ],
+   "f1": 557
+  },
+  {
+   "f0": 557,
+   "txt": "um parafuso",
+   "pal": [
+    48,
+    49
+   ],
+   "f1": 581
+  },
+  {
+   "f0": 581,
+   "txt": "estourou,",
+   "pal": [
+    50,
+    50
+   ],
+   "f1": 604
+  },
+  {
+   "f0": 604,
+   "txt": "e a ponte",
+   "pal": [
+    51,
+    53
+   ],
+   "f1": 617
+  },
+  {
+   "f0": 617,
+   "txt": "inteira",
+   "pal": [
+    54,
+    54
+   ],
+   "f1": 631
+  },
+  {
+   "f0": 631,
+   "txt": "despencou",
+   "pal": [
+    55,
+    55
+   ],
+   "f1": 649
+  },
+  {
+   "f0": 649,
+   "txt": "no rio.",
+   "pal": [
+    56,
+    57
+   ],
+   "f1": 668
+  },
+  {
+   "f0": 668,
+   "txt": "É igual",
+   "pal": [
+    58,
+    59
+   ],
+   "f1": 680
+  },
+  {
+   "f0": 680,
+   "txt": "empurrar",
+   "pal": [
+    60,
+    60
+   ],
+   "f1": 695
+  },
+  {
+   "f0": 695,
+   "txt": "criança",
+   "pal": [
+    61,
+    61
+   ],
+   "f1": 710
+  },
+  {
+   "f0": 710,
+   "txt": "no balanço:",
+   "pal": [
+    62,
+    63
+   ],
+   "f1": 737
+  },
+  {
+   "f0": 737,
+   "txt": "um",
+   "pal": [
+    64,
+    64
+   ],
+   "f1": 741
+  },
+  {
+   "f0": 741,
+   "txt": "empurrãozinho",
+   "pal": [
+    65,
+    65
+   ],
+   "f1": 760
+  },
+  {
+   "f0": 760,
+   "txt": "fraco,",
+   "pal": [
+    66,
+    66
+   ],
+   "f1": 783
+  },
+  {
+   "f0": 783,
+   "txt": "sempre",
+   "pal": [
+    67,
+    67
+   ],
+   "f1": 793
+  },
+  {
+   "f0": 793,
+   "txt": "na hora",
+   "pal": [
+    68,
+    69
+   ],
+   "f1": 805
+  },
+  {
+   "f0": 805,
+   "txt": "certa,",
+   "pal": [
+    70,
+    70
+   ],
+   "f1": 827
+  },
+  {
+   "f0": 827,
+   "txt": "e ela",
+   "pal": [
+    71,
+    72
+   ],
+   "f1": 836
+  },
+  {
+   "f0": 836,
+   "txt": "vai",
+   "pal": [
+    73,
+    73
+   ],
+   "f1": 844
+  },
+  {
+   "f0": 844,
+   "txt": "lá",
+   "pal": [
+    74,
+    74
+   ],
+   "f1": 848
+  },
+  {
+   "f0": 848,
+   "txt": "em cima.",
+   "pal": [
+    75,
+    76
+   ],
+   "f1": 863
+  },
+  {
+   "f0": 863,
+   "txt": "Desde",
+   "pal": [
+    77,
+    77
+   ],
+   "f1": 879
+  },
+  {
+   "f0": 879,
+   "txt": "aquele",
+   "pal": [
+    78,
+    78
+   ],
+   "f1": 891
+  },
+  {
+   "f0": 891,
+   "txt": "dia,",
+   "pal": [
+    79,
+    79
+   ],
+   "f1": 908
+  },
+  {
+   "f0": 908,
+   "txt": "antes",
+   "pal": [
+    80,
+    80
+   ],
+   "f1": 916
+  },
+  {
+   "f0": 916,
+   "txt": "de cruzar",
+   "pal": [
+    81,
+    82
+   ],
+   "f1": 935
+  },
+  {
+   "f0": 935,
+   "txt": "uma ponte,",
+   "pal": [
+    83,
+    84
+   ],
+   "f1": 958
+  },
+  {
+   "f0": 958,
+   "txt": "soldado",
+   "pal": [
+    85,
+    85
+   ],
+   "f1": 975
+  },
+  {
+   "f0": 975,
+   "txt": "recebe",
+   "pal": [
+    86,
+    86
+   ],
+   "f1": 990
+  },
+  {
+   "f0": 990,
+   "txt": "a mesma",
+   "pal": [
+    87,
+    88
+   ],
+   "f1": 1000
+  },
+  {
+   "f0": 1000,
+   "txt": "ordem:",
+   "pal": [
+    89,
+    89
+   ],
+   "f1": 1021
+  },
+  {
+   "f0": 1021,
+   "txt": "quebrar",
+   "pal": [
+    90,
+    90
+   ],
+   "f1": 1030
+  },
+  {
+   "f0": 1030,
+   "txt": "o passo.",
+   "pal": [
+    91,
+    92
+   ],
+   "f1": 1051
+  }
+ ],
+ "palavras": [
+  {
+   "p": "Setenta",
+   "ini": 0.0,
+   "fim": 0.233,
+   "estimado": true,
+   "f_ini": 0,
+   "f_fim": 7
+  },
+  {
+   "p": "e",
+   "ini": 0.233,
+   "fim": 0.3,
+   "estimado": true,
+   "f_ini": 7,
+   "f_fim": 9
+  },
+  {
+   "p": "quatro",
+   "ini": 0.3,
+   "fim": 0.5,
+   "estimado": true,
+   "f_ini": 9,
+   "f_fim": 15
+  },
+  {
+   "p": "soldados",
+   "ini": 0.5,
+   "fim": 1.52,
+   "f_ini": 15,
+   "f_fim": 46
+  },
+  {
+   "p": "derrubaram",
+   "ini": 1.52,
+   "fim": 2.14,
+   "f_ini": 46,
+   "f_fim": 64
+  },
+  {
+   "p": "uma",
+   "ini": 2.14,
+   "fim": 2.38,
+   "f_ini": 64,
+   "f_fim": 71
+  },
+  {
+   "p": "ponte",
+   "ini": 2.38,
+   "fim": 2.64,
+   "f_ini": 71,
+   "f_fim": 79
+  },
+  {
+   "p": "de",
+   "ini": 2.64,
+   "fim": 2.86,
+   "f_ini": 79,
+   "f_fim": 86
+  },
+  {
+   "p": "ferro",
+   "ini": 2.86,
+   "fim": 3.22,
+   "f_ini": 86,
+   "f_fim": 97
+  },
+  {
+   "p": "só",
+   "ini": 3.22,
+   "fim": 3.44,
+   "f_ini": 97,
+   "f_fim": 103
+  },
+  {
+   "p": "com",
+   "ini": 3.44,
+   "fim": 3.66,
+   "f_ini": 103,
+   "f_fim": 110
+  },
+  {
+   "p": "os",
+   "ini": 3.66,
+   "fim": 3.84,
+   "f_ini": 110,
+   "f_fim": 115
+  },
+  {
+   "p": "pés.",
+   "ini": 3.84,
+   "fim": 4.18,
+   "f_ini": 115,
+   "f_fim": 125
+  },
+  {
+   "p": "Acontece",
+   "ini": 4.5,
+   "fim": 5.02,
+   "f_ini": 135,
+   "f_fim": 151
+  },
+  {
+   "p": "que,",
+   "ini": 5.02,
+   "fim": 5.24,
+   "f_ini": 151,
+   "f_fim": 157
+  },
+  {
+   "p": "em",
+   "ini": 5.5,
+   "fim": 5.6,
+   "f_ini": 165,
+   "f_fim": 168
+  },
+  {
+   "p": "1831,",
+   "ini": 5.6,
+   "fim": 6.92,
+   "f_ini": 168,
+   "f_fim": 208
+  },
+  {
+   "p": "eles",
+   "ini": 7.46,
+   "fim": 7.7,
+   "f_ini": 224,
+   "f_fim": 231
+  },
+  {
+   "p": "voltavam",
+   "ini": 7.7,
+   "fim": 8.24,
+   "f_ini": 231,
+   "f_fim": 247
+  },
+  {
+   "p": "do",
+   "ini": 8.24,
+   "fim": 8.4,
+   "f_ini": 247,
+   "f_fim": 252
+  },
+  {
+   "p": "treino",
+   "ini": 8.4,
+   "fim": 8.8,
+   "f_ini": 252,
+   "f_fim": 264
+  },
+  {
+   "p": "marchando,",
+   "ini": 8.8,
+   "fim": 9.32,
+   "f_ini": 264,
+   "f_fim": 280
+  },
+  {
+   "p": "todos",
+   "ini": 9.56,
+   "fim": 9.74,
+   "f_ini": 287,
+   "f_fim": 292
+  },
+  {
+   "p": "no",
+   "ini": 9.74,
+   "fim": 9.98,
+   "f_ini": 292,
+   "f_fim": 299
+  },
+  {
+   "p": "mesmo",
+   "ini": 9.98,
+   "fim": 10.22,
+   "f_ini": 299,
+   "f_fim": 307
+  },
+  {
+   "p": "passo,",
+   "ini": 10.22,
+   "fim": 10.66,
+   "f_ini": 307,
+   "f_fim": 320
+  },
+  {
+   "p": "e",
+   "ini": 10.96,
+   "fim": 11.06,
+   "f_ini": 329,
+   "f_fim": 332
+  },
+  {
+   "p": "a",
+   "ini": 11.06,
+   "fim": 11.18,
+   "f_ini": 332,
+   "f_fim": 335
+  },
+  {
+   "p": "ponte",
+   "ini": 11.18,
+   "fim": 11.4,
+   "f_ini": 335,
+   "f_fim": 342
+  },
+  {
+   "p": "começou",
+   "ini": 11.4,
+   "fim": 11.94,
+   "f_ini": 342,
+   "f_fim": 358
+  },
+  {
+   "p": "a",
+   "ini": 11.94,
+   "fim": 12.08,
+   "f_ini": 358,
+   "f_fim": 362
+  },
+  {
+   "p": "balançar",
+   "ini": 12.08,
+   "fim": 12.6,
+   "f_ini": 362,
+   "f_fim": 378
+  },
+  {
+   "p": "junto.",
+   "ini": 12.6,
+   "fim": 12.86,
+   "f_ini": 378,
+   "f_fim": 386
+  },
+  {
+   "p": "Eles",
+   "ini": 13.28,
+   "fim": 13.48,
+   "f_ini": 398,
+   "f_fim": 404
+  },
+  {
+   "p": "acharam",
+   "ini": 13.48,
+   "fim": 13.92,
+   "f_ini": 404,
+   "f_fim": 418
+  },
+  {
+   "p": "graça.",
+   "ini": 14.1,
+   "fim": 14.4,
+   "f_ini": 423,
+   "f_fim": 432
+  },
+  {
+   "p": "Um",
+   "ini": 14.72,
+   "fim": 14.84,
+   "f_ini": 442,
+   "f_fim": 445
+  },
+  {
+   "p": "começou",
+   "ini": 14.84,
+   "fim": 15.28,
+   "f_ini": 445,
+   "f_fim": 458
+  },
+  {
+   "p": "a",
+   "ini": 15.28,
+   "fim": 15.48,
+   "f_ini": 458,
+   "f_fim": 464
+  },
+  {
+   "p": "assobiar,",
+   "ini": 15.48,
+   "fim": 15.92,
+   "f_ini": 464,
+   "f_fim": 478
+  },
+  {
+   "p": "e",
+   "ini": 16.2,
+   "fim": 16.32,
+   "f_ini": 486,
+   "f_fim": 490
+  },
+  {
+   "p": "a",
+   "ini": 16.32,
+   "fim": 16.4,
+   "f_ini": 490,
+   "f_fim": 492
+  },
+  {
+   "p": "tropa",
+   "ini": 16.4,
+   "fim": 16.74,
+   "f_ini": 492,
+   "f_fim": 502
+  },
+  {
+   "p": "pisou",
+   "ini": 16.74,
+   "fim": 17.1,
+   "f_ini": 502,
+   "f_fim": 513
+  },
+  {
+   "p": "ainda",
+   "ini": 17.1,
+   "fim": 17.34,
+   "f_ini": 513,
+   "f_fim": 520
+  },
+  {
+   "p": "mais",
+   "ini": 17.34,
+   "fim": 17.72,
+   "f_ini": 520,
+   "f_fim": 532
+  },
+  {
+   "p": "forte.",
+   "ini": 17.72,
+   "fim": 18.12,
+   "f_ini": 532,
+   "f_fim": 544
+  },
+  {
+   "p": "Então",
+   "ini": 18.42,
+   "fim": 18.66,
+   "f_ini": 553,
+   "f_fim": 560
+  },
+  {
+   "p": "um",
+   "ini": 18.66,
+   "fim": 18.92,
+   "f_ini": 560,
+   "f_fim": 568
+  },
+  {
+   "p": "parafuso",
+   "ini": 18.92,
+   "fim": 19.46,
+   "f_ini": 568,
+   "f_fim": 584
+  },
+  {
+   "p": "estourou,",
+   "ini": 19.46,
+   "fim": 20.06,
+   "f_ini": 584,
+   "f_fim": 602
+  },
+  {
+   "p": "e",
+   "ini": 20.24,
+   "fim": 20.36,
+   "f_ini": 607,
+   "f_fim": 611
+  },
+  {
+   "p": "a",
+   "ini": 20.36,
+   "fim": 20.46,
+   "f_ini": 611,
+   "f_fim": 614
+  },
+  {
+   "p": "ponte",
+   "ini": 20.46,
+   "fim": 20.68,
+   "f_ini": 614,
+   "f_fim": 620
+  },
+  {
+   "p": "inteira",
+   "ini": 20.68,
+   "fim": 21.12,
+   "f_ini": 620,
+   "f_fim": 634
+  },
+  {
+   "p": "despencou",
+   "ini": 21.12,
+   "fim": 21.72,
+   "f_ini": 634,
+   "f_fim": 652
+  },
+  {
+   "p": "no",
+   "ini": 21.72,
+   "fim": 21.86,
+   "f_ini": 652,
+   "f_fim": 656
+  },
+  {
+   "p": "rio.",
+   "ini": 21.86,
+   "fim": 22.12,
+   "f_ini": 656,
+   "f_fim": 664
+  },
+  {
+   "p": "É",
+   "ini": 22.36,
+   "fim": 22.48,
+   "f_ini": 671,
+   "f_fim": 674
+  },
+  {
+   "p": "igual",
+   "ini": 22.48,
+   "fim": 22.76,
+   "f_ini": 674,
+   "f_fim": 683
+  },
+  {
+   "p": "empurrar",
+   "ini": 22.76,
+   "fim": 23.28,
+   "f_ini": 683,
+   "f_fim": 698
+  },
+  {
+   "p": "criança",
+   "ini": 23.28,
+   "fim": 23.76,
+   "f_ini": 698,
+   "f_fim": 713
+  },
+  {
+   "p": "no",
+   "ini": 23.76,
+   "fim": 23.94,
+   "f_ini": 713,
+   "f_fim": 718
+  },
+  {
+   "p": "balanço:",
+   "ini": 23.94,
+   "fim": 24.44,
+   "f_ini": 718,
+   "f_fim": 733
+  },
+  {
+   "p": "um",
+   "ini": 24.66,
+   "fim": 24.8,
+   "f_ini": 740,
+   "f_fim": 744
+  },
+  {
+   "p": "empurrãozinho",
+   "ini": 24.8,
+   "fim": 25.44,
+   "f_ini": 744,
+   "f_fim": 763
+  },
+  {
+   "p": "fraco,",
+   "ini": 25.44,
+   "fim": 25.94,
+   "f_ini": 763,
+   "f_fim": 778
+  },
+  {
+   "p": "sempre",
+   "ini": 26.2,
+   "fim": 26.54,
+   "f_ini": 786,
+   "f_fim": 796
+  },
+  {
+   "p": "na",
+   "ini": 26.54,
+   "fim": 26.74,
+   "f_ini": 796,
+   "f_fim": 802
+  },
+  {
+   "p": "hora",
+   "ini": 26.74,
+   "fim": 26.94,
+   "f_ini": 802,
+   "f_fim": 808
+  },
+  {
+   "p": "certa,",
+   "ini": 26.94,
+   "fim": 27.36,
+   "f_ini": 808,
+   "f_fim": 821
+  },
+  {
+   "p": "e",
+   "ini": 27.66,
+   "fim": 27.8,
+   "f_ini": 830,
+   "f_fim": 834
+  },
+  {
+   "p": "ela",
+   "ini": 27.8,
+   "fim": 27.98,
+   "f_ini": 834,
+   "f_fim": 839
+  },
+  {
+   "p": "vai",
+   "ini": 27.98,
+   "fim": 28.22,
+   "f_ini": 839,
+   "f_fim": 847
+  },
+  {
+   "p": "lá",
+   "ini": 28.22,
+   "fim": 28.38,
+   "f_ini": 847,
+   "f_fim": 851
+  },
+  {
+   "p": "em",
+   "ini": 28.38,
+   "fim": 28.54,
+   "estimado": true,
+   "f_ini": 851,
+   "f_fim": 856
+  },
+  {
+   "p": "cima.",
+   "ini": 28.54,
+   "fim": 28.86,
+   "f_ini": 856,
+   "f_fim": 866
+  },
+  {
+   "p": "Desde",
+   "ini": 28.86,
+   "fim": 29.4,
+   "f_ini": 866,
+   "f_fim": 882
+  },
+  {
+   "p": "aquele",
+   "ini": 29.4,
+   "fim": 29.8,
+   "f_ini": 882,
+   "f_fim": 894
+  },
+  {
+   "p": "dia,",
+   "ini": 29.8,
+   "fim": 30.18,
+   "f_ini": 894,
+   "f_fim": 905
+  },
+  {
+   "p": "antes",
+   "ini": 30.36,
+   "fim": 30.62,
+   "f_ini": 911,
+   "f_fim": 919
+  },
+  {
+   "p": "de",
+   "ini": 30.62,
+   "fim": 30.86,
+   "f_ini": 919,
+   "f_fim": 926
+  },
+  {
+   "p": "cruzar",
+   "ini": 30.86,
+   "fim": 31.26,
+   "f_ini": 926,
+   "f_fim": 938
+  },
+  {
+   "p": "uma",
+   "ini": 31.26,
+   "fim": 31.42,
+   "f_ini": 938,
+   "f_fim": 943
+  },
+  {
+   "p": "ponte,",
+   "ini": 31.42,
+   "fim": 31.8,
+   "f_ini": 943,
+   "f_fim": 954
+  },
+  {
+   "p": "soldado",
+   "ini": 32.04,
+   "fim": 32.6,
+   "f_ini": 961,
+   "f_fim": 978
+  },
+  {
+   "p": "recebe",
+   "ini": 32.6,
+   "fim": 33.1,
+   "f_ini": 978,
+   "f_fim": 993
+  },
+  {
+   "p": "a",
+   "ini": 33.1,
+   "fim": 33.2,
+   "f_ini": 993,
+   "f_fim": 996
+  },
+  {
+   "p": "mesma",
+   "ini": 33.2,
+   "fim": 33.44,
+   "f_ini": 996,
+   "f_fim": 1003
+  },
+  {
+   "p": "ordem:",
+   "ini": 33.44,
+   "fim": 33.9,
+   "f_ini": 1003,
+   "f_fim": 1017
+  },
+  {
+   "p": "quebrar",
+   "ini": 34.12,
+   "fim": 34.42,
+   "f_ini": 1024,
+   "f_fim": 1033
+  },
+  {
+   "p": "o",
+   "ini": 34.42,
+   "fim": 34.58,
+   "f_ini": 1033,
+   "f_fim": 1037
+  },
+  {
+   "p": "passo.",
+   "ini": 34.58,
+   "fim": 34.82,
+   "f_ini": 1037,
+   "f_fim": 1045
+  }
+ ]
+}

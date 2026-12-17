@@ -1,0 +1,88 @@
+{
+ "fps": 30.00030976055509,
+ "frames": 1937,
+ "cortes": [
+  0,
+  800,
+  1181,
+  1289,
+  1291
+ ],
+ "planos": [
+  {
+   "plano": 1,
+   "f_ini": 0,
+   "f_fim": 799,
+   "frames": 800,
+   "t_ini": 0.0,
+   "dur_s": 26.666,
+   "zoom_acumulado": 92.0703,
+   "pan_x_total": 0.8417,
+   "pan_y_total": -0.0852,
+   "luma": 0.454,
+   "saturacao": 0.556,
+   "calor": 7.79,
+   "mov_medio": 0.06105
+  },
+  {
+   "plano": 2,
+   "f_ini": 800,
+   "f_fim": 1180,
+   "frames": 381,
+   "t_ini": 26.666,
+   "dur_s": 12.7,
+   "zoom_acumulado": 1.3986,
+   "pan_x_total": -0.0093,
+   "pan_y_total": 0.35,
+   "luma": 0.293,
+   "saturacao": 0.711,
+   "calor": -38.96,
+   "mov_medio": 0.04483
+  },
+  {
+   "plano": 3,
+   "f_ini": 1181,
+   "f_fim": 1288,
+   "frames": 108,
+   "t_ini": 39.366,
+   "dur_s": 3.6,
+   "zoom_acumulado": 0.9564,
+   "pan_x_total": -0.1208,
+   "pan_y_total": 0.0611,
+   "luma": 0.296,
+   "saturacao": 0.714,
+   "calor": -63.86,
+   "mov_medio": 0.01459
+  },
+  {
+   "plano": 4,
+   "f_ini": 1289,
+   "f_fim": 1290,
+   "frames": 2,
+   "t_ini": 42.966,
+   "dur_s": 0.067,
+   "zoom_acumulado": 0.9517,
+   "pan_x_total": -0.0184,
+   "pan_y_total": -0.0067,
+   "luma": 0.493,
+   "saturacao": 0.431,
+   "calor": -2.41,
+   "mov_medio": 0.09985
+  },
+  {
+   "plano": 5,
+   "f_ini": 1291,
+   "f_fim": 1936,
+   "frames": 646,
+   "t_ini": 43.033,
+   "dur_s": 21.533,
+   "zoom_acumulado": 1.0078,
+   "pan_x_total": -0.4219,
+   "pan_y_total": 0.0096,
+   "luma": 0.414,
+   "saturacao": 0.677,
+   "calor": -21.4,
+   "mov_medio": 0.03177
+  }
+ ]
+}

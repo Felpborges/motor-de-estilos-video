@@ -1,0 +1,14 @@
+{
+  "name": "magnates-teste-15s",
+  "private": true,
+  "type": "module",
+  "scripts": { "video": "node render.mjs video", "folha": "node render.mjs folha", "determinismo": "node render.mjs determinismo" },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.2.5",
+    "@fontsource/roboto": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/playfair-display": "^5.2.5",
+    "puppeteer-core": "^25.17.0",
+    "three": "0.187.0"
+  }
+}

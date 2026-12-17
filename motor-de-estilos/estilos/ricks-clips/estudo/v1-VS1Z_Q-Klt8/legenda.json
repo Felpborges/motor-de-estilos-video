@@ -1,0 +1,137 @@
+{
+ "cartelas": 208,
+ "quadros_com_legenda_pct": 100.0,
+ "dur_quadros_media": 9.1,
+ "dur_quadros_mediana": 9.0,
+ "dur_min": 2,
+ "dur_max": 24,
+ "palavras_por_cartela_media": 1.13,
+ "dist_palavras_por_cartela": {
+  "0": 34,
+  "1": 81,
+  "2": 76,
+  "3": 17,
+  "4": 0
+ },
+ "centro_y_px_mediana": 1350.375,
+ "centro_y_pct_da_altura": 70.3,
+ "centro_x_px_mediana": 539.5,
+ "altura_bloco_px_mediana": 54.0,
+ "largura_px_mediana": 231.0,
+ "largura_px_max": 789.0,
+ "largura_max_pct_do_quadro": 73.1,
+ "primeiras_cartelas": [
+  {
+   "f": [
+    0,
+    3
+   ],
+   "txt": "He",
+   "w": 229
+  },
+  {
+   "f": [
+    4,
+    5
+   ],
+   "txt": "He",
+   "w": 180
+  },
+  {
+   "f": [
+    7,
+    9
+   ],
+   "txt": "put",
+   "w": 180
+  },
+  {
+   "f": [
+    10,
+    11
+   ],
+   "txt": "put",
+   "w": 247
+  },
+  {
+   "f": [
+    12,
+    16
+   ],
+   "txt": "a",
+   "w": 295
+  },
+  {
+   "f": [
+    17,
+    22
+   ],
+   "txt": "bronze",
+   "w": 247
+  },
+  {
+   "f": [
+    23,
+    35
+   ],
+   "txt": "bronze ball",
+   "w": 220
+  },
+  {
+   "f": [
+    37,
+    44
+   ],
+   "txt": "in a",
+   "w": 379
+  },
+  {
+   "f": [
+    46,
+    47
+   ],
+   "txt": "",
+   "w": 379
+  },
+  {
+   "f": [
+    49,
+    50
+   ],
+   "txt": "",
+   "w": 380
+  },
+  {
+   "f": [
+    53,
+    64
+   ],
+   "txt": "dragon's mouth",
+   "w": 228
+  },
+  {
+   "f": [
+    65,
+    71
+   ],
+   "txt": "and",
+   "w": 131
+  },
+  {
+   "f": [
+    72,
+    78
+   ],
+   "txt": "told",
+   "w": 138
+  },
+  {
+   "f": [
+    79,
+    95
+   ],
+   "txt": "[fala original],",
+   "w": 466
+  }
+ ]
+}

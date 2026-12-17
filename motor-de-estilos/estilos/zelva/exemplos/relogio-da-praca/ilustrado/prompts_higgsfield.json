@@ -1,0 +1,1440 @@
+[
+ {
+  "quando": null,
+  "ferramenta": "generate_image",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": null,
+  "ferramenta": "generate_image",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": null,
+  "ferramenta": "generate_video_batch",
+  "index": 31,
+  "job_id": "2be60d18-35ff-4cae-9b29-559e87f08e16",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; the old watchmaker keeps his exact design (brass loupe on the forehead, no glasses). No text, no captions, no new characters.\n\nCamera: a slow small push-in toward his face. Action: with his finger on his lips he whispers 'shh' to the girl, his lips pursing; his eyes dart toward the cabinet and back to her; his eyebrows go up; the girl's pigtails in the foreground sway slightly as she nods.",
+  "medias": [
+   {
+    "value": "6befc07c-f803-4097-95bc-58310fb0159b",
+    "role": "start_image"
+   },
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": null,
+  "ferramenta": "generate_video_batch",
+  "index": 32,
+  "job_id": "1c0eaa69-725e-4ef7-ad20-cfa2dd54c68b",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; the girl keeps her exact design. No text, no captions, no new characters.\n\nCamera: a quick small push-in on the shout, then a settle. Action: the little girl shouts one short word of encouragement, her mouth opening wide and closing, she pumps both fists up twice, her pigtails bounce, then she freezes with a huge hopeful grin.",
+  "medias": [
+   {
+    "value": "c134e4bf-304d-4d31-b032-1225e8ef4c94",
+    "role": "start_image"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": null,
+  "ferramenta": "generate_video_batch",
+  "index": 33,
+  "job_id": "3e2d8c69-1ec6-4b9f-a933-b26666ace1e8",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing. No text, no captions, no new characters.\n\nCamera: a very slow continuous push-in. Action: the three young birds in the nest chirp with their beaks opening and closing, ruffle their fluffy feathers, the biggest one stretches its little wings once; a speck of dust floats in the cool morning light shaft.",
+  "medias": [
+   {
+    "value": "027bd21d-f5d7-4824-89d3-5479a1ce68b4",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-14T23:59:19.664Z",
+  "ferramenta": "generate_image_batch",
+  "index": 0,
+  "job_id": "c275a347-6f6b-45ac-a6de-dc28e87def9f",
+  "prompt": "Redraw the character from image 1 as a front-view character turnaround in a neutral A-pose, in exactly the same flat 2D ink illustration style as image 1 (same thick clean outline, flat colors, blush dots, stubble strokes). Same character: a 70-year-old clockmaker, short and round-bellied, bald on top with puffy white tufts above the ears, big bulbous nose, short white stubble, a brass jeweler's loupe on a thin elastic band on his forehead, white shirt with sleeves rolled to the elbows, mustard-yellow knitted vest, slate-blue trousers, brown leather shoes. Standing straight facing the viewer, feet about shoulder width apart, both arms straight and angled down about 45 degrees away from the body, symmetrical, hands well away from the body and the belly, hands open and relaxed with the five fingers slightly spread apart so every finger is separated, palms facing down. Holding nothing. Full body from the top of the head to the soles of the shoes, centered, with margin. Plain light gray background, no text.",
+  "medias": [
+   {
+    "value": "0de5b358-327a-4340-9d50-bd82035854a0",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "3:4"
+ },
+ {
+  "quando": "2026-12-14T23:59:19.664Z",
+  "ferramenta": "generate_image_batch",
+  "index": 1,
+  "job_id": "d042fd2d-14ce-4cad-b3fb-389df1118fd0",
+  "prompt": "Redraw the character from image 1 as a front-view character turnaround in a neutral A-pose, in exactly the same flat 2D ink illustration style as image 1 (same thick clean outline, flat colors, blush dots, stubble strokes). Same character: a 70-year-old clockmaker, short and round-bellied, bald on top with puffy white tufts above the ears, big bulbous nose, short white stubble, a brass jeweler's loupe on a thin elastic band on his forehead, white shirt with sleeves rolled to the elbows, mustard-yellow knitted vest, slate-blue trousers, brown leather shoes. Standing straight facing the viewer, feet about shoulder width apart, both arms straight and angled down about 45 degrees away from the body, symmetrical, hands well away from the body and the belly, hands open and relaxed with the five fingers slightly spread apart so every finger is separated, palms facing down. Holding nothing. Full body from the top of the head to the soles of the shoes, centered, with margin. Plain light gray background, no text.",
+  "medias": [
+   {
+    "value": "0de5b358-327a-4340-9d50-bd82035854a0",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "3:4"
+ },
+ {
+  "quando": "2026-12-14T23:59:19.664Z",
+  "ferramenta": "generate_image_batch",
+  "index": 2,
+  "job_id": "43e875b1-1ada-4146-870e-3bb828718a1b",
+  "prompt": "Redraw the character from image 1 as a front-view character turnaround in a neutral A-pose, in exactly the same flat 2D ink illustration style as image 1 (same thick clean outline, flat colors, blush dots). Same character: a 9-year-old girl, small and thin, big round head, short messy dark-brown hair with two small low pigtails, gap between her front teeth, faded gray-blue dungarees with rolled cuffs over a cream t-shirt, oversized bright green rain boots. Standing straight facing the viewer, feet about shoulder width apart, both arms straight and angled down about 45 degrees away from the body, symmetrical, hands well away from the body, hands open and relaxed with the five fingers slightly spread apart so every finger is separated, palms facing down. Holding nothing. Full body from the top of the head to the soles of the boots, centered, with margin. Plain light gray background, no text.",
+  "medias": [
+   {
+    "value": "0d29e84d-6f6d-4aca-aa06-3a72b98feb0a",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "3:4"
+ },
+ {
+  "quando": "2026-12-14T23:59:19.664Z",
+  "ferramenta": "generate_image_batch",
+  "index": 3,
+  "job_id": "6bac418b-de68-4d9b-aecf-d430735ac341",
+  "prompt": "Redraw the character from image 1 as a front-view character turnaround in a neutral A-pose, in exactly the same flat 2D ink illustration style as image 1 (same thick clean outline, flat colors, blush dots). Same character: a 9-year-old girl, small and thin, big round head, short messy dark-brown hair with two small low pigtails, gap between her front teeth, faded gray-blue dungarees with rolled cuffs over a cream t-shirt, oversized bright green rain boots. Standing straight facing the viewer, feet about shoulder width apart, both arms straight and angled down about 45 degrees away from the body, symmetrical, hands well away from the body, hands open and relaxed with the five fingers slightly spread apart so every finger is separated, palms facing down. Holding nothing. Full body from the top of the head to the soles of the boots, centered, with margin. Plain light gray background, no text.",
+  "medias": [
+   {
+    "value": "0d29e84d-6f6d-4aca-aa06-3a72b98feb0a",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "3:4"
+ },
+ {
+  "quando": "2026-12-14T23:59:19.664Z",
+  "ferramenta": "generate_image_batch",
+  "index": 4,
+  "job_id": "448c11f8-76e9-4717-a999-e235832e3db9",
+  "prompt": "Redraw the character from image 1 as a front-view character turnaround in a neutral A-pose, in exactly the same flat 2D ink illustration style as image 1 (same thick clean outline, flat colors, blush dots, stubble strokes). Same character: a 55-year-old town mayor, very tall and thin, long neck, long pointed nose, slicked-back gray hair with a sharp side part, small black eyes, red bow tie, dark teal three-piece suit with a gold pocket watch chain on the waistcoat, black shoes. Standing straight facing the viewer, feet about shoulder width apart, both arms straight and angled down about 45 degrees away from the body, symmetrical, hands well away from the coat and the hips. The coat sleeves follow the arms. Hands open and relaxed with the five fingers slightly spread apart so every finger is separated, palms facing down. Holding nothing. Full body from the top of the head to the soles of the shoes, centered, with margin. Plain light gray background, no text.",
+  "medias": [
+   {
+    "value": "8c5e95d4-adac-411e-8c28-61a61cce94ed",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "3:4"
+ },
+ {
+  "quando": "2026-12-14T23:59:19.664Z",
+  "ferramenta": "generate_image_batch",
+  "index": 5,
+  "job_id": "f0ea7499-d97e-4510-a2ad-0537cc556f01",
+  "prompt": "Redraw the character from image 1 as a front-view character turnaround in a neutral A-pose, in exactly the same flat 2D ink illustration style as image 1 (same thick clean outline, flat colors, blush dots, stubble strokes). Same character: a 55-year-old town mayor, very tall and thin, long neck, long pointed nose, slicked-back gray hair with a sharp side part, small black eyes, red bow tie, dark teal three-piece suit with a gold pocket watch chain on the waistcoat, black shoes. Standing straight facing the viewer, feet about shoulder width apart, both arms straight and angled down about 45 degrees away from the body, symmetrical, hands well away from the coat and the hips. The coat sleeves follow the arms. Hands open and relaxed with the five fingers slightly spread apart so every finger is separated, palms facing down. Holding nothing. Full body from the top of the head to the soles of the shoes, centered, with margin. Plain light gray background, no text.",
+  "medias": [
+   {
+    "value": "8c5e95d4-adac-411e-8c28-61a61cce94ed",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "3:4"
+ },
+ {
+  "quando": "2026-12-14T23:59:19.664Z",
+  "ferramenta": "generate_image_batch",
+  "index": 6,
+  "job_id": "f2e99056-7f3d-4b2d-88a8-1d24bfe3f167",
+  "prompt": "Redraw the character from image 1 as a front-view character turnaround in a neutral A-pose, in exactly the same flat 2D ink illustration style as image 1 (same thick clean outline, flat colors, blush dots). Same character: a 45-year-old postwoman, broad shoulders and sturdy wide body, short gray-streaked bob haircut under a navy postal cap, thick eyebrows, light blue short-sleeve uniform shirt, navy trousers, black boots, a coral-orange leather mail bag on a strap across her chest, the bag resting flat against her right hip and not touching the arm. Standing straight facing the viewer, feet about shoulder width apart, both arms straight and angled down about 45 degrees away from the body, symmetrical, hands well away from the body, the bag and the hips, hands open and relaxed with the five fingers slightly spread apart so every finger is separated, palms facing down. Holding nothing in the hands. Full body from the top of the cap to the soles of the boots, centered, with margin. Plain light gray background, no text.",
+  "medias": [
+   {
+    "value": "d35337d7-f86b-4732-a27f-596c155a6944",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "3:4"
+ },
+ {
+  "quando": "2026-12-14T23:59:19.664Z",
+  "ferramenta": "generate_image_batch",
+  "index": 7,
+  "job_id": "f569edc5-4dc9-4947-bcfb-be02fa86c1e9",
+  "prompt": "Redraw the character from image 1 as a front-view character turnaround in a neutral A-pose, in exactly the same flat 2D ink illustration style as image 1 (same thick clean outline, flat colors, blush dots). Same character: a 45-year-old postwoman, broad shoulders and sturdy wide body, short gray-streaked bob haircut under a navy postal cap, thick eyebrows, light blue short-sleeve uniform shirt, navy trousers, black boots, a coral-orange leather mail bag on a strap across her chest, the bag resting flat against her right hip and not touching the arm. Standing straight facing the viewer, feet about shoulder width apart, both arms straight and angled down about 45 degrees away from the body, symmetrical, hands well away from the body, the bag and the hips, hands open and relaxed with the five fingers slightly spread apart so every finger is separated, palms facing down. Holding nothing in the hands. Full body from the top of the cap to the soles of the boots, centered, with margin. Plain light gray background, no text.",
+  "medias": [
+   {
+    "value": "d35337d7-f86b-4732-a27f-596c155a6944",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "3:4"
+ },
+ {
+  "quando": "2026-12-15T00:02:08.060Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:02:12.837Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:02:13.887Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:02:14.888Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:02:15.895Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:06:52.610Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:06:56.539Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:06:57.671Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:07:52.094Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T00:07:53.293Z",
+  "ferramenta": "generate_3d",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T17:04:05.013Z",
+  "ferramenta": "generate_image_batch",
+  "index": 1,
+  "job_id": "27820dbb-c463-433e-81c8-9c622a3be882",
+  "prompt": "Vertical 9:16 frame from a hand-drawn 2D animated short. Image 1 is the character sheet: keep the mail carrier (the heavy woman in the light-blue uniform, navy cap and coral satchel) exactly as designed. Image 2 is ONLY a guide for drawing style (line weight, ink texture, colour, light), never for its content.\n\nScene: a small Brazilian-Portuguese colonial town square in late afternoon. A tall ochre clock tower with a red tiled roof rises in the middle ground; its big white clock face is clearly stopped at 4:17. Cobblestones, a bench, two iron lamp posts, pigeons pecking, colourful two-storey houses with shutters and laundry on balconies, flower pots, a sleeping dog in the shade. In the foreground, the mail carrier walks across the square, glancing up at the clock with suspicion. Low warm sun from the left, long blue-violet shadows.\n\nStyle: hand-inked 2D illustration, bold black outlines with varied line weight, many interior ink lines (stone joints, wood grain, roof tiles, cloth folds), flat cel colour with soft painted texture, coloured shadows, dense set dressing, cinematic depth with foreground, middle ground and background. No text, no letters, no captions, no logos.",
+  "medias": [
+   {
+    "value": "9a9f4bd2-206d-440e-90b0-4e9ad646ae1b",
+    "role": "image_references"
+   },
+   {
+    "value": "1cf727de-7415-4599-9179-171496777205",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:04:05.013Z",
+  "ferramenta": "generate_image_batch",
+  "index": 2,
+  "job_id": "223784df-7947-4b59-9587-22a988c32e75",
+  "prompt": "Vertical 9:16 frame from a hand-drawn 2D animated short. Image 1 is the character: keep this old watchmaker exactly as designed (bald head with white tufts over the ears, brass jeweller's loupe on a strap across the forehead, heavy jowls, rosy cheeks, mustard knitted vest over a cream shirt). Image 2 is ONLY a guide for drawing style (line weight, ink texture, colour, light), never for its content.\n\nScene: medium close-up, three-quarter view, his head and shoulders fill most of the frame. He stands in the town square looking up past the camera at the stopped clock tower, eyebrows raised, mouth slightly open, a mix of worry and stubbornness. Behind him, slightly out of focus, ochre walls with shutters and a red roof edge against a warm sky. Low golden sun from the left, rim light on his ear and head, blue-violet shadow side.\n\nStyle: hand-inked 2D illustration, bold black outlines with varied line weight, many interior ink lines for wrinkles, crow's feet, eyebrow hairs, vest knit and shirt folds, flat cel colour with soft painted texture, coloured shadows, expressive cartoon face with clear readable eyes. No text, no letters, no captions, no logos.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "e5cd99cf-c4b1-4160-ad93-b77816dd847e",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:04:05.013Z",
+  "ferramenta": "generate_image_batch",
+  "index": 3,
+  "job_id": "e299554e-a2f6-403b-bdf6-5b528937e996",
+  "prompt": "Vertical 9:16 frame from a hand-drawn 2D animated short. Image 1 is the character: keep this old watchmaker exactly as designed (bald, white tufts over the ears, brass loupe on the forehead, mustard knitted vest, cream shirt with rolled sleeves). Image 2 is ONLY a guide for drawing style (line weight, ink texture, colour, light), never for its content.\n\nScene: inside the clock tower machine room. Big brass gears, a pendulum, wooden beams, dusty shelves with oil cans and tools, light from the back of the huge translucent clock face casting a warm glow. The watchmaker kneels in the foreground with an open wooden toolbox, he has just opened a small cabinet door in the mechanism and freezes: inside, wedged between two gears, there is a little straw bird nest with three tiny fluffy yellow chicks with open beaks. Over-the-shoulder composition, his face in profile showing surprise softening into tenderness, the nest clearly visible.\n\nStyle: hand-inked 2D illustration, bold black outlines with varied line weight, many interior ink lines (gear teeth, wood grain, straw, fabric folds), flat cel colour with soft painted texture, warm amber light against cool blue-violet shadows, dense set dressing, depth with foreground and background layers. No text, no letters, no captions, no logos.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "1cf727de-7415-4599-9179-171496777205",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:04:05.013Z",
+  "ferramenta": "generate_image_batch",
+  "index": 4,
+  "job_id": "acc3e5c8-9c39-4241-9989-ffecab898e0a",
+  "prompt": "Vertical 9:16 frame from a hand-drawn 2D animated short. Image 1 is the character: keep this little girl exactly as designed (messy dark-brown hair in two short pigtails, big buck teeth, rosy cheeks, cream t-shirt, grey-blue overalls, green rubber boots). Image 2 is ONLY a guide for drawing style (line weight, ink texture, colour, light), never for its content.\n\nScene: night, inside the clock tower. Close-up of the girl, her face fills the upper half of the frame, lit from the front by a small oil lamp she holds, warm orange light on her face. She is crouching and looking down at something just below frame with wide amazed eyes and a held-breath smile, one finger raised to her lips asking for silence. Behind her the huge round clock face seen from the inside, its painted numerals reversed and glowing pale moon-blue, brass gears in silhouette. Deep navy and violet shadows everywhere else.\n\nStyle: hand-inked 2D illustration, bold black outlines with varied line weight, interior ink lines for hair strands, freckles, fabric folds and gear teeth, flat cel colour with soft painted texture, strong warm/cool contrast, expressive readable cartoon face. No text, no letters, no captions, no logos.",
+  "medias": [
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "e5cd99cf-c4b1-4160-ad93-b77816dd847e",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:05:51.719Z",
+  "ferramenta": "generate_image_batch",
+  "index": 11,
+  "job_id": "0492ed33-fb5b-47f6-a3c7-9b5bc32a13d6",
+  "prompt": "Redraw image 1 keeping exactly the same composition, characters, poses, set and clock time, but change the rendering to match the drawing style of image 2 (style only, never its content). Style: flat cel colours with hard-edged shadow shapes and almost no gradients; limited, slightly muted palette (cobalt and periwinkle blue shadows, salmon-pink skin, cream, ochre, brick red); thick confident black ink outlines; many dry-brush ink strokes inside the shapes for stone, wood grain, roof tiles and cloth folds; simple shapes, less tiny clutter; very subtle paper grain. No soft airbrush shading, no bloom, no glow, no lens blur, no painterly gradients, no 3D look. No text, no letters, no captions.",
+  "medias": [
+   {
+    "value": "27820dbb-c463-433e-81c8-9c622a3be882",
+    "role": "image_references"
+   },
+   {
+    "value": "1cf727de-7415-4599-9179-171496777205",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:05:51.719Z",
+  "ferramenta": "generate_image_batch",
+  "index": 12,
+  "job_id": "4f8bd026-830e-4d50-9462-7288941c4c34",
+  "prompt": "Redraw image 1 keeping exactly the same composition, character design, pose, expression and background, but change the rendering to match the drawing style of image 2 (style only, never its content). Style: flat cel colours with hard-edged shadow shapes and almost no gradients; salmon-pink skin with a flat darker-pink shadow shape; wrinkles, eye bags, jowls and eyebrow hairs drawn as many short black ink strokes; simple white eyes with small black pupils; thick confident black outlines; knit texture of the vest drawn with ink strokes; limited slightly muted palette; very subtle paper grain. No soft airbrush shading, no bloom, no glow, no lens blur, no painterly gradients, no 3D look. No text, no letters, no captions.",
+  "medias": [
+   {
+    "value": "223784df-7947-4b59-9587-22a988c32e75",
+    "role": "image_references"
+   },
+   {
+    "value": "e5cd99cf-c4b1-4160-ad93-b77816dd847e",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:05:51.719Z",
+  "ferramenta": "generate_image_batch",
+  "index": 13,
+  "job_id": "375f5913-ac48-4343-95c7-0b46207f8b54",
+  "prompt": "Redraw image 1 keeping exactly the same composition, character, pose, nest with three yellow chicks, toolbox and machine room, but change the rendering to match the drawing style of image 2 (style only, never its content). Style: flat cel colours with hard-edged shadow shapes and almost no gradients; warm amber light shapes against flat cobalt-violet shadow shapes; thick confident black ink outlines; dry-brush ink strokes for wood grain, gear teeth and straw; simpler shapes, less tiny clutter on the shelves; very subtle paper grain. No soft airbrush shading, no bloom, no glow, no lens blur, no painterly gradients, no 3D look. No text, no letters, no captions.",
+  "medias": [
+   {
+    "value": "e299554e-a2f6-403b-bdf6-5b528937e996",
+    "role": "image_references"
+   },
+   {
+    "value": "1cf727de-7415-4599-9179-171496777205",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:05:51.719Z",
+  "ferramenta": "generate_image_batch",
+  "index": 14,
+  "job_id": "a7522c46-3f68-4be0-acb5-71808c6b0336",
+  "prompt": "Redraw image 1 keeping exactly the same composition, character design, pose (finger to lips, holding the oil lamp), the reversed clock face and gears behind her, but change the rendering to match the drawing style of image 2 (style only, never its content). Style: flat cel colours with hard-edged shadow shapes and almost no gradients; the lamp light is a flat warm orange shape on her face, everything else flat navy and violet; simple white eyes with small black pupils; hair strands, freckles and fabric folds drawn with short black ink strokes; thick confident black outlines; very subtle paper grain. No soft airbrush shading, no bloom, no glow, no lens blur, no painterly gradients, no 3D look. No text, no letters, no captions.",
+  "medias": [
+   {
+    "value": "acc3e5c8-9c39-4241-9989-ffecab898e0a",
+    "role": "image_references"
+   },
+   {
+    "value": "e5cd99cf-c4b1-4160-ad93-b77816dd847e",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:07:44.962Z",
+  "ferramenta": "generate_image_batch",
+  "index": 22,
+  "job_id": "983fe523-f689-4827-8088-f7fe33e0d480",
+  "prompt": "Redraw image 1 with the same character, pose, expression and camera angle, but SIMPLIFY it to match the economy of image 2 (style only, never its content). Push in a little closer so his head and shoulders fill the frame. Keep the ink strokes on the face (wrinkles, eye bags, eyebrow hairs, stubble) but make every other area a big calm flat colour: the background becomes two or three large flat shapes (a flat ochre wall, one flat salmon sky shape, one dark shutter shape) with only a few dry-brush strokes, no roof tiles, no chimney detail; the vest is a flat mustard shape with only a few knit strokes; the shirt is flat cream with 3 or 4 fold lines. Large areas of plain flat colour, hard-edged flat shadow shapes, thick black outlines, no gradients, no glow, subtle paper grain. No text, no letters, no captions.",
+  "medias": [
+   {
+    "value": "4f8bd026-830e-4d50-9462-7288941c4c34",
+    "role": "image_references"
+   },
+   {
+    "value": "e5cd99cf-c4b1-4160-ad93-b77816dd847e",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:07:44.962Z",
+  "ferramenta": "generate_image_batch",
+  "index": 21,
+  "job_id": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+  "prompt": "Redraw image 1 with the same square, clock tower stopped at 4:17 and mail carrier, but SIMPLIFY it to match the economy of image 2 (style only, never its content). Fewer objects: remove the flowering tree, the flower pots, the laundry, the hills and the far houses; keep the tower, two house facades, one lamp post, the bench, a few pigeons and the mail carrier. Bigger shapes: walls are large flat colour planes with a few dry-brush strokes, the cobblestones become a flat ground plane with sparse ink marks, the sky is one flat colour with one simple cloud shape. Large areas of plain flat colour, hard-edged flat cobalt shadow shapes, thick black outlines, no gradients, no glow, subtle paper grain. No text, no letters, no captions.",
+  "medias": [
+   {
+    "value": "0492ed33-fb5b-47f6-a3c7-9b5bc32a13d6",
+    "role": "image_references"
+   },
+   {
+    "value": "1cf727de-7415-4599-9179-171496777205",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:09:17.451Z",
+  "ferramenta": "generate_video",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 1,
+  "job_id": "7b2776ec-ca80-4aa2-8589-ac05d0c89b0e",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the character, keep him exactly (bald old watchmaker, white tufts over the ears, brass jeweller's loupe on a strap across the forehead, heavy jowls, white moustache, mustard knitted vest, cream shirt, dark trousers). Image 2: the town square set (ochre clock tower, red tiled roof, white clock face, blue-shuttered houses). Image 3: the drawing style to match exactly.\n\nShot: low-angle medium shot. The old watchmaker stands at the arched wooden door at the base of the ochre clock tower, an old wooden toolbox in his hand, looking up toward the top of the tower with a stubborn frown. The tower rises above him and the low afternoon sun is right behind the tower: warm rim light on his head and shoulders, his front in a flat cool periwinkle shadow, a pale salmon sky.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink-stroke wrinkles only where they matter, large calm areas of plain flat colour, simple uncluttered set with few big shapes, limited palette (cobalt and periwinkle shadows, salmon-pink skin, cream, ochre, mustard, brick red), subtle paper grain, background drawn simpler and slightly softer than the foreground. No airbrush, no bloom, no glow, no 3D look. No text, letters or captions. Keep his face in the upper two thirds of the frame.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 2,
+  "job_id": "b7c510a1-5049-4ceb-a74b-fc12ab76b828",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the character, keep him exactly (bald old watchmaker, white tufts, brass loupe on the forehead, mustard knitted vest, cream shirt). Image 2: the machine room set inside the clock tower (brass gears, wooden beams, the small wooden cabinet built into the mechanism, the huge round clock face seen from inside). Image 3: the drawing style to match exactly.\n\nShot: medium shot from behind. The old watchmaker stands with his back to us at the small open wooden cabinet, both hands inside it; his body hides what is inside. Behind and above him, the huge round clock face seen from inside glows pale gold (backlight from outside), its numerals reversed. His open wooden toolbox sits on the floor boards. Strong backlight: his silhouette edges glow, the room is in flat cobalt-violet shadow.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, dry-brush strokes only on wood grain, large calm areas of plain flat colour, simple uncluttered set with few big shapes, limited palette (cobalt and violet shadows, warm amber light, cream, mustard, brass), subtle paper grain, background simpler and slightly softer than the foreground. No airbrush, no bloom, no glow halos, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 3,
+  "job_id": "b606c305-ef77-4235-aa83-5ca87e450da4",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the mayor, keep him exactly (very tall and thin, long grim face, grey hair, dark green three-piece suit, red bow tie, gold watch chain). Image 2: the mail carrier, keep her exactly (heavy woman, grey hair, navy cap, light-blue short-sleeve uniform shirt, navy trousers, black boots, coral leather satchel). Image 3: the town square set. Image 4: the drawing style to match exactly.\n\nShot: wide shot of the town square in clear afternoon daylight. The ochre clock tower stands in the middle ground, its white clock face clearly stopped at 4:17. The mayor stands at the tower door frowning at his open gold pocket watch. In the foreground the mail carrier runs toward the camera, out of breath, one hand holding her satchel, clearly late. A few pigeons scatter. Long flat cobalt shadows on the cobblestones.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, sparse ink marks on stone, large calm areas of plain flat colour, simple uncluttered set with few big shapes, limited palette (cobalt sky and shadows, ochre, cream, brick red, salmon-pink skin), subtle paper grain, background simpler and slightly softer than the foreground. No airbrush, no bloom, no 3D look. No text, letters or captions except the clock numerals.",
+  "medias": [
+   {
+    "value": "36313a41-8f09-4e6b-8d25-cc0f9706bf17",
+    "role": "image_references"
+   },
+   {
+    "value": "934a298a-528e-4c2b-8e64-33f831946bba",
+    "role": "image_references"
+   },
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 4,
+  "job_id": "0cafe6e4-940d-4289-a211-a415df31d024",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the town square set (the ochre clock tower with red tiled roof and white clock face). Image 2: the drawing style to match exactly.\n\nShot: dramatic low-angle shot looking straight up the ochre clock tower from its base, the tower converging upward, the big white clock face near the top reading 4:17, a small bell arch above it, flat cobalt sky with one simple cloud shape. Afternoon sun from the left: one face of the tower in warm ochre light, the other in flat periwinkle shadow.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, a few dry-brush strokes on the stone, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions except the clock numerals.",
+  "medias": [
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 5,
+  "job_id": "9a7e23ca-c98a-4a08-a740-bbe9a9c35482",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the town square set (the white clock face on the ochre tower). Image 2: the drawing style to match exactly.\n\nShot: close-up of the tower clock face filling most of the vertical frame: white enamel dial, simple bold black numerals 1 to 12, black hands clearly stopped at 4:17 (hour hand just past the 4, minute hand a little past the 3), an ochre stone frame around it with a few cracks, a pigeon sitting on the top edge of the frame. Afternoon light, flat periwinkle shadow on the lower half of the dial.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text or letters other than the clock numerals.",
+  "medias": [
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 6,
+  "job_id": "f8745384-a790-4183-b719-83496f7bd1c8",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the character, keep him exactly (bald old watchmaker, white tufts over the ears, brass loupe on a strap). Image 2: the town square set. Image 3: the drawing style to match exactly.\n\nShot: over-the-shoulder from behind the old watchmaker. The back of his bald head, a white tuft of hair, the loupe strap and his mustard shoulder fill the lower left foreground, large and slightly soft. He looks up at the ochre clock tower high in the background, its white clock face stopped at 4:17, flat cobalt sky. Afternoon sun.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, simple uncluttered set with few big shapes, limited palette, subtle paper grain, background simpler than the foreground. No airbrush, no bloom, no 3D look. No text, letters or captions except the clock numerals.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 7,
+  "job_id": "16f01624-05bd-4bab-b54f-317c30bb5161",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the mayor, keep him exactly (very tall and thin, long grim face, grey hair, dark green three-piece suit, red bow tie). Image 2: the old watchmaker (bald, white tufts, mustard vest). Image 3: the town square set. Image 4: the drawing style to match exactly.\n\nShot: low-angle medium close-up of the mayor, shot over the old watchmaker's shoulder: the watchmaker's bald head and mustard shoulder are a big soft dark shape in the lower right foreground. The mayor leans down toward him, furious, mouth wide open mid-shout, one long arm stretched up pointing at the clock tower behind him (the stopped clock visible high in the background). Afternoon sun, flat cobalt sky.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink-stroke wrinkles on the mayor's face, large calm areas of plain flat colour, limited palette, subtle paper grain, background simpler than the foreground. No airbrush, no bloom, no 3D look. No text, letters or captions. Keep the mayor's face in the upper half of the frame.",
+  "medias": [
+   {
+    "value": "36313a41-8f09-4e6b-8d25-cc0f9706bf17",
+    "role": "image_references"
+   },
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 8,
+  "job_id": "8313835a-d794-4cf6-9a20-6d28c1e8c8fb",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker (bald, white tufts, mustard vest, dark trousers). Image 2: his granddaughter, keep her exactly (messy dark-brown pigtails, grey-blue overalls, cream t-shirt, green rubber boots). Image 3: the town square set. Image 4: the drawing style to match exactly.\n\nShot: from behind, slightly low. The old man and the little girl walk hand in hand away from the camera toward the dark open arched door at the base of the ochre clock tower; he carries his wooden toolbox. Strong backlight from the low sun behind the tower: their two silhouettes are rimmed in warm light, long flat cobalt shadows stretch toward the camera across the cobblestones. The doorway is a deep flat black shape.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, simple uncluttered set with few big shapes, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 9,
+  "job_id": "7d156c37-c163-424a-8264-4c6399753624",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker. Image 2: his granddaughter (pigtails, grey-blue overalls, green boots). Image 3: the machine room set inside the clock tower. Image 4: the drawing style to match exactly.\n\nShot: inside the dark machine room, seen from behind. The old man and the little girl stand still side by side, small in the lower middle of the frame, two black silhouettes against the enormous round clock face seen from inside, which fills the upper frame and glows pale gold, its numerals reversed, the hands at 4:17 from behind. Brass gears in dark silhouette at the edges. Everything else flat deep violet.\n\nSTYLE: flat cel colours with hard-edged shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, limited palette (deep violet, pale gold, brass), subtle paper grain. No airbrush, no bloom, no glow halos, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 10,
+  "job_id": "6befc07c-f803-4097-95bc-58310fb0159b",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker, keep him exactly. Image 2: his granddaughter, keep her exactly. Image 3: the machine room set. Image 4: the drawing style to match exactly.\n\nShot: medium close-up inside the machine room. The old watchmaker has turned his head toward his granddaughter and holds his index finger against his lips (shh), eyes wide and serious, eyebrows up. The back of the little girl's head with her messy pigtails is a big soft shape in the lower left foreground. Warm side light from the window on his face, the rest in flat cobalt-violet shadow, a brass gear behind him.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink-stroke wrinkles on his face, five clear fingers on the hand, large calm areas of plain flat colour, limited palette, subtle paper grain, background simpler than the foreground. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 11,
+  "job_id": "4b0caf20-c61f-4508-a41b-2dfc4c84eb89",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker, keep him exactly. Image 2: his granddaughter, keep her exactly. Image 3: the machine room set with the small wooden cabinet. Image 4: the drawing style to match exactly.\n\nShot: the camera is INSIDE the small dark cabinet looking out. A big brass gear edge is a soft dark shape in the lower foreground. The little wooden cabinet door is half open, and through the opening the two faces peek in side by side, the old man's big face and the girl's small face just below it, both curious and holding their breath. Warm window light on their faces, everything inside the cabinet in flat deep violet.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink-stroke wrinkles on his face, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:28:15.330Z",
+  "ferramenta": "generate_image_batch",
+  "index": 12,
+  "job_id": "258ae36f-6898-4964-9780-19982022c296",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the machine room set with the bird nest wedged between brass gears and the three yellow chicks. Image 2: the drawing style to match exactly.\n\nShot: close-up of a small round straw bird nest wedged between two big brass gears at the back of the wooden cabinet. Inside, three tiny round fluffy yellow chicks with orange beaks and black dot eyes huddle together, beaks closed; the smallest one is in front. A single shaft of warm window light falls across the nest; around it everything is flat deep violet shadow.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink strokes for the straw and the gear teeth, large calm areas of plain flat colour, limited palette (violet, warm amber, chick yellow, brass), subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 13,
+  "job_id": "5710f263-f6a6-49f3-9da7-a19ebceedf94",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the machine room set (brass gears inside the small wooden cabinet). Image 2: the drawing style to match exactly.\n\nShot: extreme close, the camera skims just above the top teeth of two huge brass gears inside the dark cabinet, gear teeth large and soft in the foreground, looking toward a dark gap at the back of the cabinet where a thin shaft of warm window light falls on some straw. Deep flat violet everywhere else.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink strokes on gear teeth and wood, large calm areas of plain flat colour, limited palette (violet, brass, warm amber), subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 14,
+  "job_id": "d91ec6f3-0bca-4845-91ff-8a2c1024b8d5",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the granddaughter, keep her exactly (messy dark-brown pigtails, big buck teeth, rosy cheeks, cream t-shirt, grey-blue overalls). Image 2: the machine room set. Image 3: the drawing style to match exactly.\n\nShot: close-up of the little girl seen from inside the cabinet, her face filling the upper half of the frame as she leans forward toward the camera, eyes wide with delight, buck-toothed smile, both hands holding the edge of the cabinet opening. Warm window light on her face, the cabinet frame around her in flat violet shadow.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink strokes for hair strands and freckles, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 15,
+  "job_id": "c062ef25-e3cf-430f-bf08-be46b640911d",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker (his hand and mustard sleeve). Image 2: the granddaughter (pigtails). Image 3: the machine room set with the straw nest between gears and three yellow chicks. Image 4: the drawing style to match exactly.\n\nShot: over the little girl's shoulder (her pigtail and cheek a big soft shape in the left foreground). In the middle ground, the straw nest between two brass gears with three small fluffy yellow chicks; the old man's big index finger gently points at the chicks one by one, counting. Warm window light on the nest, flat violet shadow around.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink strokes for straw and gear teeth, clear five-finger hand, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 16,
+  "job_id": "027bd21d-f5d7-4824-89d3-5479a1ce68b4",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the machine room set with the straw nest between brass gears. Image 2: the drawing style to match exactly.\n\nShot: close-up of the straw nest wedged between two brass gears. Inside, three young birds a few days older than hatchlings: bigger, round, fluffy yellow, with tiny stubby wings and orange beaks, the smallest one in front. Cool early-morning light: a pale blue-white shaft of window light across the nest, everything else flat periwinkle and violet.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink strokes for straw and gear teeth, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 17,
+  "job_id": "a7117cd5-3230-454f-a4cf-248fb0f10f48",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker. Image 2: the granddaughter. Image 3: the machine room set with the open wooden cabinet and the nest. Image 4: the drawing style to match exactly.\n\nShot: low angle from the cabinet shelf. In the foreground, at the very edge of the open cabinet shelf, stands the smallest young bird: almost fledged, yellow with small grey-brown wing feathers, looking down at the drop below. The straw nest with the two other birds is just behind it. In the soft background, the faces of the old man and the girl watching, holding their breath. Clear morning light from the window.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, background simpler and softer than the foreground, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 18,
+  "job_id": "c134e4bf-304d-4d31-b032-1225e8ef4c94",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the granddaughter, keep her exactly. Image 2: the machine room set. Image 3: the drawing style to match exactly.\n\nShot: medium close-up of the little girl in the machine room, morning window light on her face. She shouts with joy, mouth wide open, eyes squeezed half shut, both small fists raised above her shoulders, pigtails flying. A brass gear and wooden beams behind her in flat cobalt shadow.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink strokes for hair strands and freckles, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions. Keep her face in the upper half of the frame.",
+  "medias": [
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 19,
+  "job_id": "9b295183-1f6d-4e26-8486-db1048af14e1",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the machine room set (wooden cabinet, gears, window). Image 2: the drawing style to match exactly.\n\nShot: mid-air in the machine room. A small young yellow bird with little grey-brown wing feathers tumbles in the air just below the edge of the wooden cabinet shelf, wings starting to open, beak open. Below and behind it, the bright square window of the tower: a big flat pale-blue morning sky shape. The wooden floor far below.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 20,
+  "job_id": "da582894-0230-4d03-ab30-4839bbbe28a4",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker (his big hand, hairy forearm, rolled cream sleeve). Image 2: the machine room set. Image 3: the drawing style to match exactly.\n\nShot: close-up of the old man's big hand gripping the wooden handle of a brass winding crank in the clock mechanism, about to turn it; brass gears and a ratchet wheel around it. Warm morning window light across the hand, the rest in flat cobalt shadow.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink strokes for knuckle wrinkles and arm hair, clear five-finger hand, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "375f5913-ac48-4343-95c7-0b46207f8b54",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 21,
+  "job_id": "03fdeb59-f6fd-4bd1-b4e4-55aa714bc8d8",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the town square set (white clock face on the ochre tower). Image 2: the drawing style to match exactly.\n\nShot: the tower clock face from outside, filling most of the frame, bold black numerals, the hands now reading 4:20, moving again. A small young yellow bird with little grey-brown wings flies past right in front of the dial, wings spread. Clear morning sky, flat periwinkle shadow on the lower part of the dial.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text or letters other than the clock numerals.",
+  "medias": [
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 22,
+  "job_id": "fd66021a-fa9c-4855-bbcb-3cea76ad9df8",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker. Image 2: the granddaughter. Image 3: the town square set. Image 4: the drawing style to match exactly.\n\nShot: golden dusk, from behind. The backs of the old man's bald head and the girl's pigtailed head are big dark shapes in the lower foreground, side by side, both looking up at the ochre clock tower in the distance, silhouetted against a glowing orange and salmon dusk sky. Warm rim light on the edges of their heads and ears.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, limited palette (orange, salmon, deep violet silhouettes), subtle paper grain, background simpler and slightly softer than the foreground. No airbrush, no bloom, no 3D look. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 23,
+  "job_id": "a26b8856-7432-41f3-b368-65ccc193181f",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the old watchmaker, keep him exactly. Image 2: the granddaughter, keep her exactly. Image 3: the town square set. Image 4: the drawing style to match exactly.\n\nShot: low angle from below, golden dusk. The faces of the old man and the little girl side by side looking up, quietly proud, gentle small smiles; the old man's loupe catches the light. Behind them a glowing orange-salmon sky and the top of the clock tower. Warm orange rim light on their faces, the shadow side flat violet.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, ink-stroke wrinkles on his face, freckles on hers, large calm areas of plain flat colour, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions. Keep both faces in the upper two thirds of the frame.",
+  "medias": [
+   {
+    "value": "7d7ea4c4-b5ef-401a-8c12-a883ee1eecf9",
+    "role": "image_references"
+   },
+   {
+    "value": "6385e486-a8b3-4e3e-a188-44a2e31434f7",
+    "role": "image_references"
+   },
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:29:10.704Z",
+  "ferramenta": "generate_image_batch",
+  "index": 24,
+  "job_id": "b1d50714-8c24-4652-8243-e33a89fe51fc",
+  "prompt": "Keyframe for a vertical hand-drawn animated short. Image 1: the cast sheet (the old watchmaker, the girl, the tall mayor, the mail carrier), keep them exactly. Image 2: the town square set. Image 3: the drawing style to match exactly.\n\nShot: wide shot of the whole town square at golden dusk. Small figures of townspeople stand on the cobblestones looking up at the ochre clock tower: the tall mayor, the mail carrier, the old watchmaker and the girl, a few neighbours at windows. The clock works again. A small yellow bird circles near the top of the tower. Long flat violet shadows, orange and salmon sky, lamp posts just lit.\n\nSTYLE: flat cel colours with hard-edged flat shadow shapes and no gradients, thick confident black ink outlines, large calm areas of plain flat colour, simple uncluttered set with few big shapes, limited palette, subtle paper grain. No airbrush, no bloom, no 3D look. No text, letters or captions except the clock numerals.",
+  "medias": [
+   {
+    "value": "9a9f4bd2-206d-440e-90b0-4e9ad646ae1b",
+    "role": "image_references"
+   },
+   {
+    "value": "e698819f-dca7-4409-8f3a-104b4d6659a4",
+    "role": "image_references"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 1,
+  "job_id": "e03a1fb0-663b-4f18-881e-8d449c05cbd9",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; the character keeps his exact design. No text, no captions, no new characters.\n\nCamera: starts on the old watchmaker, then one smooth continuous crane up and tilt up along the ochre tower wall until the stopped clock face at the top fills the upper frame, then keeps drifting slowly upward. Action: he lifts his chin to look up at the clock, sets his jaw stubbornly and takes one step toward the tower door.",
+  "medias": [
+   {
+    "value": "7b2776ec-ca80-4aa2-8589-ac05d0c89b0e",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 2,
+  "job_id": "3f90f434-dbec-41ab-ad62-0197ed47e83c",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; the character keeps his exact design. No text, no captions, no new characters.\n\nCamera: a slow continuous arc to the right around the old watchmaker, revealing his face in three-quarter profile, then a push toward the small cabinet door. Action: his hands fiddle inside the cabinet, he pauses, lowers his hands, lets out a quiet breath and closes the little wooden cabinet door with one hand, without repairing anything. The inside of the cabinet is never shown.",
+  "medias": [
+   {
+    "value": "b7c510a1-5049-4ceb-a74b-fc12ab76b828",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 3,
+  "job_id": "38edfaa4-450d-494d-83ae-c7fd37a7b974",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; characters keep their exact design. No text, no captions, no new characters. The tower clock stays stopped at 4:17.\n\nCamera: a steady push-in while the mail carrier runs straight toward the camera and passes close by the left edge of frame, then the camera pans right and pushes toward the mayor at the tower door. Action: the mail carrier runs puffing, holding her satchel, pigeons flutter away; the mayor taps his gold pocket watch, frowns and looks up at the stopped tower clock.",
+  "medias": [
+   {
+    "value": "b606c305-ef77-4235-aa83-5ca87e450da4",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 5,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 4,
+  "job_id": "eaa39d76-f69e-41be-90a4-a31ba96924df",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image, ends exactly on the end image, and keeps the same flat drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; the character keeps his exact design. No text, no captions.\n\nCamera: one continuous orbit of about 150 degrees around the old watchmaker, from behind his shoulder to his face seen from below, smooth and steady. Action: he keeps looking up at the stopped clock tower, worried and stubborn; the light warms toward the end.",
+  "medias": [
+   {
+    "value": "f8745384-a790-4183-b719-83496f7bd1c8",
+    "role": "start_image"
+   },
+   {
+    "value": "983fe523-f689-4827-8088-f7fe33e0d480",
+    "role": "end_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 5,
+  "job_id": "52500baf-4d84-4dde-bfcd-8b9ff9fb5df8",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; characters keep their exact design. No text, no captions, no new characters.\n\nCamera: low angle, a quick push-in toward the mayor on his shout, then a small settle and slow drift. Action: the mayor shouts angrily down at the old watchmaker, his mouth clearly forming the words of a short sentence, and jabs his long index finger up toward the tower clock twice; the watchmaker's bald head and shoulder in the foreground stay still.",
+  "medias": [
+   {
+    "value": "16f01624-05bd-4bab-b54f-317c30bb5161",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 6,
+  "job_id": "a41340ae-e821-49dd-af7b-90b30a9144f0",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image, ends exactly on the end image, and keeps the same flat drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; characters keep their exact design. No text, no captions.\n\nCamera: follows right behind the old man and the little girl as they walk hand in hand into the dark doorway of the tower, flies through the black doorway into darkness, and comes out inside the dark machine room where the two stand still in silhouette against the huge glowing clock face. Action: they walk calmly; the girl swings his hand a little.",
+  "medias": [
+   {
+    "value": "8313835a-d794-4cf6-9a20-6d28c1e8c8fb",
+    "role": "start_image"
+   },
+   {
+    "value": "7d156c37-c163-424a-8264-4c6399753624",
+    "role": "end_image"
+   }
+  ],
+  "duracao": 5,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 7,
+  "job_id": "496a458e-76ef-4436-b9d0-7861226179f5",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; characters keep their exact design. No text, no captions, no new characters.\n\nCamera: from inside the cabinet, a slow continuous push toward the two faces. Action: the little wooden cabinet door swings a bit wider open with a creak; the old man and the girl lean in slowly, eyes widening in wonder, holding their breath; the girl's mouth opens in a small silent oh.",
+  "medias": [
+   {
+    "value": "4b0caf20-c61f-4508-a41b-2dfc4c84eb89",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 8,
+  "job_id": "a3ee6b9e-2293-4f4d-b8f3-3f580b8c9fea",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image, ends exactly on the end image, and keeps the same flat drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing. No text, no captions.\n\nCamera: glides fast and low over the top of the big still brass gears toward the back of the cabinet, then brakes softly and lands on the straw nest with the three tiny yellow chicks. Action: the gears do not move; at the very end the three chicks open their beaks wide, chirping.",
+  "medias": [
+   {
+    "value": "5710f263-f6a6-49f3-9da7-a19ebceedf94",
+    "role": "start_image"
+   },
+   {
+    "value": "258ae36f-6898-4964-9780-19982022c296",
+    "role": "end_image"
+   }
+  ],
+  "duracao": 5,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 9,
+  "job_id": "c6039748-267d-46dc-b07f-ab1f496eac74",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image, ends exactly on the end image, and keeps the same flat drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; characters keep their exact design. No text, no captions.\n\nCamera: starts on the little girl's delighted face, then arcs around behind her shoulder to look at the nest. Action: the girl leans in and grins; the chicks chirp; the old man's big index finger points at each chick in turn, counting one, two, three.",
+  "medias": [
+   {
+    "value": "d91ec6f3-0bca-4845-91ff-8a2c1024b8d5",
+    "role": "start_image"
+   },
+   {
+    "value": "c062ef25-e3cf-430f-bf08-be46b640911d",
+    "role": "end_image"
+   }
+  ],
+  "duracao": 5,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 10,
+  "job_id": "81acefba-bd73-4fff-b6bc-3cb553d9444f",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; characters keep their exact design. No text, no captions, no new characters.\n\nCamera: slow lateral tracking along the shelf toward its edge. Action: the smallest young bird hops three times toward the very edge of the shelf, wobbles, flaps its little wings once and peers down at the drop; behind it the old man and the girl hold their breath, the girl presses her hands to her mouth.",
+  "medias": [
+   {
+    "value": "a7117cd5-3230-454f-a4cf-248fb0f10f48",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 11,
+  "job_id": "19213a78-e84c-44db-a71d-3f51e239d163",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing. No text, no captions, no new characters.\n\nCamera: tilts down following the falling bird, then swings up and rushes toward the bright window. Action: the young bird tumbles down, then flaps hard, stops falling, rises, and flies out through the bright square window into the open blue sky.",
+  "medias": [
+   {
+    "value": "9b295183-1f6d-4e26-8486-db1048af14e1",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 5,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:29.354Z",
+  "ferramenta": "generate_video_batch",
+  "index": 12,
+  "job_id": "8488b053-31fb-4e8b-ae3f-d178d49be7c9",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; the hand keeps five fingers. No text, no captions.\n\nCamera: slow push-in on the hand, then a quick tilt up to the big gears. Action: the big hand turns the brass winding crank around twice, the ratchet clicks, and the brass gears start turning, slowly at first and then steadily.",
+  "medias": [
+   {
+    "value": "da582894-0230-4d03-ab30-4839bbbe28a4",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:51.193Z",
+  "ferramenta": "generate_video_batch",
+  "index": 13,
+  "job_id": "1994929e-4b14-4ee8-9b7c-2ebb7108eadf",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing. No text, no captions.\n\nCamera: a slow pull-back away from the clock face, steady and continuous. Action: the small young bird flies across in front of the dial from left to right and out of frame; the minute hand ticks forward three times, the clock is working again; the bell above sways slightly.",
+  "medias": [
+   {
+    "value": "03fdeb59-f6fd-4bd1-b4e4-55aa714bc8d8",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:51.193Z",
+  "ferramenta": "generate_video_batch",
+  "index": 14,
+  "job_id": "a253c97b-13bc-475d-b5c3-0a57702f7746",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image, ends exactly on the end image, and keeps the same flat drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; characters keep their exact design. No text, no captions.\n\nCamera: one continuous orbit of about 160 degrees, from behind the two heads around to their faces seen from below, golden dusk light. Action: the old man and the little girl look up at the working tower clock; small proud smiles appear on their faces.",
+  "medias": [
+   {
+    "value": "fd66021a-fa9c-4855-bbcb-3cea76ad9df8",
+    "role": "start_image"
+   },
+   {
+    "value": "a26b8856-7432-41f3-b368-65ccc193181f",
+    "role": "end_image"
+   }
+  ],
+  "duracao": 5,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:51.193Z",
+  "ferramenta": "generate_video_batch",
+  "index": 15,
+  "job_id": "989107ec-766e-4457-8ffc-4054a08a6af5",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and keeps its exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays stable, no morphing; characters keep their exact design. No text, no captions, no new characters.\n\nCamera: a slow continuous pull-back and slight rise, revealing more of the square at golden dusk. Action: the townspeople stand still looking up at the tower; the small yellow bird circles once around the top of the tower and flies off into the orange sky; a lamp post flickers on.",
+  "medias": [
+   {
+    "value": "b1d50714-8c24-4652-8243-e33a89fe51fc",
+    "role": "start_image"
+   }
+  ],
+  "duracao": 5,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:56.344Z",
+  "ferramenta": "generate_image_batch",
+  "index": 25,
+  "job_id": "456db5f2-4480-420a-9764-82f8396d61b8",
+  "prompt": "Redraw image 1 with exactly the same framing, nest, gears and drawing style (flat cel colours, hard-edged shadow shapes, thick black ink outlines, subtle paper grain), only changing two things: the three young birds are a week older, bigger, with short grey-brown pin feathers starting on their wings and a few tufts of yellow fluff left; and the light is warm late afternoon, a golden-orange shaft across the nest instead of the cool blue one, shadows flat violet. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "027bd21d-f5d7-4824-89d3-5479a1ce68b4",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:32:56.344Z",
+  "ferramenta": "generate_image_batch",
+  "index": 26,
+  "job_id": "c8ae4b74-0c00-4c3a-b3e1-216c4185fa11",
+  "prompt": "Redraw image 1 with exactly the same framing, nest, gears and drawing style (flat cel colours, hard-edged shadow shapes, thick black ink outlines, subtle paper grain), only changing two things: the three young birds are two weeks older, almost fledged, sleeker, yellow with grey-brown wing feathers, sleeping huddled together, eyes closed; and it is night: everything deep flat navy and violet, lit only by a warm orange oil-lamp glow from the side on the nest. No text, letters or captions.",
+  "medias": [
+   {
+    "value": "027bd21d-f5d7-4824-89d3-5479a1ce68b4",
+    "role": "image_references"
+   }
+  ],
+  "duracao": null,
+  "resolucao": "2k",
+  "aspecto": "9:16"
+ },
+ {
+  "quando": "2026-12-15T17:36:51.104Z",
+  "ferramenta": "generate_video",
+  "index": null,
+  "job_id": null,
+  "prompt": null,
+  "medias": null,
+  "duracao": null,
+  "resolucao": null,
+  "aspecto": null
+ },
+ {
+  "quando": "2026-12-15T18:05:36.709Z",
+  "ferramenta": "generate_video_batch",
+  "index": 34,
+  "job_id": "3ba4246c-dbde-40c0-bd50-df051cb10ff0",
+  "prompt": "Hand-drawn 2D animation. The clip opens exactly on the start image and ends exactly on the end image, keeping the exact drawing style the whole time: flat cel colours, hard-edged flat shadow shapes, thick black ink outlines, subtle paper grain. Never 3D, no soft shading or gradients; line work stays crisp and stable. No text, no captions, no new characters.\n\nCamera: static, a barely perceptible push-in. Action: the young birds in the nest are lively the whole time — they chirp with beaks opening and closing, ruffle their feathers, flap their little wings and shuffle around; days pass, so they gradually grow bigger and the light in the clockwork room slowly shifts toward the warmer evening light of the end image.",
+  "medias": [
+   {
+    "value": "456db5f2-4480-420a-9764-82f8396d61b8",
+    "role": "start_image"
+   },
+   {
+    "value": "c8ae4b74-0c00-4c3a-b3e1-216c4185fa11",
+    "role": "end_image"
+   }
+  ],
+  "duracao": 4,
+  "resolucao": "720p",
+  "aspecto": "9:16"
+ }
+]

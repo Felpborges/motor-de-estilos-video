@@ -1,0 +1,394 @@
+{
+ "fps": 25,
+ "duracao": 15.0,
+ "tema": "EXEMPLO: abertura de 15 s sobre a ASML (tema nosso, imagens Wikimedia Commons com crédito em creditos.json). Feito antes da calibração 1:1; serve de exemplo de roteiro preenchido.",
+ "acabamento": {},
+ "planos": [
+  {
+   "id": "p01",
+   "tipo": "preto",
+   "de": 0.0,
+   "ate": 0.08
+  },
+  {
+   "id": "p02",
+   "tipo": "barras_tv",
+   "de": 0.08,
+   "ate": 0.44
+  },
+  {
+   "id": "p03",
+   "tipo": "arquivo",
+   "de": 0.44,
+   "ate": 3.05,
+   "zoomPorQuadro": 1.0003,
+   "desvioYPorQuadro": -0.0008,
+   "legendas": [
+    {
+     "de": 0,
+     "ate": 0.96,
+     "texto": "Levanta a mão aí!"
+    },
+    {
+     "de": 0.96,
+     "ate": 9,
+     "texto": "Quem já ouviu falar da ASML?"
+    }
+   ],
+   "seq": {
+    "pasta": "/assets/arq_palco_hd",
+    "n": 72
+   },
+   "credito": "Dev Jadiya · Wikimedia Commons|CC BY-SA 4.0",
+   "acabamento": {
+    "saturacao": 1.45,
+    "vinheta": 0.75,
+    "teto": 0.6,
+    "gama": 1.35,
+    "tinta": [
+     1.08,
+     0.9,
+     0.97
+    ]
+   }
+  },
+  {
+   "id": "p04",
+   "tipo": "arquivo",
+   "de": 3.05,
+   "ate": 5.44,
+   "zoomPorQuadro": 1.0017,
+   "logoSelo": "/assets/logo_asml.png",
+   "selos": [
+    {
+     "t": 0.16,
+     "x": 0.68,
+     "y": 0.62,
+     "tam": 0.15,
+     "sai": 1.75
+    },
+    {
+     "t": 0.56,
+     "x": 0.31,
+     "y": 0.67,
+     "tam": 0.17,
+     "sai": 1.75
+    }
+   ],
+   "seq": {
+    "pasta": "/assets/arquivo_video",
+    "n": 66
+   },
+   "credito": "Jan Ainali · Wikimedia Commons|CC BY-SA 4.0",
+   "acabamento": {
+    "saturacao": 1.35,
+    "gama": 1.05,
+    "teto": 0.82,
+    "tinta": [
+     1.0,
+     0.84,
+     1.2
+    ],
+    "vinheta": 0.6
+   }
+  },
+  {
+   "id": "p05",
+   "tipo": "moldura_fogo",
+   "de": 5.44,
+   "ate": 7.68,
+   "fotos": [
+    {
+     "img": "/assets/sede_asml_letreiro.jpg",
+     "de": 0.0,
+     "ate": 0.56,
+     "foco": [
+      0.75,
+      0.3
+     ],
+     "moldura": [
+      0.68,
+      0.815
+     ]
+    },
+    {
+     "img": "/assets/wafer_close.jpg",
+     "de": 0.56,
+     "ate": 1.12,
+     "moldura": [
+      0.7,
+      0.815
+     ]
+    },
+    {
+     "img": "/assets/sala_limpa.jpg",
+     "de": 1.12,
+     "ate": 1.68,
+     "foco": [
+      0.45,
+      0.5
+     ],
+     "moldura": [
+      0.61,
+      1.05
+     ],
+     "centro": [
+      0.49,
+      0.5
+     ],
+     "giro": -0.4
+    },
+    {
+     "img": "/assets/bandeiras_eua_china.png",
+     "de": 1.68,
+     "ate": 3.0,
+     "moldura": [
+      0.74,
+      0.815
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "tipo": "google_home",
+   "de": 7.68,
+   "ate": 9.0,
+   "dur": 1.08,
+   "zoomTotal": 1.24,
+   "logo": "/assets/logo_google.png",
+   "atraso": 0.24,
+   "maoEntra": 0.7,
+   "maoChega": 1.0
+  },
+  {
+   "id": "p07",
+   "tipo": "busca_digitando",
+   "de": 9.0,
+   "ate": 10.56,
+   "logo": "/assets/logo_google.png",
+   "texto": "Quem manda nos chips do planeta"
+  },
+  {
+   "id": "p08",
+   "tipo": "resultados",
+   "de": 10.56,
+   "ate": 12.2,
+   "perguntas": [
+    "Quem fabrica as máquinas que fazem os chips?",
+    "Qual empresa domina os semicondutores?",
+    "Quais são as maiores fabricantes de chips do mundo?",
+    "Por que é tão difícil fabricar um chip?"
+   ],
+   "resultados": [
+    {
+     "url": "https://pt.wikipedia.org › wiki › Semicondutor",
+     "titulo": "Semicondutor – Wikipédia, a enciclopédia livre",
+     "resumo": [
+      "Os **semicondutores** estão em quase todo aparelho eletrônico moderno: de",
+      "celulares e carros aos **data centers** de inteligência artificial ..."
+     ]
+    },
+    {
+     "url": "https://en.wikipedia.org › wiki › Nvidia",
+     "titulo": "Nvidia – Wikipedia",
+     "resumo": [
+      "American technology company best known for its **graphics processors**,",
+      "the chips now used to train most **artificial intelligence** models ..."
+     ]
+    },
+    {
+     "url": "https://en.wikipedia.org › wiki › Semiconductor_industry",
+     "titulo": "Semiconductor industry – Wikipedia",
+     "resumo": [
+      "Companies that **design** and **manufacture** chips, from memory makers",
+      "to foundries such as **TSMC** and **Samsung** ..."
+     ]
+    },
+    {
+     "url": "https://pt.wikipedia.org › wiki › Litografia",
+     "titulo": "Fotolitografia – Wikipédia, a enciclopédia livre",
+     "resumo": [
+      "Processo que usa **luz** para gravar os circuitos de um chip numa",
+      "lâmina de **silício**, camada por camada ..."
+     ]
+    },
+    {
+     "url": "https://en.wikipedia.org › wiki › Extreme_ultraviolet_lithography",
+     "titulo": "Extreme ultraviolet lithography – Wikipedia",
+     "resumo": [
+      "Lithography technology using **13.5 nm** extreme ultraviolet light,",
+      "used to make the most advanced **chips** ..."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "tipo": "plexo_logos",
+   "de": 12.2,
+   "ate": 15.0,
+   "logos": [
+    {
+     "nome": "Nvidia",
+     "img": "/assets/logo_nvidia_olho.png",
+     "t": 0.16,
+     "altura": 7.4
+    },
+    {
+     "nome": "Intel",
+     "img": "/assets/logo_intel.png",
+     "t": 0.68,
+     "altura": 5.0,
+     "branco": true
+    },
+    {
+     "nome": "Samsung",
+     "img": "/assets/logo_samsung.png",
+     "t": 1.2,
+     "altura": 4.4
+    }
+   ],
+   "logoY": 0.39,
+   "tarjaY": 0.555
+  }
+ ],
+ "transicoes": [
+  {
+   "tipo": "queima",
+   "t": 5.44,
+   "antes": 0.08,
+   "depois": 0.16
+  },
+  {
+   "tipo": "glitch",
+   "t": 7.68,
+   "antes": 0.24,
+   "depois": 0.24
+  },
+  {
+   "tipo": "lente",
+   "t": 12.2,
+   "antes": 0.04,
+   "depois": 0.04
+  }
+ ],
+ "voz": [
+  {
+   "arquivo": "som/voz_a1.wav",
+   "em": 0.44,
+   "arquivo_de_tv": true
+  },
+  {
+   "arquivo": "som/voz_a2.wav",
+   "em": 1.3,
+   "arquivo_de_tv": true
+  },
+  {
+   "arquivo": "som/voz_b.wav",
+   "em": 6.04
+  }
+ ],
+ "som": [
+  {
+   "tipo": "chiado_tv",
+   "t": 0.08,
+   "dur": 0.36
+  },
+  {
+   "tipo": "plateia",
+   "arquivo": "assets/som_plateia.wav",
+   "t": 4.2,
+   "ganho": 1.4,
+   "leito": [
+    2.5,
+    0.15
+   ]
+  },
+  {
+   "tipo": "pop",
+   "t": 3.21,
+   "ganho": 0.35
+  },
+  {
+   "tipo": "pop",
+   "t": 3.61,
+   "ganho": 0.315
+  },
+  {
+   "tipo": "whoosh",
+   "t": 5.44,
+   "dur": 0.5
+  },
+  {
+   "tipo": "impacto",
+   "t": 5.48,
+   "ganho": 0.63
+  },
+  {
+   "tipo": "foto",
+   "t": 6.0
+  },
+  {
+   "tipo": "foto",
+   "t": 6.56
+  },
+  {
+   "tipo": "foto",
+   "t": 7.12
+  },
+  {
+   "tipo": "glitch",
+   "t": 7.44,
+   "dur": 0.48
+  },
+  {
+   "tipo": "impacto",
+   "t": 7.92,
+   "ganho": 0.45
+  },
+  {
+   "tipo": "teclado",
+   "t": 9.04,
+   "n": 30,
+   "passo": 0.026
+  },
+  {
+   "tipo": "whoosh",
+   "t": 10.56,
+   "dur": 0.4
+  },
+  {
+   "tipo": "whoosh",
+   "t": 12.2,
+   "dur": 0.5,
+   "pan": -0.3,
+   "ganho": 0.25
+  },
+  {
+   "tipo": "impacto",
+   "t": 12.56,
+   "ganho": 0.2
+  },
+  {
+   "tipo": "pop",
+   "t": 12.36,
+   "ganho": 0.7
+  },
+  {
+   "tipo": "pop",
+   "t": 12.88,
+   "ganho": 0.7
+  },
+  {
+   "tipo": "pop",
+   "t": 13.4,
+   "ganho": 0.7
+  },
+  {
+   "tipo": "brilho",
+   "t": 5.4,
+   "dur": 0.35
+  }
+ ]
+}

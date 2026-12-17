@@ -1,0 +1,40 @@
+{
+ "fps": 30.000154242438263,
+ "frames": 1945,
+ "cortes": [
+  0,
+  92
+ ],
+ "planos": [
+  {
+   "plano": 1,
+   "f_ini": 0,
+   "f_fim": 91,
+   "frames": 92,
+   "t_ini": 0.0,
+   "dur_s": 3.067,
+   "zoom_acumulado": 1.8277,
+   "pan_x_total": -1.2588,
+   "pan_y_total": 0.6724,
+   "luma": 0.456,
+   "saturacao": 0.315,
+   "calor": 8.64,
+   "mov_medio": 0.03975
+  },
+  {
+   "plano": 2,
+   "f_ini": 92,
+   "f_fim": 1944,
+   "frames": 1853,
+   "t_ini": 3.067,
+   "dur_s": 61.766,
+   "zoom_acumulado": 1.1125,
+   "pan_x_total": -2.149,
+   "pan_y_total": 0.1991,
+   "luma": 0.432,
+   "saturacao": 0.411,
+   "calor": 1.26,
+   "mov_medio": 0.0355
+  }
+ ]
+}

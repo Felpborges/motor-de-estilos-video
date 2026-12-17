@@ -1,0 +1,434 @@
+{
+ "correlacao_E_D": 0.9959,
+ "lateral_menos_centro_db": -26.9,
+ "cama_continua_pct_quadros": 96.2,
+ "cama_andamento_bpm": 161.5,
+ "cama_tom_estimado": "A menor",
+ "cama_tom_confianca": 0.81,
+ "cama_centroide_hz": 1125,
+ "cama_nivel_em_8_fatias_db": [
+  -45.2,
+  -44.0,
+  -47.4,
+  -47.1,
+  -47.1,
+  -44.0,
+  -44.4,
+  -48.6
+ ],
+ "subgrave_em_8_fatias_db": [
+  24.7,
+  20.9,
+  21.4,
+  23.2,
+  25.2,
+  28.8,
+  22.3,
+  30.2
+ ],
+ "voz": {
+  "f0_mediana_hz": 190.5,
+  "f0_p10": 136.5,
+  "f0_p90": 285.4,
+  "variacao_semitons_p10_p90": 12.8
+ },
+ "transicoes": 16,
+ "transicoes_com_efeito(+6dB no lateral)": 6,
+ "eventos_lateral": [
+  {
+   "frame": 72,
+   "t": 2.4,
+   "excesso_db": 11.6,
+   "dur_quadros": 5,
+   "centroide_hz": 2887,
+   "sub_grave_db_sobre_mediana": 1.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 78,
+   "t": 2.6,
+   "excesso_db": 12.3,
+   "dur_quadros": 4,
+   "centroide_hz": 2065,
+   "sub_grave_db_sobre_mediana": -2.8,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 138,
+   "t": 4.6,
+   "excesso_db": 9.7,
+   "dur_quadros": 6,
+   "centroide_hz": 3213,
+   "sub_grave_db_sobre_mediana": -12.5,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 147,
+   "t": 4.9,
+   "excesso_db": 16.2,
+   "dur_quadros": 1,
+   "centroide_hz": 3684,
+   "sub_grave_db_sobre_mediana": 15.1,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 207,
+   "t": 6.9,
+   "excesso_db": 18.6,
+   "dur_quadros": 1,
+   "centroide_hz": 8200,
+   "sub_grave_db_sobre_mediana": 1.9,
+   "na_transicao": "",
+   "palavras_perto": "sit down"
+  },
+  {
+   "frame": 235,
+   "t": 7.83,
+   "excesso_db": 13.8,
+   "dur_quadros": 1,
+   "centroide_hz": 2651,
+   "sub_grave_db_sobre_mediana": 5.1,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 254,
+   "t": 8.47,
+   "excesso_db": 12.4,
+   "dur_quadros": 5,
+   "centroide_hz": 4410,
+   "sub_grave_db_sobre_mediana": -14.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 283,
+   "t": 9.43,
+   "excesso_db": 8.8,
+   "dur_quadros": 15,
+   "centroide_hz": 2338,
+   "sub_grave_db_sobre_mediana": -1.6,
+   "na_transicao": "",
+   "palavras_perto": "in each hand."
+  },
+  {
+   "frame": 486,
+   "t": 16.2,
+   "excesso_db": 18.2,
+   "dur_quadros": 3,
+   "centroide_hz": 5692,
+   "sub_grave_db_sobre_mediana": 1.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 493,
+   "t": 16.43,
+   "excesso_db": 8.9,
+   "dur_quadros": 16,
+   "centroide_hz": 2436,
+   "sub_grave_db_sobre_mediana": -8.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 523,
+   "t": 17.43,
+   "excesso_db": 9.2,
+   "dur_quadros": 15,
+   "centroide_hz": 1803,
+   "sub_grave_db_sobre_mediana": 7.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 625,
+   "t": 20.83,
+   "excesso_db": 8.1,
+   "dur_quadros": 13,
+   "centroide_hz": 1349,
+   "sub_grave_db_sobre_mediana": -0.5,
+   "na_transicao": "viagem",
+   "palavras_perto": "But Thomas"
+  },
+  {
+   "frame": 651,
+   "t": 21.7,
+   "excesso_db": 16.1,
+   "dur_quadros": 3,
+   "centroide_hz": 4385,
+   "sub_grave_db_sobre_mediana": -13.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 670,
+   "t": 22.33,
+   "excesso_db": 8.7,
+   "dur_quadros": 8,
+   "centroide_hz": 2404,
+   "sub_grave_db_sobre_mediana": -16.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 695,
+   "t": 23.17,
+   "excesso_db": 8.1,
+   "dur_quadros": 15,
+   "centroide_hz": 2646,
+   "sub_grave_db_sobre_mediana": 2.6,
+   "na_transicao": "",
+   "palavras_perto": "purpose. That's because"
+  },
+  {
+   "frame": 703,
+   "t": 23.43,
+   "excesso_db": 8.9,
+   "dur_quadros": 7,
+   "centroide_hz": 2869,
+   "sub_grave_db_sobre_mediana": -4.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 876,
+   "t": 29.2,
+   "excesso_db": 11.0,
+   "dur_quadros": 2,
+   "centroide_hz": 5958,
+   "sub_grave_db_sobre_mediana": 5.1,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 912,
+   "t": 30.4,
+   "excesso_db": 19.6,
+   "dur_quadros": 1,
+   "centroide_hz": 2644,
+   "sub_grave_db_sobre_mediana": -0.5,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1017,
+   "t": 33.9,
+   "excesso_db": 11.9,
+   "dur_quadros": 5,
+   "centroide_hz": 3359,
+   "sub_grave_db_sobre_mediana": 0.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  }
+ ],
+ "eventos_subgrave": [
+  {
+   "frame": 4,
+   "t": 0.13,
+   "excesso_db": 27.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 28,
+   "t": 0.93,
+   "excesso_db": 33.1,
+   "na_transicao": "",
+   "palavras_perto": "asleep holding"
+  },
+  {
+   "frame": 42,
+   "t": 1.4,
+   "excesso_db": 20.3,
+   "na_transicao": "",
+   "palavras_perto": "holding two steel"
+  },
+  {
+   "frame": 94,
+   "t": 3.13,
+   "excesso_db": 12.5,
+   "na_transicao": "viagem",
+   "palavras_perto": "might wake up a"
+  },
+  {
+   "frame": 147,
+   "t": 4.9,
+   "excesso_db": 16.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 171,
+   "t": 5.7,
+   "excesso_db": 12.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 210,
+   "t": 7.0,
+   "excesso_db": 18.6,
+   "na_transicao": "",
+   "palavras_perto": "sit down right"
+  },
+  {
+   "frame": 225,
+   "t": 7.5,
+   "excesso_db": 14.4,
+   "na_transicao": "",
+   "palavras_perto": "right above them,"
+  },
+  {
+   "frame": 235,
+   "t": 7.83,
+   "excesso_db": 14.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 388,
+   "t": 12.93,
+   "excesso_db": 20.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 416,
+   "t": 13.87,
+   "excesso_db": 14.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 437,
+   "t": 14.57,
+   "excesso_db": 14.5,
+   "na_transicao": "",
+   "palavras_perto": "asleep, your"
+  },
+  {
+   "frame": 469,
+   "t": 15.63,
+   "excesso_db": 12.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 478,
+   "t": 15.93,
+   "excesso_db": 16.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 508,
+   "t": 16.93,
+   "excesso_db": 14.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original],"
+  },
+  {
+   "frame": 606,
+   "t": 20.2,
+   "excesso_db": 14.3,
+   "na_transicao": "",
+   "palavras_perto": "worst nap ever."
+  },
+  {
+   "frame": 678,
+   "t": 22.6,
+   "excesso_db": 14.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 712,
+   "t": 23.73,
+   "excesso_db": 22.4,
+   "na_transicao": "viagem",
+   "palavras_perto": "because right"
+  },
+  {
+   "frame": 756,
+   "t": 25.2,
+   "excesso_db": 14.0,
+   "na_transicao": "",
+   "palavras_perto": "sleep, your brain hits"
+  },
+  {
+   "frame": 815,
+   "t": 27.17,
+   "excesso_db": 26.1,
+   "na_transicao": "viagem",
+   "palavras_perto": "state"
+  },
+  {
+   "frame": 835,
+   "t": 27.83,
+   "excesso_db": 20.1,
+   "na_transicao": "",
+   "palavras_perto": "where it"
+  },
+  {
+   "frame": 863,
+   "t": 28.77,
+   "excesso_db": 12.1,
+   "na_transicao": "chicote",
+   "palavras_perto": "starts connecting"
+  },
+  {
+   "frame": 881,
+   "t": 29.37,
+   "excesso_db": 12.7,
+   "na_transicao": "",
+   "palavras_perto": "ideas it"
+  },
+  {
+   "frame": 915,
+   "t": 30.5,
+   "excesso_db": 12.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 970,
+   "t": 32.33,
+   "excesso_db": 19.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1023,
+   "t": 34.1,
+   "excesso_db": 13.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1035,
+   "t": 34.5,
+   "excesso_db": 14.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1057,
+   "t": 35.23,
+   "excesso_db": 28.1,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1139,
+   "t": 37.97,
+   "excesso_db": 12.8,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  }
+ ]
+}

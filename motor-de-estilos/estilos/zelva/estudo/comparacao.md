@@ -1,0 +1,110 @@
+# Cruzamento das referências
+
+Referências: z0-TeyquR714aM, z1-J7AQB3W_VWY, z2-RJj3416ss34, z3-4dQZZ1sYVwY, z4-4pz5ogZprEo
+
+REGRA = quase não varia entre os vídeos (vira número fixo). FAIXA = varia pouco (vira faixa). VARIÁVEL = escolha de cada história.
+
+| medida | z0-TeyquR714aM | z1-J7AQB3W_VWY | z2-RJj3416ss34 | z3-4dQZZ1sYVwY | z4-4pz5ogZprEo | mín | máx | mediana | variação | classe |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cadencia.quadros_repetidos_frac | 0.0056 | 0.0128 | 0.0517 | 0.003 | 0.0117 | 0.003 | 0.0517 | 0.0117 | 416 % | **REGRA** |
+| camera.fases.deriva.frac_tempo | 0.289 | 0.333 | 0.25 | 0.316 | 0.329 | 0.25 | 0.333 | 0.316 | 26 % | **FAIXA** |
+| camera.fases.deriva.n | 75 | 72 | 56 | 60 | 60 | 56 | 75 | 60 | 32 % | **FAIXA** |
+| camera.fases.deriva.p25 | 3.5 | 3.75 | 3.75 | 3.75 | 4.75 | 3.5 | 4.75 | 3.75 | 33 % | **FAIXA** |
+| camera.fases.deriva.p75 | 14.5 | 11 | 16 | 10 | 15.8 | 10 | 16 | 14.5 | 41 % | **FAIXA** |
+| camera.fases.deriva.quadros_mediana | 7 | 5.5 | 8 | 6 | 8 | 5.5 | 8 | 7 | 36 % | **FAIXA** |
+| camera.fases.move.frac_tempo | 0.481 | 0.428 | 0.452 | 0.459 | 0.485 | 0.428 | 0.485 | 0.459 | 12 % | **REGRA** |
+| camera.fases.move.n | 98 | 77 | 93 | 65 | 68 | 65 | 98 | 77 | 43 % | **FAIXA** |
+| camera.fases.move.p25 | 4 | 4 | 4 | 5 | 5 | 4 | 5 | 4 | 25 % | **REGRA** |
+| camera.fases.move.p75 | 16 | 14 | 16 | 16 | 18.2 | 14 | 18.2 | 16 | 27 % | **FAIXA** |
+| camera.fases.move.quadros_mediana | 7 | 6 | 7 | 7 | 10 | 6 | 10 | 7 | 57 % | **FAIXA** |
+| camera.fases.segura.frac_tempo | 0.154 | 0.139 | 0.221 | 0.148 | 0.125 | 0.125 | 0.221 | 0.148 | 65 % | **VARIÁVEL** |
+| camera.fases.segura.n | 49 | 44 | 42 | 42 | 33 | 33 | 49 | 42 | 38 % | **FAIXA** |
+| camera.fases.segura.p25 | 4 | 3.75 | 3 | 4 | 4 | 3 | 4 | 4 | 25 % | **REGRA** |
+| camera.fases.segura.p75 | 8 | 8 | 18.8 | 8.75 | 7 | 7 | 18.8 | 8 | 147 % | **VARIÁVEL** |
+| camera.fases.segura.quadros_mediana | 5 | 5.5 | 7.5 | 5 | 5 | 5 | 7.5 | 5 | 50 % | **FAIXA** |
+| camera.frac_tempo_deriva_1a4px | 0.345 | 0.395 | 0.297 | 0.368 | 0.369 | 0.297 | 0.395 | 0.368 | 27 % | **FAIXA** |
+| camera.frac_tempo_movendo_>4px | 0.445 | 0.408 | 0.422 | 0.434 | 0.454 | 0.408 | 0.454 | 0.434 | 11 % | **REGRA** |
+| camera.frac_tempo_parada_<1px | 0.21 | 0.196 | 0.281 | 0.198 | 0.178 | 0.178 | 0.281 | 0.198 | 52 % | **FAIXA** |
+| camera.move_pico_em_mediana | 0.5 | 0.335 | 0.5 | 0.415 | 0.435 | 0.335 | 0.5 | 0.435 | 38 % | **FAIXA** |
+| camera.move_pico_vel_mediana | 54.1 | 74.4 | 86.5 | 50.7 | 76.8 | 50.7 | 86.5 | 74.4 | 48 % | **FAIXA** |
+| camera.residuo_local_mediana_px | 7.95 | 4.89 | 6.71 | 7.17 | 5.16 | 4.89 | 7.95 | 6.71 | 46 % | **FAIXA** |
+| camera.vel_px_q_1080.p10 | 0.596 | 0.581 | 0.143 | 0.619 | 0.654 | 0.143 | 0.654 | 0.596 | 86 % | **VARIÁVEL** |
+| camera.vel_px_q_1080.p50 | 3.13 | 2.7 | 2.93 | 3.03 | 3.17 | 2.7 | 3.17 | 3.03 | 16 % | **REGRA** |
+| camera.vel_px_q_1080.p90 | 43.2 | 43.1 | 69.9 | 42.7 | 52 | 42.7 | 69.9 | 43.2 | 63 % | **VARIÁVEL** |
+| camera.vel_px_q_1080.p99 | 148 | 165 | 166 | 109 | 143 | 109 | 166 | 148 | 38 % | **FAIXA** |
+| fala.duracao_s | 106 | 90.6 | 100 | 85.4 | 87.1 | 85.4 | 106 | 90.6 | 22 % | **REGRA** |
+| fala.entre_frases_mediana_s | 0.34 | 0.38 | 0.41 | 0.36 | 0.36 | 0.34 | 0.41 | 0.36 | 19 % | **REGRA** |
+| fala.entre_frases_p90_s | 0.44 | 0.77 | 0.696 | 0.562 | 0.584 | 0.44 | 0.77 | 0.584 | 57 % | **FAIXA** |
+| fala.palavras | 288 | 239 | 259 | 234 | 225 | 225 | 288 | 239 | 26 % | **FAIXA** |
+| fala.palavras_por_frase_mediana | 6 | 9 | 7 | 7 | 7 | 6 | 9 | 7 | 43 % | **FAIXA** |
+| fala.pps_total | 2.73 | 2.64 | 2.59 | 2.74 | 2.58 | 2.58 | 2.74 | 2.64 | 6 % | **REGRA** |
+| fala.primeira_palavra_s | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 % | **REGRA** |
+| fala.ultima_palavra_fim_s | 105 | 90.1 | 99.3 | 84.8 | 87.1 | 84.8 | 105 | 90.1 | 23 % | **REGRA** |
+| fontes.bateria_na_grade_frac | 0.23 | 0.32 | 0.257 | 0.214 | 0.236 | 0.214 | 0.32 | 0.236 | 45 % | **FAIXA** |
+| fontes.centroide_musica_hz | 1.66e+03 | 1.41e+03 | 1.08e+03 | 1.26e+03 | 1.79e+03 | 1.08e+03 | 1.79e+03 | 1.41e+03 | 51 % | **FAIXA** |
+| fontes.ducking_db | 1.7 | 2 | 1.1 | 2.5 | 3.3 | 1.1 | 3.3 | 2 | 110 % | **VARIÁVEL** |
+| fontes.efeitos_fortes_n | 47 | 50 | 90 | 61 | 35 | 35 | 90 | 50 | 110 % | **VARIÁVEL** |
+| fontes.efeitos_fortes_pico_menos_voz_p50 | -0.4 | -5.7 | -7.8 | -5.2 | -5.7 | -7.8 | -0.4 | -5.7 | 130 % | **VARIÁVEL** |
+| fontes.efeitos_fortes_por_min | 26.1 | 32.6 | 54 | 41.6 | 23.9 | 23.9 | 54 | 32.6 | 92 % | **VARIÁVEL** |
+| fontes.efeitos_fortes_sob_fala_frac | 0.872 | 0.8 | 0.778 | 0.836 | 0.714 | 0.714 | 0.872 | 0.8 | 20 % | **REGRA** |
+| fontes.musica_p90_menos_p10_db | 6.8 | 8.1 | 6.8 | 8.2 | 9.9 | 6.8 | 9.9 | 8.1 | 38 % | **FAIXA** |
+| fontes.voz_menos_musica_sob_fala_db | 20.1 | 19.6 | 16.4 | 15.1 | 20.4 | 15.1 | 20.4 | 19.6 | 27 % | **FAIXA** |
+| grade.calor.p10 | -0.082 | -0.253 | -0.13 | -0.162 | -0.062 | -0.253 | -0.062 | -0.13 | 147 % | **VARIÁVEL** |
+| grade.calor.p50 | 0.046 | -0.067 | 0.05 | -0.04 | 0.13 | -0.067 | 0.13 | 0.046 | 428 % | **VARIÁVEL** |
+| grade.calor.p90 | 0.204 | 0.369 | 0.285 | 0.075 | 0.269 | 0.075 | 0.369 | 0.269 | 109 % | **VARIÁVEL** |
+| grade.contraste.p10 | 0.151 | 0.134 | 0.154 | 0.132 | 0.143 | 0.132 | 0.154 | 0.143 | 15 % | **REGRA** |
+| grade.contraste.p50 | 0.204 | 0.165 | 0.194 | 0.192 | 0.211 | 0.165 | 0.211 | 0.194 | 24 % | **REGRA** |
+| grade.contraste.p90 | 0.251 | 0.206 | 0.246 | 0.235 | 0.25 | 0.206 | 0.251 | 0.246 | 18 % | **REGRA** |
+| grade.luz.p10 | 0.24 | 0.344 | 0.402 | 0.307 | 0.247 | 0.24 | 0.402 | 0.307 | 53 % | **FAIXA** |
+| grade.luz.p50 | 0.413 | 0.447 | 0.523 | 0.397 | 0.514 | 0.397 | 0.523 | 0.447 | 28 % | **FAIXA** |
+| grade.luz.p90 | 0.549 | 0.591 | 0.628 | 0.51 | 0.602 | 0.51 | 0.628 | 0.591 | 20 % | **REGRA** |
+| grade.p5.p10 | 0.004 | 0.074 | 0.043 | 0.012 | 0.055 | 0.004 | 0.074 | 0.043 | 163 % | **REGRA** |
+| grade.p5.p50 | 0.071 | 0.18 | 0.122 | 0.102 | 0.122 | 0.071 | 0.18 | 0.122 | 89 % | **VARIÁVEL** |
+| grade.p5.p90 | 0.204 | 0.29 | 0.313 | 0.196 | 0.259 | 0.196 | 0.313 | 0.259 | 45 % | **FAIXA** |
+| grade.p95.p10 | 0.554 | 0.592 | 0.706 | 0.561 | 0.51 | 0.51 | 0.706 | 0.561 | 35 % | **FAIXA** |
+| grade.p95.p50 | 0.737 | 0.686 | 0.772 | 0.706 | 0.784 | 0.686 | 0.784 | 0.737 | 13 % | **REGRA** |
+| grade.p95.p90 | 0.839 | 0.816 | 0.851 | 0.831 | 0.878 | 0.816 | 0.878 | 0.839 | 7 % | **REGRA** |
+| grade.sat.p10 | 0.365 | 0.41 | 0.386 | 0.395 | 0.353 | 0.353 | 0.41 | 0.386 | 15 % | **REGRA** |
+| grade.sat.p50 | 0.466 | 0.565 | 0.459 | 0.475 | 0.404 | 0.404 | 0.565 | 0.466 | 35 % | **FAIXA** |
+| grade.sat.p90 | 0.597 | 0.701 | 0.553 | 0.571 | 0.478 | 0.478 | 0.701 | 0.571 | 39 % | **FAIXA** |
+| grao.espacial_dp_niveis | 0.04 | 0.04 | 0.04 | 0.095 | 0.04 | 0.04 | 0.095 | 0.04 | 138 % | **REGRA** |
+| legenda.altura_px_mediana | 60 | 71.5 | 71 | 56 | 60 | 56 | 71.5 | 60 | 26 % | **FAIXA** |
+| legenda.buraco_entre_cartelas_mediana_s | 0.125 | 0.125 | 0.125 | 0.083 | 0.083 | 0.083 | 0.125 | 0.125 | 34 % | **REGRA** |
+| legenda.buracos_zero_frac | 0.044 | 0.011 | 0 | 0 | 0.034 | 0 | 0.044 | 0.011 | 400 % | **REGRA** |
+| legenda.cartelas | 136 | 94 | 96 | 89 | 88 | 88 | 136 | 94 | 51 % | **FAIXA** |
+| legenda.centro_x_mediana | 0.499 | 0.499 | 0.499 | 0.499 | 0.499 | 0.499 | 0.499 | 0.499 | 0 % | **REGRA** |
+| legenda.centro_y_mediana | 0.801 | 0.787 | 0.828 | 0.803 | 0.804 | 0.787 | 0.828 | 0.803 | 5 % | **REGRA** |
+| legenda.chars_max | 21 | 19 | 23 | 20 | 22 | 19 | 23 | 21 | 19 % | **REGRA** |
+| legenda.chars_mediana | 10 | 12 | 13 | 13 | 11 | 10 | 13 | 12 | 25 % | **REGRA** |
+| legenda.contorno_mediana[0] | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 % | **REGRA** |
+| legenda.contorno_mediana[1] | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 % | **REGRA** |
+| legenda.contorno_mediana[2] | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 % | **REGRA** |
+| legenda.cor_mediana[0] | 218 | 214 | 215 | 222 | 219 | 214 | 222 | 218 | 4 % | **REGRA** |
+| legenda.cor_mediana[1] | 166 | 181 | 174 | 179 | 171 | 166 | 181 | 174 | 9 % | **REGRA** |
+| legenda.cor_mediana[2] | 0 | 0 | 17 | 1 | 0 | 0 | 17 | 0 | 900 % | **VARIÁVEL** |
+| legenda.dur_mediana_s | 0.625 | 0.792 | 0.833 | 0.876 | 0.792 | 0.625 | 0.876 | 0.792 | 32 % | **FAIXA** |
+| legenda.entra_menos_palavra_mediana_s | 0.0025 | 0.046 | -0.007 | -0.054 | -0.045 | -0.054 | 0.046 | -0.007 | 1429 % | **VARIÁVEL** |
+| legenda.quadros_com_legenda_frac | 0.854 | 0.839 | 0.827 | 0.902 | 0.856 | 0.827 | 0.902 | 0.854 | 9 % | **REGRA** |
+| montagem.corte_menos_inicio_de_palavra_mediana_s | -0.043 | 0.037 | 0.042 | 0.006 | -0.0085 | -0.043 | 0.042 | 0.006 | 1417 % | **VARIÁVEL** |
+| montagem.eventos.corte | 14 | 24 | 17 | 18 | 15 | 14 | 24 | 17 | 59 % | **FAIXA** |
+| montagem.eventos.montagem | 27 | 39 | 28 | 11 | 17 | 11 | 39 | 27 | 104 % | **VARIÁVEL** |
+| montagem.tomada_max_s | 17.1 | 6.92 | 15.1 | 14.1 | 9.67 | 6.92 | 17.1 | 14.1 | 72 % | **VARIÁVEL** |
+| montagem.tomada_mediana_s | 1.98 | 1.13 | 1.73 | 1.81 | 1.83 | 1.13 | 1.98 | 1.81 | 47 % | **FAIXA** |
+| montagem.tomadas | 42 | 64 | 46 | 30 | 33 | 30 | 64 | 42 | 81 % | **VARIÁVEL** |
+| montagem.tomadas_acima_4s_frac_tempo | 0.53 | 0.181 | 0.432 | 0.538 | 0.617 | 0.181 | 0.617 | 0.53 | 82 % | **VARIÁVEL** |
+| som.correlacao_ED | 0.994 | 0.986 | 0.988 | 0.984 | 0.991 | 0.984 | 0.994 | 0.988 | 1 % | **REGRA** |
+| som.lra | 3.5 | 4.3 | 3.3 | 4 | 3.9 | 3.3 | 4.3 | 3.9 | 26 % | **FAIXA** |
+| som.lufs | -17.3 | -15.5 | -15.7 | -17.2 | -16.7 | -17.3 | -15.5 | -16.7 | 10 % | **REGRA** |
+| som.meio_nas_pausas_db | -24.5 | -21.3 | -22.1 | -24.3 | -25 | -25 | -21.3 | -24.3 | 15 % | **REGRA** |
+| som.pico_dbtp | -0.97 | -0.89 | 0.04 | -0.63 | -1.41 | -1.41 | 0.04 | -0.89 | 163 % | **VARIÁVEL** |
+| som.voz_db | -19.4 | -17.7 | -18.3 | -19.2 | -18.7 | -19.4 | -17.7 | -18.7 | 9 % | **REGRA** |
+| traco.cobertura_mediana_pct | 2.86 | 2.54 | 4.08 | 4.67 | 2.57 | 2.54 | 4.67 | 2.86 | 74 % | **VARIÁVEL** |
+| traco.cor_mediana_rgb[0] | 18 | 19 | 24 | 7 | 34 | 7 | 34 | 19 | 142 % | **VARIÁVEL** |
+| traco.cor_mediana_rgb[1] | 11 | 30 | 27 | 3 | 24 | 3 | 30 | 24 | 112 % | **VARIÁVEL** |
+| traco.cor_mediana_rgb[2] | 10 | 20 | 21 | 10 | 18 | 10 | 21 | 18 | 61 % | **VARIÁVEL** |
+| traco.largura_mediana_px1080 | 3.6 | 3 | 5 | 4 | 5 | 3 | 5 | 4 | 50 % | **FAIXA** |
+| traco.por_tomada_p25_p75[0] | 2.8 | 2.2 | 4 | 3.1 | 3.6 | 2.2 | 4 | 3.1 | 58 % | **FAIXA** |
+| traco.por_tomada_p25_p75[1] | 5 | 3.6 | 6 | 4.39 | 6 | 3.6 | 6 | 5 | 48 % | **FAIXA** |
+| vinheta_cantos_sobre_centro_media | 0.888 | 0.903 | 1.05 | 1.01 | 0.94 | 0.888 | 1.05 | 0.94 | 17 % | **REGRA** |
+
+Total: {'REGRA': 38, 'FAIXA': 38, 'VARIÁVEL': 24}

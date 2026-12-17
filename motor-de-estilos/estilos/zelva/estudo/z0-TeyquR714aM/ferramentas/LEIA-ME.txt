@@ -1,0 +1,2 @@
+Cópia das ferramentas que produziram os números de analise/zelva (sincronizada em 15/12/2026).
+A versão de referência é skill/conto-em-tinta/kit/ferramentas/: mude lá e sincronize aqui.

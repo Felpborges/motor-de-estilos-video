@@ -1,0 +1,509 @@
+{
+ "correlacao_E_D": 0.9979,
+ "lateral_menos_centro_db": -29.7,
+ "cama_continua_pct_quadros": 95.6,
+ "cama_andamento_bpm": 69.8,
+ "cama_tom_estimado": "D menor",
+ "cama_tom_confianca": 0.92,
+ "cama_centroide_hz": 908,
+ "cama_nivel_em_8_fatias_db": [
+  -48.5,
+  -47.0,
+  -45.5,
+  -46.7,
+  -45.6,
+  -45.4,
+  -48.2,
+  -47.5
+ ],
+ "subgrave_em_8_fatias_db": [
+  29.9,
+  26.2,
+  27.0,
+  27.0,
+  28.1,
+  26.4,
+  27.0,
+  31.5
+ ],
+ "voz": {
+  "f0_mediana_hz": 189.4,
+  "f0_p10": 128.4,
+  "f0_p90": 271.0,
+  "variacao_semitons_p10_p90": 12.9
+ },
+ "transicoes": 33,
+ "transicoes_com_efeito(+6dB no lateral)": 15,
+ "eventos_lateral": [
+  {
+   "frame": 4,
+   "t": 0.13,
+   "excesso_db": 9.4,
+   "dur_quadros": 8,
+   "centroide_hz": 1115,
+   "sub_grave_db_sobre_mediana": 8.7,
+   "na_transicao": "viagem",
+   "palavras_perto": "It's"
+  },
+  {
+   "frame": 64,
+   "t": 2.13,
+   "excesso_db": 9.8,
+   "dur_quadros": 6,
+   "centroide_hz": 1221,
+   "sub_grave_db_sobre_mediana": 5.4,
+   "na_transicao": "chicote",
+   "palavras_perto": "Japan, but"
+  },
+  {
+   "frame": 73,
+   "t": 2.43,
+   "excesso_db": 8.2,
+   "dur_quadros": 6,
+   "centroide_hz": 1538,
+   "sub_grave_db_sobre_mediana": 9.7,
+   "na_transicao": "chicote",
+   "palavras_perto": "but companies"
+  },
+  {
+   "frame": 100,
+   "t": 3.33,
+   "excesso_db": 10.6,
+   "dur_quadros": 5,
+   "centroide_hz": 4252,
+   "sub_grave_db_sobre_mediana": -7.5,
+   "na_transicao": "",
+   "palavras_perto": "found something"
+  },
+  {
+   "frame": 264,
+   "t": 8.8,
+   "excesso_db": 24.4,
+   "dur_quadros": 1,
+   "centroide_hz": 1561,
+   "sub_grave_db_sobre_mediana": 3.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 333,
+   "t": 11.1,
+   "excesso_db": 12.6,
+   "dur_quadros": 1,
+   "centroide_hz": 10181,
+   "sub_grave_db_sobre_mediana": 8.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original],"
+  },
+  {
+   "frame": 494,
+   "t": 16.47,
+   "excesso_db": 15.9,
+   "dur_quadros": 3,
+   "centroide_hz": 1211,
+   "sub_grave_db_sobre_mediana": 6.5,
+   "na_transicao": "chicote",
+   "palavras_perto": "Just sit here until"
+  },
+  {
+   "frame": 560,
+   "t": 18.67,
+   "excesso_db": 8.0,
+   "dur_quadros": 9,
+   "centroide_hz": 1779,
+   "sub_grave_db_sobre_mediana": 4.5,
+   "na_transicao": "",
+   "palavras_perto": "wait, I'm getting"
+  },
+  {
+   "frame": 595,
+   "t": 19.83,
+   "excesso_db": 10.3,
+   "dur_quadros": 8,
+   "centroide_hz": 764,
+   "sub_grave_db_sobre_mediana": 2.4,
+   "na_transicao": "",
+   "palavras_perto": "for this? At"
+  },
+  {
+   "frame": 694,
+   "t": 23.13,
+   "excesso_db": 9.7,
+   "dur_quadros": 13,
+   "centroide_hz": 2798,
+   "sub_grave_db_sobre_mediana": 4.5,
+   "na_transicao": "",
+   "palavras_perto": "start staring"
+  },
+  {
+   "frame": 701,
+   "t": 23.37,
+   "excesso_db": 13.5,
+   "dur_quadros": 1,
+   "centroide_hz": 3050,
+   "sub_grave_db_sobre_mediana": 4.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 949,
+   "t": 31.63,
+   "excesso_db": 10.0,
+   "dur_quadros": 1,
+   "centroide_hz": 8581,
+   "sub_grave_db_sobre_mediana": 1.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1001,
+   "t": 33.37,
+   "excesso_db": 8.3,
+   "dur_quadros": 14,
+   "centroide_hz": 846,
+   "sub_grave_db_sobre_mediana": -4.7,
+   "na_transicao": "fusao",
+   "palavras_perto": "Still,"
+  },
+  {
+   "frame": 1040,
+   "t": 34.67,
+   "excesso_db": 8.7,
+   "dur_quadros": 222,
+   "centroide_hz": 1274,
+   "sub_grave_db_sobre_mediana": -0.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1093,
+   "t": 36.43,
+   "excesso_db": 13.5,
+   "dur_quadros": 4,
+   "centroide_hz": 3479,
+   "sub_grave_db_sobre_mediana": 17.1,
+   "na_transicao": "fusao",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1370,
+   "t": 45.67,
+   "excesso_db": 11.5,
+   "dur_quadros": 1,
+   "centroide_hz": 6181,
+   "sub_grave_db_sobre_mediana": -11.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  }
+ ],
+ "eventos_subgrave": [
+  {
+   "frame": 14,
+   "t": 0.47,
+   "excesso_db": 15.5,
+   "na_transicao": "",
+   "palavras_perto": "It's impossible"
+  },
+  {
+   "frame": 40,
+   "t": 1.33,
+   "excesso_db": 14.1,
+   "na_transicao": "chicote",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 52,
+   "t": 1.73,
+   "excesso_db": 16.0,
+   "na_transicao": "viagem",
+   "palavras_perto": "fired in Japan,"
+  },
+  {
+   "frame": 141,
+   "t": 4.7,
+   "excesso_db": 14.2,
+   "na_transicao": "fusao",
+   "palavras_perto": "Imagine your"
+  },
+  {
+   "frame": 245,
+   "t": 8.17,
+   "excesso_db": 16.0,
+   "na_transicao": "chicote",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 300,
+   "t": 10.0,
+   "excesso_db": 14.6,
+   "na_transicao": "",
+   "palavras_perto": "a ticking clock"
+  },
+  {
+   "frame": 487,
+   "t": 16.23,
+   "excesso_db": 14.4,
+   "na_transicao": "chicote",
+   "palavras_perto": "Just sit here"
+  },
+  {
+   "frame": 495,
+   "t": 16.5,
+   "excesso_db": 17.6,
+   "na_transicao": "",
+   "palavras_perto": "Just sit here until"
+  },
+  {
+   "frame": 522,
+   "t": 17.4,
+   "excesso_db": 16.6,
+   "na_transicao": "fusao",
+   "palavras_perto": "six. And you're"
+  },
+  {
+   "frame": 566,
+   "t": 18.87,
+   "excesso_db": 13.3,
+   "na_transicao": "",
+   "palavras_perto": "I'm getting paid"
+  },
+  {
+   "frame": 627,
+   "t": 20.9,
+   "excesso_db": 18.0,
+   "na_transicao": "",
+   "palavras_perto": "it's paradise."
+  },
+  {
+   "frame": 660,
+   "t": 22.0,
+   "excesso_db": 15.7,
+   "na_transicao": "",
+   "palavras_perto": "Then your"
+  },
+  {
+   "frame": 671,
+   "t": 22.37,
+   "excesso_db": 18.6,
+   "na_transicao": "",
+   "palavras_perto": "your co -workers"
+  },
+  {
+   "frame": 695,
+   "t": 23.17,
+   "excesso_db": 19.8,
+   "na_transicao": "",
+   "palavras_perto": "start staring"
+  },
+  {
+   "frame": 721,
+   "t": 24.03,
+   "excesso_db": 12.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 729,
+   "t": 24.3,
+   "excesso_db": 15.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "walk past. The"
+  },
+  {
+   "frame": 762,
+   "t": 25.4,
+   "excesso_db": 14.6,
+   "na_transicao": "chicote",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 835,
+   "t": 27.83,
+   "excesso_db": 14.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 844,
+   "t": 28.13,
+   "excesso_db": 18.5,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 869,
+   "t": 28.97,
+   "excesso_db": 12.5,
+   "na_transicao": "fusao",
+   "palavras_perto": "Every Friday,"
+  },
+  {
+   "frame": 900,
+   "t": 30.0,
+   "excesso_db": 12.7,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 937,
+   "t": 31.23,
+   "excesso_db": 17.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 972,
+   "t": 32.4,
+   "excesso_db": 15.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1008,
+   "t": 33.6,
+   "excesso_db": 12.0,
+   "na_transicao": "fusao",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1041,
+   "t": 34.7,
+   "excesso_db": 12.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1071,
+   "t": 35.7,
+   "excesso_db": 18.8,
+   "na_transicao": "",
+   "palavras_perto": "three years"
+  },
+  {
+   "frame": 1173,
+   "t": 39.1,
+   "excesso_db": 13.8,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1214,
+   "t": 40.47,
+   "excesso_db": 20.6,
+   "na_transicao": "",
+   "palavras_perto": "fine. You"
+  },
+  {
+   "frame": 1225,
+   "t": 40.83,
+   "excesso_db": 12.1,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1249,
+   "t": 41.63,
+   "excesso_db": 13.8,
+   "na_transicao": "",
+   "palavras_perto": "feet up right next"
+  },
+  {
+   "frame": 1345,
+   "t": 44.83,
+   "excesso_db": 13.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "he's gone."
+  },
+  {
+   "frame": 1392,
+   "t": 46.4,
+   "excesso_db": 13.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1412,
+   "t": 47.07,
+   "excesso_db": 12.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original],"
+  },
+  {
+   "frame": 1483,
+   "t": 49.43,
+   "excesso_db": 14.2,
+   "na_transicao": "",
+   "palavras_perto": "You see,"
+  },
+  {
+   "frame": 1491,
+   "t": 49.7,
+   "excesso_db": 17.8,
+   "na_transicao": "",
+   "palavras_perto": "You see,"
+  },
+  {
+   "frame": 1526,
+   "t": 50.87,
+   "excesso_db": 18.1,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1595,
+   "t": 53.17,
+   "excesso_db": 13.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1628,
+   "t": 54.27,
+   "excesso_db": 20.4,
+   "na_transicao": "",
+   "palavras_perto": "against making them"
+  },
+  {
+   "frame": 1666,
+   "t": 55.53,
+   "excesso_db": 19.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1690,
+   "t": 56.33,
+   "excesso_db": 20.9,
+   "na_transicao": "",
+   "palavras_perto": "away your work"
+  },
+  {
+   "frame": 1712,
+   "t": 57.07,
+   "excesso_db": 19.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1738,
+   "t": 57.93,
+   "excesso_db": 12.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1768,
+   "t": 58.93,
+   "excesso_db": 13.0,
+   "na_transicao": "",
+   "palavras_perto": "because nobody can"
+  },
+  {
+   "frame": 1798,
+   "t": 59.93,
+   "excesso_db": 23.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "nothing forever."
+  }
+ ]
+}

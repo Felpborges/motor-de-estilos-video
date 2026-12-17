@@ -1,0 +1,6 @@
+alvo (ref, trecho arquivo fala): centroide 480 | rolloff95 725 | 60-150 -19,0 | 2-6k -23,3 | 6-16k -36,8 dB
+v4 atual: 120–4500 Hz, 24 dB/oit           centroide  810 | rolloff95  2713 | 60-150  -15.7 | 2-6k  -11.4 | 6-16k  -43.0
+r2: 120–1200 Hz, 12 dB/oit                 centroide  578 | rolloff95  1091 | 60-150  -15.1 | 2-6k  -24.7 | 6-16k  -58.7
+120–1200 Hz, 24 dB/oit                     centroide  565 | rolloff95  1039 | 60-150  -14.9 | 2-6k  -33.0 | 6-16k  -71.4
+120–1500 Hz, 24 dB/oit + 5 dB em 130 Hz    centroide  509 | rolloff95  1124 | 60-150  -11.4 | 2-6k  -30.4 | 6-16k  -68.8
+120–1200 Hz, 24 dB/oit + 5 dB em 130 Hz    centroide  476 | rolloff95   956 | 60-150  -11.2 | 2-6k  -34.4 | 6-16k  -73.6

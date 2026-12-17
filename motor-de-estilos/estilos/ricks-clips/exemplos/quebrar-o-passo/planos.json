@@ -1,0 +1,924 @@
+{
+ "fps": 30,
+ "frames": 1051,
+ "marcos": {
+  "virada_f": 553,
+  "payoff_f": 863
+ },
+ "planos": [
+  {
+   "id": "p01",
+   "f0": 0,
+   "fala": "Setenta e quatro soldados derrubaram uma ponte de ferro só com os pés.",
+   "cena": "ponte",
+   "luz": "dia",
+   "foco": {
+    "alvo": [
+     0.1,
+     3.4,
+     0.45
+    ],
+    "abertura": 0.03
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": 14,
+      "el": 7,
+      "dist": 3.4,
+      "alvo": [
+       -0.2,
+       3.55,
+       0.3
+      ],
+      "fov": 30
+     },
+     "deriva": 9
+    },
+    {
+     "f": 34,
+     "viagem": 18,
+     "cam": {
+      "az": 38,
+      "el": 13,
+      "dist": 19,
+      "alvo": [
+       0.5,
+       4.4,
+       0
+      ],
+      "fov": 44
+     },
+     "deriva": -4
+    }
+   ],
+   "efeitos": [
+    {
+     "f": 2,
+     "efeito": "tique",
+     "pan": -0.2,
+     "ganho": 0.7
+    },
+    {
+     "f": 10,
+     "efeito": "tique",
+     "pan": 0.2,
+     "ganho": 0.7
+    },
+    {
+     "f": 18,
+     "efeito": "sopro",
+     "pan": 0
+    },
+    {
+     "f": 52,
+     "efeito": "estalo",
+     "pan": 0.3
+    },
+    {
+     "f": 62,
+     "efeito": "estrondo",
+     "pan": 0
+    },
+    {
+     "f": 92,
+     "efeito": "agua",
+     "pan": 0.2
+    }
+   ],
+   "entrada": {
+    "tipo": "corte",
+    "quadros": 0
+   }
+  },
+  {
+   "id": "p02",
+   "f0": 148,
+   "fala": "Acontece que, em 1831, eles voltavam do treino marchando, todos no mesmo passo, e a ponte começou a balançar junto.",
+   "cena": "ponte",
+   "luz": "amanhecer",
+   "entrada": {
+    "tipo": "fusao",
+    "quadros": 8
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": -18,
+      "el": 5,
+      "dist": 5.6,
+      "alvo": [
+       -5.0,
+       5.25,
+       2.2
+      ],
+      "fov": 34
+     },
+     "ate": {
+      "az": -24,
+      "el": 7,
+      "dist": 8.2,
+      "alvo": [
+       -5.0,
+       5.0,
+       2.0
+      ],
+      "fov": 34
+     }
+    },
+    {
+     "f": 80,
+     "viagem": 15,
+     "cam": {
+      "az": -6,
+      "el": 4,
+      "dist": 7.2,
+      "alvo": [
+       -9.6,
+       4.0,
+       0.2
+      ],
+      "fov": 34
+     },
+     "ate": {
+      "az": -2,
+      "el": 4,
+      "dist": 6.4,
+      "alvo": [
+       -6.6,
+       4.0,
+       0.2
+      ],
+      "fov": 34
+     }
+    },
+    {
+     "f": 178,
+     "viagem": 15,
+     "cam": {
+      "az": 34,
+      "el": 9,
+      "dist": 14,
+      "alvo": [
+       -1.5,
+       4.4,
+       0
+      ],
+      "fov": 42
+     },
+     "deriva": 6
+    }
+   ],
+   "efeitos": [
+    {
+     "f": 214,
+     "efeito": "sopro",
+     "pan": -0.3
+    },
+    {
+     "f": 312,
+     "efeito": "sopro",
+     "pan": 0.3
+    },
+    {
+     "f": 338,
+     "efeito": "metal",
+     "pan": 0,
+     "ganho": 0.6
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "f0": 401,
+   "fala": "Eles acharam graça. Um começou a assobiar, e a tropa pisou ainda mais forte.",
+   "cena": "ponte",
+   "luz": "amanhecer",
+   "entrada": {
+    "tipo": "fusao",
+    "quadros": 7
+   },
+   "foco": {
+    "alvo": [
+     -1.2,
+     4.5,
+     0.45
+    ],
+    "abertura": 0.03
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": -12,
+      "el": 3,
+      "dist": 5.6,
+      "alvo": [
+       -1.6,
+       4.35,
+       0.2
+      ],
+      "fov": 32
+     },
+     "deriva": 7
+    },
+    {
+     "f": 54,
+     "viagem": 9,
+     "cam": {
+      "az": 10,
+      "el": 2,
+      "dist": 4.2,
+      "alvo": [
+       -1.2,
+       4.35,
+       0.45
+      ],
+      "fov": 30
+     },
+     "deriva": 5
+    },
+    {
+     "f": 98,
+     "viagem": 11,
+     "cam": {
+      "az": 14,
+      "el": 8,
+      "dist": 3.6,
+      "alvo": [
+       -1.6,
+       3.5,
+       0.2
+      ],
+      "fov": 30
+     },
+     "deriva": 9
+    }
+   ],
+   "efeitos": [
+    {
+     "f": 446,
+     "efeito": "sopro",
+     "pan": 0.2
+    },
+    {
+     "f": 457,
+     "efeito": "brilho",
+     "pan": 0.1,
+     "ganho": 0.6
+    },
+    {
+     "f": 489,
+     "efeito": "sopro_grave",
+     "pan": 0
+    },
+    {
+     "f": 501,
+     "efeito": "baque",
+     "pan": -0.2
+    },
+    {
+     "f": 517,
+     "efeito": "baque",
+     "pan": 0.2
+    },
+    {
+     "f": 533,
+     "efeito": "baque",
+     "pan": -0.2
+    },
+    {
+     "f": 549,
+     "efeito": "baque",
+     "pan": 0.2
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "f0": 557,
+   "fala": "Então um parafuso estourou, e a ponte inteira despencou no rio.",
+   "cena": "ponte",
+   "luz": "amanhecer",
+   "entrada": {
+    "tipo": "fusao",
+    "quadros": 7
+   },
+   "foco": {
+    "alvo": [
+     8.62,
+     3.55,
+     1.8
+    ],
+    "abertura": 0.028
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": 22,
+      "el": 10,
+      "dist": 2.9,
+      "alvo": [
+       8.55,
+       3.6,
+       1.5
+      ],
+      "fov": 30
+     },
+     "deriva": 10
+    },
+    {
+     "f": 60,
+     "viagem": 14,
+     "cam": {
+      "az": 40,
+      "el": 12,
+      "dist": 19,
+      "alvo": [
+       0.6,
+       4.2,
+       0
+      ],
+      "fov": 44
+     },
+     "deriva": -5
+    }
+   ],
+   "efeitos": [
+    {
+     "f": 559,
+     "efeito": "tinido",
+     "pan": 0.3,
+     "ganho": 0.6
+    },
+    {
+     "f": 581,
+     "efeito": "estalo",
+     "pan": 0.3
+    },
+    {
+     "f": 604,
+     "efeito": "sopro",
+     "pan": 0
+    },
+    {
+     "f": 631,
+     "efeito": "estrondo",
+     "pan": 0
+    },
+    {
+     "f": 649,
+     "efeito": "agua",
+     "pan": 0.2
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "f0": 680,
+   "fala": "É igual empurrar criança no balanço: um empurrãozinho fraco, sempre na hora certa, e ela vai lá em cima.",
+   "cena": "parquinho",
+   "luz": "entardecer",
+   "entrada": {
+    "tipo": "fusao",
+    "quadros": 8
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": -6,
+      "el": 4,
+      "dist": 10.5,
+      "alvo": [
+       -0.5,
+       2.1,
+       0
+      ],
+      "fov": 34
+     },
+     "deriva": 5
+    },
+    {
+     "f": 61,
+     "viagem": 11,
+     "cam": {
+      "az": -10,
+      "el": 3,
+      "dist": 8.6,
+      "alvo": [
+       -0.9,
+       1.9,
+       0
+      ],
+      "fov": 32
+     },
+     "deriva": 6
+    },
+    {
+     "f": 147,
+     "viagem": 13,
+     "cam": {
+      "az": -6,
+      "el": -5,
+      "dist": 10.5,
+      "alvo": [
+       0.5,
+       2.7,
+       0
+      ],
+      "fov": 40
+     },
+     "ate": {
+      "az": -3,
+      "el": -7,
+      "dist": 12,
+      "alvo": [
+       0.6,
+       3.0,
+       0
+      ],
+      "fov": 40
+     }
+    }
+   ],
+   "efeitos": [
+    {
+     "f": 730,
+     "efeito": "sopro",
+     "pan": -0.2
+    },
+    {
+     "f": 746,
+     "efeito": "tique",
+     "pan": -0.3
+    },
+    {
+     "f": 790,
+     "efeito": "tique",
+     "pan": -0.3
+    },
+    {
+     "f": 814,
+     "efeito": "subida",
+     "pan": 0
+    },
+    {
+     "f": 834,
+     "efeito": "tique",
+     "pan": -0.3
+    },
+    {
+     "f": 852,
+     "efeito": "brilho",
+     "pan": 0.2
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "f0": 879,
+   "fala": "Desde aquele dia, antes de cruzar uma ponte, soldado recebe a mesma ordem:",
+   "cena": "ponte",
+   "luz": "entardecer",
+   "entrada": {
+    "tipo": "fusao",
+    "quadros": 8
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": -24,
+      "el": 7,
+      "dist": 9.5,
+      "alvo": [
+       -7.4,
+       4.3,
+       0.2
+      ],
+      "fov": 36
+     },
+     "deriva": 4
+    },
+    {
+     "f": 79,
+     "viagem": 12,
+     "cam": {
+      "az": -8,
+      "el": 3,
+      "dist": 4.6,
+      "alvo": [
+       -6.3,
+       4.5,
+       0.3
+      ],
+      "fov": 32
+     },
+     "deriva": 6
+    }
+   ],
+   "efeitos": [
+    {
+     "f": 947,
+     "efeito": "sopro",
+     "pan": -0.2
+    },
+    {
+     "f": 1000,
+     "efeito": "tinido",
+     "pan": 0,
+     "ganho": 0.5
+    },
+    {
+     "f": 1011,
+     "efeito": "sopro",
+     "pan": 0.2
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "f0": 1021,
+   "fala": "quebrar o passo.",
+   "cena": "ponte",
+   "luz": "entardecer",
+   "entrada": {
+    "tipo": "fusao",
+    "quadros": 6
+   },
+   "estacoes": [
+    {
+     "f": 0,
+     "cam": {
+      "az": 36,
+      "el": 10,
+      "dist": 15,
+      "alvo": [
+       0.2,
+       4.3,
+       0
+      ],
+      "fov": 42
+     },
+     "deriva": -3
+    }
+   ],
+   "efeitos": [
+    {
+     "f": 1025,
+     "efeito": "tique",
+     "pan": -0.3,
+     "ganho": 0.6
+    },
+    {
+     "f": 1032,
+     "efeito": "tique",
+     "pan": 0.1,
+     "ganho": 0.6
+    },
+    {
+     "f": 1038,
+     "efeito": "tique",
+     "pan": 0.4,
+     "ganho": 0.6
+    }
+   ]
+  }
+ ],
+ "cartelas": [
+  {
+   "f0": 0,
+   "f1": 4,
+   "txt": "Setenta"
+  },
+  {
+   "f0": 4,
+   "f1": 12,
+   "txt": "e quatro"
+  },
+  {
+   "f0": 12,
+   "f1": 43,
+   "txt": "soldados"
+  },
+  {
+   "f0": 43,
+   "f1": 61,
+   "txt": "derrubaram"
+  },
+  {
+   "f0": 61,
+   "f1": 76,
+   "txt": "uma ponte"
+  },
+  {
+   "f0": 76,
+   "f1": 94,
+   "txt": "de ferro"
+  },
+  {
+   "f0": 94,
+   "f1": 100,
+   "txt": "só"
+  },
+  {
+   "f0": 100,
+   "f1": 112,
+   "txt": "com os"
+  },
+  {
+   "f0": 112,
+   "f1": 132,
+   "txt": "pés."
+  },
+  {
+   "f0": 132,
+   "f1": 148,
+   "txt": "Acontece"
+  },
+  {
+   "f0": 148,
+   "f1": 162,
+   "txt": "que,"
+  },
+  {
+   "f0": 162,
+   "f1": 221,
+   "txt": "em 1831,"
+  },
+  {
+   "f0": 221,
+   "f1": 228,
+   "txt": "eles"
+  },
+  {
+   "f0": 228,
+   "f1": 244,
+   "txt": "voltavam"
+  },
+  {
+   "f0": 244,
+   "f1": 261,
+   "txt": "do treino"
+  },
+  {
+   "f0": 261,
+   "f1": 284,
+   "txt": "marchando,"
+  },
+  {
+   "f0": 284,
+   "f1": 289,
+   "txt": "todos"
+  },
+  {
+   "f0": 289,
+   "f1": 304,
+   "txt": "no mesmo"
+  },
+  {
+   "f0": 304,
+   "f1": 326,
+   "txt": "passo,"
+  },
+  {
+   "f0": 326,
+   "f1": 339,
+   "txt": "e a ponte"
+  },
+  {
+   "f0": 339,
+   "f1": 355,
+   "txt": "começou"
+  },
+  {
+   "f0": 355,
+   "f1": 375,
+   "txt": "a balançar"
+  },
+  {
+   "f0": 375,
+   "f1": 395,
+   "txt": "junto."
+  },
+  {
+   "f0": 395,
+   "f1": 401,
+   "txt": "Eles"
+  },
+  {
+   "f0": 401,
+   "f1": 420,
+   "txt": "acharam"
+  },
+  {
+   "f0": 420,
+   "f1": 439,
+   "txt": "graça."
+  },
+  {
+   "f0": 439,
+   "f1": 455,
+   "txt": "Um começou"
+  },
+  {
+   "f0": 455,
+   "f1": 483,
+   "txt": "a assobiar,"
+  },
+  {
+   "f0": 483,
+   "f1": 499,
+   "txt": "e a tropa"
+  },
+  {
+   "f0": 499,
+   "f1": 510,
+   "txt": "pisou"
+  },
+  {
+   "f0": 510,
+   "f1": 517,
+   "txt": "ainda"
+  },
+  {
+   "f0": 517,
+   "f1": 529,
+   "txt": "mais"
+  },
+  {
+   "f0": 529,
+   "f1": 550,
+   "txt": "forte."
+  },
+  {
+   "f0": 550,
+   "f1": 557,
+   "txt": "Então"
+  },
+  {
+   "f0": 557,
+   "f1": 581,
+   "txt": "um parafuso"
+  },
+  {
+   "f0": 581,
+   "f1": 604,
+   "txt": "estourou,"
+  },
+  {
+   "f0": 604,
+   "f1": 617,
+   "txt": "e a ponte"
+  },
+  {
+   "f0": 617,
+   "f1": 631,
+   "txt": "inteira"
+  },
+  {
+   "f0": 631,
+   "f1": 649,
+   "txt": "despencou"
+  },
+  {
+   "f0": 649,
+   "f1": 668,
+   "txt": "no rio."
+  },
+  {
+   "f0": 668,
+   "f1": 680,
+   "txt": "É igual"
+  },
+  {
+   "f0": 680,
+   "f1": 695,
+   "txt": "empurrar"
+  },
+  {
+   "f0": 695,
+   "f1": 710,
+   "txt": "criança"
+  },
+  {
+   "f0": 710,
+   "f1": 737,
+   "txt": "no balanço:"
+  },
+  {
+   "f0": 737,
+   "f1": 741,
+   "txt": "um"
+  },
+  {
+   "f0": 741,
+   "f1": 760,
+   "txt": "empurrãozinho"
+  },
+  {
+   "f0": 760,
+   "f1": 783,
+   "txt": "fraco,"
+  },
+  {
+   "f0": 783,
+   "f1": 793,
+   "txt": "sempre"
+  },
+  {
+   "f0": 793,
+   "f1": 805,
+   "txt": "na hora"
+  },
+  {
+   "f0": 805,
+   "f1": 827,
+   "txt": "certa,"
+  },
+  {
+   "f0": 827,
+   "f1": 836,
+   "txt": "e ela"
+  },
+  {
+   "f0": 836,
+   "f1": 844,
+   "txt": "vai"
+  },
+  {
+   "f0": 844,
+   "f1": 848,
+   "txt": "lá"
+  },
+  {
+   "f0": 848,
+   "f1": 863,
+   "txt": "em cima."
+  },
+  {
+   "f0": 863,
+   "f1": 879,
+   "txt": "Desde"
+  },
+  {
+   "f0": 879,
+   "f1": 891,
+   "txt": "aquele"
+  },
+  {
+   "f0": 891,
+   "f1": 908,
+   "txt": "dia,"
+  },
+  {
+   "f0": 908,
+   "f1": 916,
+   "txt": "antes"
+  },
+  {
+   "f0": 916,
+   "f1": 935,
+   "txt": "de cruzar"
+  },
+  {
+   "f0": 935,
+   "f1": 958,
+   "txt": "uma ponte,"
+  },
+  {
+   "f0": 958,
+   "f1": 975,
+   "txt": "soldado"
+  },
+  {
+   "f0": 975,
+   "f1": 990,
+   "txt": "recebe"
+  },
+  {
+   "f0": 990,
+   "f1": 1000,
+   "txt": "a mesma"
+  },
+  {
+   "f0": 1000,
+   "f1": 1021,
+   "txt": "ordem:"
+  },
+  {
+   "f0": 1021,
+   "f1": 1030,
+   "txt": "quebrar"
+  },
+  {
+   "f0": 1030,
+   "f1": 1051,
+   "txt": "o passo."
+  }
+ ]
+}

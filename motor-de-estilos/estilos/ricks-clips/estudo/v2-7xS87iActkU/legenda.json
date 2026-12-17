@@ -1,0 +1,137 @@
+{
+ "cartelas": 222,
+ "quadros_com_legenda_pct": 100.0,
+ "dur_quadros_media": 8.4,
+ "dur_quadros_mediana": 8.0,
+ "dur_min": 2,
+ "dur_max": 30,
+ "palavras_por_cartela_media": 0.98,
+ "dist_palavras_por_cartela": {
+  "0": 52,
+  "1": 95,
+  "2": 63,
+  "3": 12,
+  "4": 0
+ },
+ "centro_y_px_mediana": 1350.0,
+ "centro_y_pct_da_altura": 70.3,
+ "centro_x_px_mediana": 539.0699999999999,
+ "altura_bloco_px_mediana": 54.514999999999986,
+ "largura_px_mediana": 245.5,
+ "largura_px_max": 587.0,
+ "largura_max_pct_do_quadro": 54.4,
+ "primeiras_cartelas": [
+  {
+   "f": [
+    0,
+    13
+   ],
+   "txt": "He",
+   "w": 350
+  },
+  {
+   "f": [
+    14,
+    26
+   ],
+   "txt": "sawed gaps",
+   "w": 173
+  },
+  {
+   "f": [
+    27,
+    35
+   ],
+   "txt": "into",
+   "w": 204
+  },
+  {
+   "f": [
+    36,
+    53
+   ],
+   "txt": "a railroad",
+   "w": 286
+  },
+  {
+   "f": [
+    54,
+    83
+   ],
+   "txt": "every 39",
+   "w": 307
+  },
+  {
+   "f": [
+    84,
+    91
+   ],
+   "txt": "",
+   "w": 166
+  },
+  {
+   "f": [
+    92,
+    98
+   ],
+   "txt": "feet.",
+   "w": 167
+  },
+  {
+   "f": [
+    99,
+    103
+   ],
+   "txt": "",
+   "w": 229
+  },
+  {
+   "f": [
+    107,
+    108
+   ],
+   "txt": "",
+   "w": 148
+  },
+  {
+   "f": [
+    109,
+    116
+   ],
+   "txt": "see,",
+   "w": 129
+  },
+  {
+   "f": [
+    117,
+    131
+   ],
+   "txt": "two companies",
+   "w": 399
+  },
+  {
+   "f": [
+    132,
+    135
+   ],
+   "txt": "",
+   "w": 116
+  },
+  {
+   "f": [
+    136,
+    151
+   ],
+   "txt": "are racing",
+   "w": 227
+  },
+  {
+   "f": [
+    152,
+    153
+   ],
+   "txt": "",
+   "w": 72
+  }
+ ]
+}

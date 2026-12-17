@@ -1,0 +1,12 @@
+{
+ "voz_menos_musica_sob_fala_db": 20.1,
+ "ducking_db": 1.7,
+ "centroide_musica_hz": 1661,
+ "musica_p90_menos_p10_db": 6.8,
+ "bateria_na_grade_frac": 0.23,
+ "efeitos_fortes_n": 47,
+ "efeitos_fortes_por_min": 26.1,
+ "efeitos_fortes_sob_fala_frac": 0.872,
+ "efeitos_fortes_pico_menos_voz_p50": -0.4,
+ "tonalidade": "E menor"
+}

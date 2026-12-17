@@ -1,0 +1,766 @@
+{
+ "correlacao_E_D": 0.9979,
+ "lateral_menos_centro_db": -29.8,
+ "cama_continua_pct_quadros": 77.1,
+ "cama_andamento_bpm": 97.5,
+ "cama_tom_estimado": "D menor",
+ "cama_tom_confianca": 0.78,
+ "cama_centroide_hz": 1599,
+ "cama_nivel_em_8_fatias_db": [
+  -50.6,
+  -50.8,
+  -48.2,
+  -44.6,
+  -45.6,
+  -45.6,
+  -48.0,
+  -44.3
+ ],
+ "subgrave_em_8_fatias_db": [
+  26.6,
+  27.2,
+  26.6,
+  28.4,
+  27.3,
+  34.2,
+  29.6,
+  36.6
+ ],
+ "voz": {
+  "f0_mediana_hz": 176.7,
+  "f0_p10": 120.7,
+  "f0_p90": 280.5,
+  "variacao_semitons_p10_p90": 14.6
+ },
+ "transicoes": 34,
+ "transicoes_com_efeito(+6dB no lateral)": 27,
+ "eventos_lateral": [
+  {
+   "frame": 18,
+   "t": 0.6,
+   "excesso_db": 12.4,
+   "dur_quadros": 4,
+   "centroide_hz": 1195,
+   "sub_grave_db_sobre_mediana": 3.3,
+   "na_transicao": "chicote",
+   "palavras_perto": "put a bronze"
+  },
+  {
+   "frame": 53,
+   "t": 1.77,
+   "excesso_db": 13.0,
+   "dur_quadros": 8,
+   "centroide_hz": 2225,
+   "sub_grave_db_sobre_mediana": 1.3,
+   "na_transicao": "chicote",
+   "palavras_perto": "a dragon's mouth"
+  },
+  {
+   "frame": 63,
+   "t": 2.1,
+   "excesso_db": 8.9,
+   "dur_quadros": 13,
+   "centroide_hz": 1882,
+   "sub_grave_db_sobre_mediana": 4.6,
+   "na_transicao": "chicote",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 104,
+   "t": 3.47,
+   "excesso_db": 8.3,
+   "dur_quadros": 6,
+   "centroide_hz": 2559,
+   "sub_grave_db_sobre_mediana": -8.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 113,
+   "t": 3.77,
+   "excesso_db": 9.5,
+   "dur_quadros": 1,
+   "centroide_hz": 12090,
+   "sub_grave_db_sobre_mediana": 2.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 123,
+   "t": 4.1,
+   "excesso_db": 18.5,
+   "dur_quadros": 1,
+   "centroide_hz": 7484,
+   "sub_grave_db_sobre_mediana": -12.8,
+   "na_transicao": "",
+   "palavras_perto": "ever falls out,"
+  },
+  {
+   "frame": 143,
+   "t": 4.77,
+   "excesso_db": 10.1,
+   "dur_quadros": 7,
+   "centroide_hz": 1693,
+   "sub_grave_db_sobre_mediana": -0.7,
+   "na_transicao": "viagem",
+   "palavras_perto": "out, run."
+  },
+  {
+   "frame": 189,
+   "t": 6.3,
+   "excesso_db": 14.0,
+   "dur_quadros": 3,
+   "centroide_hz": 4498,
+   "sub_grave_db_sobre_mediana": 7.2,
+   "na_transicao": "",
+   "palavras_perto": "court burst out"
+  },
+  {
+   "frame": 299,
+   "t": 9.97,
+   "excesso_db": 9.1,
+   "dur_quadros": 9,
+   "centroide_hz": 3370,
+   "sub_grave_db_sobre_mediana": -4.0,
+   "na_transicao": "",
+   "palavras_perto": "a giant bronze"
+  },
+  {
+   "frame": 337,
+   "t": 11.23,
+   "excesso_db": 10.1,
+   "dur_quadros": 5,
+   "centroide_hz": 1858,
+   "sub_grave_db_sobre_mediana": 10.2,
+   "na_transicao": "",
+   "palavras_perto": "each holding a"
+  },
+  {
+   "frame": 374,
+   "t": 12.47,
+   "excesso_db": 8.0,
+   "dur_quadros": 14,
+   "centroide_hz": 3101,
+   "sub_grave_db_sobre_mediana": 2.6,
+   "na_transicao": "",
+   "palavras_perto": "over a frog's"
+  },
+  {
+   "frame": 432,
+   "t": 14.4,
+   "excesso_db": 12.7,
+   "dur_quadros": 7,
+   "centroide_hz": 1815,
+   "sub_grave_db_sobre_mediana": 11.5,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 509,
+   "t": 16.97,
+   "excesso_db": 16.1,
+   "dur_quadros": 1,
+   "centroide_hz": 9385,
+   "sub_grave_db_sobre_mediana": 3.4,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 549,
+   "t": 18.3,
+   "excesso_db": 9.5,
+   "dur_quadros": 10,
+   "centroide_hz": 1995,
+   "sub_grave_db_sobre_mediana": 9.4,
+   "na_transicao": "",
+   "palavras_perto": "Weeks later, a"
+  },
+  {
+   "frame": 570,
+   "t": 19.0,
+   "excesso_db": 17.9,
+   "dur_quadros": 6,
+   "centroide_hz": 3531,
+   "sub_grave_db_sobre_mediana": -1.2,
+   "na_transicao": "",
+   "palavras_perto": "a ball fell,"
+  },
+  {
+   "frame": 599,
+   "t": 19.97,
+   "excesso_db": 13.2,
+   "dur_quadros": 4,
+   "centroide_hz": 4061,
+   "sub_grave_db_sobre_mediana": 4.4,
+   "na_transicao": "chicote",
+   "palavras_perto": "nothing happened."
+  },
+  {
+   "frame": 610,
+   "t": 20.33,
+   "excesso_db": 8.5,
+   "dur_quadros": 5,
+   "centroide_hz": 1411,
+   "sub_grave_db_sobre_mediana": 0.6,
+   "na_transicao": "chicote",
+   "palavras_perto": "happened. Not even"
+  },
+  {
+   "frame": 709,
+   "t": 23.63,
+   "excesso_db": 10.7,
+   "dur_quadros": 5,
+   "centroide_hz": 742,
+   "sub_grave_db_sobre_mediana": 5.3,
+   "na_transicao": "",
+   "palavras_perto": "even harder."
+  },
+  {
+   "frame": 784,
+   "t": 26.13,
+   "excesso_db": 14.1,
+   "dur_quadros": 1,
+   "centroide_hz": 8658,
+   "sub_grave_db_sobre_mediana": 3.7,
+   "na_transicao": "",
+   "palavras_perto": "expensive"
+  },
+  {
+   "frame": 830,
+   "t": 27.67,
+   "excesso_db": 18.8,
+   "dur_quadros": 3,
+   "centroide_hz": 630,
+   "sub_grave_db_sobre_mediana": 11.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 875,
+   "t": 29.17,
+   "excesso_db": 24.2,
+   "dur_quadros": 3,
+   "centroide_hz": 1311,
+   "sub_grave_db_sobre_mediana": 15.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original] So"
+  },
+  {
+   "frame": 906,
+   "t": 30.2,
+   "excesso_db": 8.0,
+   "dur_quadros": 16,
+   "centroide_hz": 1904,
+   "sub_grave_db_sobre_mediana": 6.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 925,
+   "t": 30.83,
+   "excesso_db": 10.7,
+   "dur_quadros": 6,
+   "centroide_hz": 3111,
+   "sub_grave_db_sobre_mediana": -15.1,
+   "na_transicao": "",
+   "palavras_perto": "up a hill outside"
+  },
+  {
+   "frame": 937,
+   "t": 31.23,
+   "excesso_db": 8.6,
+   "dur_quadros": 5,
+   "centroide_hz": 2801,
+   "sub_grave_db_sobre_mediana": -0.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 961,
+   "t": 32.03,
+   "excesso_db": 27.9,
+   "dur_quadros": 1,
+   "centroide_hz": 3696,
+   "sub_grave_db_sobre_mediana": -1.5,
+   "na_transicao": "fusao",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1018,
+   "t": 33.93,
+   "excesso_db": 9.2,
+   "dur_quadros": 1,
+   "centroide_hz": 4153,
+   "sub_grave_db_sobre_mediana": -2.6,
+   "na_transicao": "",
+   "palavras_perto": "night, a ball"
+  },
+  {
+   "frame": 1032,
+   "t": 34.4,
+   "excesso_db": 8.7,
+   "dur_quadros": 11,
+   "centroide_hz": 1784,
+   "sub_grave_db_sobre_mediana": -0.7,
+   "na_transicao": "",
+   "palavras_perto": "a ball dropped."
+  },
+  {
+   "frame": 1053,
+   "t": 35.1,
+   "excesso_db": 9.9,
+   "dur_quadros": 6,
+   "centroide_hz": 2992,
+   "sub_grave_db_sobre_mediana": 3.3,
+   "na_transicao": "",
+   "palavras_perto": "Then another."
+  },
+  {
+   "frame": 1083,
+   "t": 36.1,
+   "excesso_db": 24.3,
+   "dur_quadros": 5,
+   "centroide_hz": 3402,
+   "sub_grave_db_sobre_mediana": 1.0,
+   "na_transicao": "",
+   "palavras_perto": "all eight"
+  },
+  {
+   "frame": 1116,
+   "t": 37.2,
+   "excesso_db": 28.8,
+   "dur_quadros": 2,
+   "centroide_hz": 3744,
+   "sub_grave_db_sobre_mediana": 3.3,
+   "na_transicao": "fusao",
+   "palavras_perto": "once. He ran"
+  },
+  {
+   "frame": 1144,
+   "t": 38.13,
+   "excesso_db": 10.9,
+   "dur_quadros": 10,
+   "centroide_hz": 1374,
+   "sub_grave_db_sobre_mediana": -1.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original],"
+  },
+  {
+   "frame": 1156,
+   "t": 38.53,
+   "excesso_db": 8.8,
+   "dur_quadros": 3,
+   "centroide_hz": 1912,
+   "sub_grave_db_sobre_mediana": -1.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "gates, screaming"
+  },
+  {
+   "frame": 1170,
+   "t": 39.0,
+   "excesso_db": 18.8,
+   "dur_quadros": 3,
+   "centroide_hz": 1597,
+   "sub_grave_db_sobre_mediana": 7.1,
+   "na_transicao": "viagem",
+   "palavras_perto": "screaming for"
+  },
+  {
+   "frame": 1194,
+   "t": 39.8,
+   "excesso_db": 13.2,
+   "dur_quadros": 1,
+   "centroide_hz": 8113,
+   "sub_grave_db_sobre_mediana": 5.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1210,
+   "t": 40.33,
+   "excesso_db": 8.4,
+   "dur_quadros": 10,
+   "centroide_hz": 951,
+   "sub_grave_db_sobre_mediana": -1.1,
+   "na_transicao": "fusao",
+   "palavras_perto": "get out. Hey,"
+  },
+  {
+   "frame": 1235,
+   "t": 41.17,
+   "excesso_db": 8.3,
+   "dur_quadros": 11,
+   "centroide_hz": 1128,
+   "sub_grave_db_sobre_mediana": -0.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1318,
+   "t": 43.93,
+   "excesso_db": 10.9,
+   "dur_quadros": 13,
+   "centroide_hz": 2778,
+   "sub_grave_db_sobre_mediana": -1.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1341,
+   "t": 44.7,
+   "excesso_db": 10.9,
+   "dur_quadros": 1,
+   "centroide_hz": 9105,
+   "sub_grave_db_sobre_mediana": -1.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1348,
+   "t": 44.93,
+   "excesso_db": 10.4,
+   "dur_quadros": 16,
+   "centroide_hz": 2771,
+   "sub_grave_db_sobre_mediana": 4.7,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1380,
+   "t": 46.0,
+   "excesso_db": 10.7,
+   "dur_quadros": 2,
+   "centroide_hz": 7862,
+   "sub_grave_db_sobre_mediana": 1.4,
+   "na_transicao": "",
+   "palavras_perto": "hill. [fala original],"
+  },
+  {
+   "frame": 1433,
+   "t": 47.77,
+   "excesso_db": 8.1,
+   "dur_quadros": 39,
+   "centroide_hz": 1293,
+   "sub_grave_db_sobre_mediana": 18.8,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1445,
+   "t": 48.17,
+   "excesso_db": 21.0,
+   "dur_quadros": 1,
+   "centroide_hz": 2310,
+   "sub_grave_db_sobre_mediana": -2.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1556,
+   "t": 51.87,
+   "excesso_db": 20.2,
+   "dur_quadros": 2,
+   "centroide_hz": 5496,
+   "sub_grave_db_sobre_mediana": -4.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1584,
+   "t": 52.8,
+   "excesso_db": 10.2,
+   "dur_quadros": 2,
+   "centroide_hz": 4374,
+   "sub_grave_db_sobre_mediana": -5.8,
+   "na_transicao": "viagem",
+   "palavras_perto": "The slightest"
+  },
+  {
+   "frame": 1593,
+   "t": 53.1,
+   "excesso_db": 24.8,
+   "dur_quadros": 3,
+   "centroide_hz": 2617,
+   "sub_grave_db_sobre_mediana": 18.5,
+   "na_transicao": "viagem",
+   "palavras_perto": "slightest nudge"
+  },
+  {
+   "frame": 1599,
+   "t": 53.3,
+   "excesso_db": 14.8,
+   "dur_quadros": 9,
+   "centroide_hz": 3399,
+   "sub_grave_db_sobre_mediana": 6.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1639,
+   "t": 54.63,
+   "excesso_db": 14.5,
+   "dur_quadros": 11,
+   "centroide_hz": 3470,
+   "sub_grave_db_sobre_mediana": 3.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1645,
+   "t": 54.83,
+   "excesso_db": 10.1,
+   "dur_quadros": 12,
+   "centroide_hz": 3508,
+   "sub_grave_db_sobre_mediana": 3.1,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1675,
+   "t": 55.83,
+   "excesso_db": 14.7,
+   "dur_quadros": 1,
+   "centroide_hz": 5456,
+   "sub_grave_db_sobre_mediana": -1.5,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1687,
+   "t": 56.23,
+   "excesso_db": 8.5,
+   "dur_quadros": 4,
+   "centroide_hz": 6647,
+   "sub_grave_db_sobre_mediana": -22.4,
+   "na_transicao": "",
+   "palavras_perto": "the dragon's"
+  },
+  {
+   "frame": 1714,
+   "t": 57.13,
+   "excesso_db": 8.9,
+   "dur_quadros": 14,
+   "centroide_hz": 1966,
+   "sub_grave_db_sobre_mediana": 7.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1751,
+   "t": 58.37,
+   "excesso_db": 9.7,
+   "dur_quadros": 9,
+   "centroide_hz": 1493,
+   "sub_grave_db_sobre_mediana": 5.2,
+   "na_transicao": "fusao",
+   "palavras_perto": "One ball"
+  },
+  {
+   "frame": 1770,
+   "t": 59.0,
+   "excesso_db": 8.4,
+   "dur_quadros": 4,
+   "centroide_hz": 2866,
+   "sub_grave_db_sobre_mediana": 20.8,
+   "na_transicao": "",
+   "palavras_perto": "ball meant a nudge"
+  },
+  {
+   "frame": 1836,
+   "t": 61.2,
+   "excesso_db": 10.7,
+   "dur_quadros": 9,
+   "centroide_hz": 3307,
+   "sub_grave_db_sobre_mediana": 2.8,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1939,
+   "t": 64.63,
+   "excesso_db": 9.1,
+   "dur_quadros": 8,
+   "centroide_hz": 1687,
+   "sub_grave_db_sobre_mediana": 2.0,
+   "na_transicao": "",
+   "palavras_perto": "underneath them."
+  }
+ ],
+ "eventos_subgrave": [
+  {
+   "frame": 28,
+   "t": 0.93,
+   "excesso_db": 12.2,
+   "na_transicao": "chicote",
+   "palavras_perto": "bronze ball in"
+  },
+  {
+   "frame": 77,
+   "t": 2.57,
+   "excesso_db": 13.3,
+   "na_transicao": "chicote",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 114,
+   "t": 3.8,
+   "excesso_db": 14.8,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 175,
+   "t": 5.83,
+   "excesso_db": 12.3,
+   "na_transicao": "chicote",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 433,
+   "t": 14.43,
+   "excesso_db": 14.5,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 548,
+   "t": 18.27,
+   "excesso_db": 12.2,
+   "na_transicao": "",
+   "palavras_perto": "Weeks later,"
+  },
+  {
+   "frame": 634,
+   "t": 21.13,
+   "excesso_db": 16.6,
+   "na_transicao": "viagem",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 710,
+   "t": 23.67,
+   "excesso_db": 14.5,
+   "na_transicao": "",
+   "palavras_perto": "even harder."
+  },
+  {
+   "frame": 794,
+   "t": 26.47,
+   "excesso_db": 14.0,
+   "na_transicao": "",
+   "palavras_perto": "expensive toy"
+  },
+  {
+   "frame": 832,
+   "t": 27.73,
+   "excesso_db": 15.9,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 876,
+   "t": 29.2,
+   "excesso_db": 21.4,
+   "na_transicao": "",
+   "palavras_perto": "[fala original] So"
+  },
+  {
+   "frame": 1005,
+   "t": 33.5,
+   "excesso_db": 12.6,
+   "na_transicao": "",
+   "palavras_perto": "one night,"
+  },
+  {
+   "frame": 1100,
+   "t": 36.67,
+   "excesso_db": 14.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1237,
+   "t": 41.23,
+   "excesso_db": 17.1,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1321,
+   "t": 44.03,
+   "excesso_db": 12.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1352,
+   "t": 45.07,
+   "excesso_db": 12.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1406,
+   "t": 46.87,
+   "excesso_db": 13.8,
+   "na_transicao": "",
+   "palavras_perto": "the palace"
+  },
+  {
+   "frame": 1503,
+   "t": 50.1,
+   "excesso_db": 17.0,
+   "na_transicao": "viagem",
+   "palavras_perto": "a heavy pendulum"
+  },
+  {
+   "frame": 1538,
+   "t": 51.27,
+   "excesso_db": 14.0,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1594,
+   "t": 53.13,
+   "excesso_db": 26.3,
+   "na_transicao": "viagem",
+   "palavras_perto": "slightest nudge"
+  },
+  {
+   "frame": 1613,
+   "t": 53.77,
+   "excesso_db": 15.5,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1677,
+   "t": 55.9,
+   "excesso_db": 14.2,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1707,
+   "t": 56.9,
+   "excesso_db": 12.3,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1724,
+   "t": 57.47,
+   "excesso_db": 13.6,
+   "na_transicao": "",
+   "palavras_perto": "[fala original]"
+  },
+  {
+   "frame": 1770,
+   "t": 59.0,
+   "excesso_db": 15.4,
+   "na_transicao": "",
+   "palavras_perto": "ball meant a nudge"
+  }
+ ]
+}

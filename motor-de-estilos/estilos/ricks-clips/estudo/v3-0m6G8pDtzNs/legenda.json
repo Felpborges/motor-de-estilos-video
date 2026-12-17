@@ -1,0 +1,137 @@
+{
+ "cartelas": 210,
+ "quadros_com_legenda_pct": 100.0,
+ "dur_quadros_media": 8.1,
+ "dur_quadros_mediana": 7.0,
+ "dur_min": 2,
+ "dur_max": 23,
+ "palavras_por_cartela_media": 1.07,
+ "dist_palavras_por_cartela": {
+  "0": 46,
+  "1": 86,
+  "2": 70,
+  "3": 8,
+  "4": 0
+ },
+ "centro_y_px_mediana": 1349.5,
+ "centro_y_pct_da_altura": 70.3,
+ "centro_x_px_mediana": 539.5,
+ "altura_bloco_px_mediana": 58.0,
+ "largura_px_mediana": 249.5,
+ "largura_px_max": 1068.6099999999997,
+ "largura_max_pct_do_quadro": 98.9,
+ "primeiras_cartelas": [
+  {
+   "f": [
+    0,
+    5
+   ],
+   "txt": "It's",
+   "w": 107
+  },
+  {
+   "f": [
+    6,
+    26
+   ],
+   "txt": "It's impossible",
+   "w": 401
+  },
+  {
+   "f": [
+    27,
+    34
+   ],
+   "txt": "to",
+   "w": 211
+  },
+  {
+   "f": [
+    35,
+    44
+   ],
+   "txt": "get fired",
+   "w": 166
+  },
+  {
+   "f": [
+    45,
+    47
+   ],
+   "txt": "fired",
+   "w": 61
+  },
+  {
+   "f": [
+    48,
+    63
+   ],
+   "txt": "in Japan,",
+   "w": 233
+  },
+  {
+   "f": [
+    64,
+    68
+   ],
+   "txt": "",
+   "w": 116
+  },
+  {
+   "f": [
+    69,
+    82
+   ],
+   "txt": "but companies",
+   "w": 400
+  },
+  {
+   "f": [
+    83,
+    89
+   ],
+   "txt": "found",
+   "w": 207
+  },
+  {
+   "f": [
+    90,
+    102
+   ],
+   "txt": "found something",
+   "w": 389
+  },
+  {
+   "f": [
+    103,
+    114
+   ],
+   "txt": "way",
+   "w": 135
+  },
+  {
+   "f": [
+    115,
+    128
+   ],
+   "txt": "worse.",
+   "w": 236
+  },
+  {
+   "f": [
+    129,
+    142
+   ],
+   "txt": "Imagine",
+   "w": 292
+  },
+  {
+   "f": [
+    145,
+    146
+   ],
+   "txt": "",
+   "w": 716
+  }
+ ]
+}

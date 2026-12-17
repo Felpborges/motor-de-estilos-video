@@ -1,0 +1,7 @@
+arquivo médio              ref 2.79 px (n=21580) | rep 2.67 px (n=5550)
+arquivo aberto             ref 2.85 px (n=20444) | rep 3.69 px (n=18325)
+fotos (dentro da moldura)  ref 2.53 px (n=17781) | rep 2.49 px (n=14544)
+google                     ref 3.22 px (n=6047) | rep 2.22 px (n=4673)
+digitação                  ref 6.15 px (n=16569) | rep 5.33 px (n=8297)
+resultados                 ref 4.37 px (n=21794) | rep 3.08 px (n=6056)
+plexo fim                  ref 3.22 px (n=16568) | rep 1.81 px (n=69720)

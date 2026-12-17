@@ -1,0 +1,157 @@
+{
+ "logo_nvidia.png": {
+  "arquivo": "File:Nvidia logo.svg",
+  "licenca": "Public domain",
+  "autor": "Nvidia",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3ANvidia_logo.svg"
+ },
+ "logo_intel.png": {
+  "arquivo": "File:Intel logo (2020, dark blue).svg",
+  "licenca": "Public domain",
+  "autor": "Intel",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3AIntel_logo_%282020%2C_dark_blue%29.svg"
+ },
+ "logo_asml.png": {
+  "arquivo": "File:ASML Holding N.V. logo.svg",
+  "licenca": "Public domain",
+  "autor": "ASML Holding",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3AASML_Holding_N.V._logo.svg"
+ },
+ "logo_samsung.png": {
+  "arquivo": "File:Samsung Logo.svg",
+  "licenca": "Public domain",
+  "autor": "Samsung",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3ASamsung_Logo.svg"
+ },
+ "euv_maquina.jpg": {
+  "arquivo": "File:Extreme ultraviolet lithography tool.jpg",
+  "licenca": "Public domain",
+  "autor": "Lawrence Livermore National Laboratory",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3AExtreme_ultraviolet_lithography_tool.jpg"
+ },
+ "wafer.jpg": {
+  "arquivo": "File:Wafer with Pentium chips.jpg",
+  "licenca": "CC BY 2.0",
+  "autor": "Naotake Murayama from Los Altos, CA, USA",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3AWafer_with_Pentium_chips.jpg"
+ },
+ "plateia_ampla.jpg": {
+  "arquivo": "File:TNW Conference 2021, Amsterdam, September 30, 2021.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Evgastap",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3ATNW_Conference_2021%2C_Amsterdam%2C_September_30%2C_2021.jpg"
+ },
+ "plateia_palco.jpg": {
+  "arquivo": "File:A Panel Discussion at 2nd Wikimedia Technology Summit.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Kasyap",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3AA_Panel_Discussion_at_2nd_Wikimedia_Technology_Summit.jpg"
+ },
+ "plateia_palco_b.jpg": {
+  "arquivo": "File:Panel discussion at Republica 2024 07.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Kritzolina",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3APanel_discussion_at_Republica_2024_07.jpg"
+ },
+ "sala_limpa.jpg": {
+  "arquivo": "File:Clean room NMDC.JPG",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "Yorudun",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3AClean_room_NMDC.JPG"
+ },
+ "wafer_close.jpg": {
+  "arquivo": "File:Multicrystalline silicon wafer with thin film iridescence.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "Radiotrefoil",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3AMulticrystalline_silicon_wafer_with_thin_film_iridescence.jpg"
+ },
+ "bandeiras_eua_china.png": {
+  "arquivo": "File:Crossed Flags of The People's Republic of China and The United States.svg",
+  "licenca": "Public domain",
+  "autor": "SilverJapan2006",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3ACrossed_Flags_of_The_People%27s_Republic_of_China_and_The_United_States.svg"
+ },
+ "sede_asml.jpg": {
+  "arquivo": "File:124901 ASML Gebouw3-001b (1).jpg",
+  "licenca": "CC BY-SA 4.0",
+  "autor": "ReynaersAlu1",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3A124901_ASML_Gebouw3-001b_%281%29.jpg"
+ },
+ "sede_asml_letreiro.jpg": {
+  "arquivo": "File:20080825 Veldhoven ASML DSCF0349.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "HHahn",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3A20080825_Veldhoven_ASML_DSCF0349.jpg"
+ },
+ "logo_tsmc.png": {
+  "arquivo": "File:Tsmc-text.svg",
+  "licenca": "Public domain",
+  "autor": "Tsmc",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3ATsmc-text.svg"
+ },
+ "logo_google.png": {
+  "arquivo": "File:Google 2015 logo.svg",
+  "licenca": "Public domain",
+  "autor": "Google LLC",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3AGoogle_2015_logo.svg"
+ },
+ "chip_close.jpg": {
+  "arquivo": "File:Die of Pentium BP80503166 CPU.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "autor": "lhf",
+  "fonte": "https://commons.wikimedia.org/wiki/File%3ADie_of_Pentium_BP80503166_CPU.jpg"
+ },
+ "logo_nvidia_olho.png": {
+  "arquivo": "File:Logo-nvidia-transparent-PNG.png",
+  "licenca": "CC0",
+  "autor": "John000823",
+  "fonte": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+  "nota": "recorte do símbolo (sem a palavra)"
+ },
+ "arquivo_video": {
+  "apelido": "arquivo_video",
+  "arquivo": "arquivo_video/f%04d.jpg (113 quadros, 1920x1080, 25 fps)",
+  "titulo_commons": "File:WikimaniaOpeningAudience.webm",
+  "url": "https://commons.wikimedia.org/wiki/File:WikimaniaOpeningAudience.webm",
+  "fonte": "https://commons.wikimedia.org/wiki/File:WikimaniaOpeningAudience.webm",
+  "autor": "Jan Ainali",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "trecho": {
+   "inicio_s": 0.0,
+   "duracao_s": 4.5
+  },
+  "nota": "Plateia lotada no salão de abertura da Wikimania 2018 (Cidade do Cabo), câmera na mão em pan lento para a direita; original 1920x1080 25 fps"
+ },
+ "arquivo_video_b": {
+  "apelido": "arquivo_video_b",
+  "arquivo": "arquivo_video_b/f%04d.jpg (114 quadros, 1920x1080, 25 fps)",
+  "titulo_commons": "File:Audience standing for past Wikimanias at the Wikimania 2026 opening ceremony in Paris.webm",
+  "url": "https://commons.wikimedia.org/wiki/File:Audience_standing_for_past_Wikimanias_at_the_Wikimania_2026_opening_ceremony_in_Paris.webm",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Audience_standing_for_past_Wikimanias_at_the_Wikimania_2026_opening_ceremony_in_Paris.webm",
+  "autor": "Dev Jadiya",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "trecho": {
+   "inicio_s": 0.5,
+   "duracao_s": 4.5
+  },
+  "nota": "Palco visto do fundo da plateia, apresentadora pede que quem esteve em edições passadas fique de pé; telão mostra o logo 'Wikimania 2008' (texto da cena, não queimado). Original 1920x1080 30 fps, convertido a 25 fps"
+ },
+ "som_plateia.wav": {
+  "apelido": "som_plateia",
+  "arquivo": "som_plateia.wav (3,5 s, 44,1 kHz, estéreo, PCM 16 bits)",
+  "titulo_commons": "File:2023-06-03 Ronacher Wien vor-Konzertbeginn Publikum-Musical Stimmengewirr Einlass Glocke.ogg",
+  "url": "https://commons.wikimedia.org/wiki/File:2023-06-03_Ronacher_Wien_vor-Konzertbeginn_Publikum-Musical_Stimmengewirr_Einlass_Glocke.ogg",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2023-06-03_Ronacher_Wien_vor-Konzertbeginn_Publikum-Musical_Stimmengewirr_Einlass_Glocke.ogg",
+  "autor": "DrTrumpet",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "trecho": {
+   "inicio_s": 42.5,
+   "duracao_s": 3.5
+  },
+  "nota": "Burburinho da plateia antes do musical no teatro Ronacher (Viena); trecho escolhido depois do último toque de campainha; fade de 20 ms nas pontas"
+ },
+ "arq_palco_hd": "https://commons.wikimedia.org/wiki/File:Audience_standing_for_past_Wikimanias_at_the_Wikimania_2026_opening_ceremony_in_Paris.webm (recorte 1344×756, texto do telão removido)"
+}

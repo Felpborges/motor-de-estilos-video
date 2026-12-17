@@ -1,0 +1,37 @@
+{
+ "tomadas": 64,
+ "tomada_mediana_s": 1.126,
+ "tomada_p90_s": 2.7859000000000003,
+ "tomadas_acima_4s_frac_tempo": 0.181,
+ "fases": {
+  "segura": {
+   "n": 44,
+   "quadros_mediana": 5.5,
+   "p25": 3.75,
+   "p75": 8.0,
+   "frac_tempo": 0.139
+  },
+  "deriva": {
+   "n": 72,
+   "quadros_mediana": 5.5,
+   "p25": 3.75,
+   "p75": 11.0,
+   "frac_tempo": 0.333
+  },
+  "move": {
+   "n": 77,
+   "quadros_mediana": 6.0,
+   "p25": 4.0,
+   "p75": 14.0,
+   "frac_tempo": 0.428
+  }
+ },
+ "move_pico_em_mediana": 0.335,
+ "move_pico_vel_mediana": 74.4,
+ "cortes_na_frase_frac": 0.302,
+ "corte_menos_frase_mediana_s": 0.112,
+ "corte_menos_palavra_mediana_s": 0.037
+}
+eventos: [(2.002, 'corte'), (4.337, 'montagem'), (4.504, 'montagem'), (5.504, 'corte'), (7.256, 'montagem'), (7.423, 'montagem'), (9.716, 'corte'), (10.759, 'corte'), (13.427, 'corte'), (15.471, 'montagem'), (15.637, 'montagem'), (22.56, 'corte'), (23.477, 'corte'), (25.479, 'montagem'), (25.645, 'montagem'), (27.022, 'corte'), (29.357, 'corte'), (31.358, 'corte'), (34.528, 'montagem'), (34.778, 'montagem'), (36.904, 'corte'), (38.698, 'montagem'), (38.864, 'montagem'), (39.031, 'montagem'), (40.366, 'corte'), (41.075, 'montagem'), (41.283, 'montagem'), (41.617, 'montagem'), (42.534, 'montagem'), (42.784, 'montagem'), (42.951, 'montagem'), (43.118, 'montagem'), (44.244, 'corte'), (44.869, 'montagem'), (45.078, 'montagem'), (46.287, 'montagem'), (46.537, 'montagem'), (46.996, 'montagem'), (47.163, 'montagem'), (47.33, 'montagem'), (49.331, 'montagem'), (49.831, 'montagem'), (51.499, 'corte'), (54.335, 'corte'), (55.961, 'corte'), (56.962, 'corte'), (58.005, 'corte'), (60.131, 'montagem'), (60.298, 'montagem'), (62.175, 'corte'), (63.467, 'corte'), (65.594, 'montagem'), (65.761, 'montagem'), (69.681, 'montagem'), (69.847, 'montagem'), (71.349, 'corte'), (76.394, 'corte'), (80.815, 'montagem'), (81.315, 'montagem'), (82.941, 'corte'), (84.067, 'corte'), (86.486, 'montagem'), (86.653, 'montagem')]
+fusões (s): [25.85, 39.45, 43.33, 43.87, 45.74, 47.66, 51.83, 58.38]
+ataque x corte: [{'ataque_s': 4.19, 'corte_mais_perto_s': 0.147}, {'ataque_s': 24.48, 'corte_mais_perto_s': 0.999}, {'ataque_s': 31.51, 'corte_mais_perto_s': -0.152}, {'ataque_s': 34.61, 'corte_mais_perto_s': -0.082}, {'ataque_s': 40.51, 'corte_mais_perto_s': -0.144}, {'ataque_s': 50.08, 'corte_mais_perto_s': -0.248}, {'ataque_s': 64.6, 'corte_mais_perto_s': 0.994}, {'ataque_s': 64.94, 'corte_mais_perto_s': 0.654}, {'ataque_s': 71.91, 'corte_mais_perto_s': -0.561}]
